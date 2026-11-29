@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T06:45:58",
-  "duration_seconds": 22.7,
+  "generated_at": "2026-11-29T20:14:02",
+  "duration_seconds": 17.7,
   "universe_size": 436,
   "tickers_with_data": 422,
   "candidates_analyzed": 350,
@@ -44,7 +44,7 @@
         "Crecimiento de ingresos solido (26.1% interanual).",
         "Consenso de 58 analistas con precio objetivo medio de 842.54."
       ],
-      "pe": 20.750908,
+      "pe": 21.458889,
       "num_analysts": 58,
       "rank": 1
     },
@@ -384,7 +384,7 @@
         "Crecimiento de ingresos solido (40.5% interanual).",
         "Consenso de 12 analistas con precio objetivo medio de 391.08."
       ],
-      "pe": 28.765738,
+      "pe": 31.855999,
       "num_analysts": 12,
       "rank": 10
     }
