@@ -1,5 +1,41 @@
 [
   {
+    "id": "35ee5d49b6580510",
+    "date": "2026-12-01",
+    "ticker": "MRNA",
+    "name": "Moderna, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Moderna, Inc. sale del Top 10 (antes en el puesto #9)."
+  },
+  {
+    "id": "6c687bf7cc7ece97",
+    "date": "2026-12-01",
+    "ticker": "KEYS",
+    "name": "Keysight Technologies, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Keysight Technologies, Inc. sale del Top 10 (antes en el puesto #10)."
+  },
+  {
+    "id": "80cb3d30670c26a2",
+    "date": "2026-12-01",
+    "ticker": "DVN",
+    "name": "Devon Energy Corporation",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Devon Energy Corporation entra en el Top 10 (puesto #3) con precio objetivo de 51.87 $ (+18.1% a 3 meses)."
+  },
+  {
+    "id": "b1a4f0b2666935eb",
+    "date": "2026-12-01",
+    "ticker": "HAL",
+    "name": "Halliburton Company",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Halliburton Company entra en el Top 10 (puesto #10) con precio objetivo de 38.00 $ (+17.1% a 3 meses)."
+  },
+  {
     "id": "25937d6172685137",
     "date": "2026-11-27",
     "ticker": "DVN",
@@ -12760,266 +12796,5 @@
     "category": "resultados",
     "type": "resultados_positivos",
     "description": "Resultados del 2026-09-02: BPA real 2.58 $ vs estimado 2.12 $ (sorpresa +21.5%)."
-  },
-  {
-    "id": "ad447f9dd335913c",
-    "date": "2026-09-01",
-    "ticker": "IQV",
-    "name": "IQVIA Holdings Inc.",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "IQVIA Holdings Inc. sale del Top 10 (antes en el puesto #8)."
-  },
-  {
-    "id": "6e3e7b3116d49828",
-    "date": "2026-09-01",
-    "ticker": "TEAM",
-    "name": "Atlassian Corporation",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Atlassian Corporation sale del Top 10 (antes en el puesto #9)."
-  },
-  {
-    "id": "4a7a96fcf5f1e75a",
-    "date": "2026-09-01",
-    "ticker": "TMUS",
-    "name": "T-Mobile US, Inc.",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "T-Mobile US, Inc. sale del Top 10 (antes en el puesto #10)."
-  },
-  {
-    "id": "29b397b8876fb7c6",
-    "date": "2026-09-01",
-    "ticker": "PCTY",
-    "name": "Paylocity Holding Corporation",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Paylocity Holding Corporation entra en el Top 10 (puesto #7) con precio objetivo de 191.79 $ (+19.7% a 3 meses)."
-  },
-  {
-    "id": "787246e146b549b7",
-    "date": "2026-09-01",
-    "ticker": "PANW",
-    "name": "Palo Alto Networks, Inc.",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Palo Alto Networks, Inc. entra en el Top 10 (puesto #9) con precio objetivo de 450.26 $ (+17.8% a 3 meses)."
-  },
-  {
-    "id": "cee279b0b818f538",
-    "date": "2026-09-01",
-    "ticker": "PAYX",
-    "name": "Paychex, Inc.",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Paychex, Inc. entra en el Top 10 (puesto #10) con precio objetivo de 148.14 $ (+16.3% a 3 meses)."
-  },
-  {
-    "id": "da094b6bf2f6b584",
-    "date": "2026-09-01",
-    "ticker": "PCTY",
-    "name": "Paylocity Holding Corporation",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Paylocity Holding Corporation sale del Top 10 (antes en el puesto #7)."
-  },
-  {
-    "id": "c6e14b824c5a2642",
-    "date": "2026-09-01",
-    "ticker": "PANW",
-    "name": "Palo Alto Networks, Inc.",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Palo Alto Networks, Inc. sale del Top 10 (antes en el puesto #9)."
-  },
-  {
-    "id": "29a822a97c9c4114",
-    "date": "2026-09-01",
-    "ticker": "PAYX",
-    "name": "Paychex, Inc.",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Paychex, Inc. sale del Top 10 (antes en el puesto #10)."
-  },
-  {
-    "id": "409615b02d09de50",
-    "date": "2026-09-01",
-    "ticker": "AMGN",
-    "name": "Amgen Inc.",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Amgen Inc. entra en el Top 10 (puesto #8) con precio objetivo de 501.40 $ (+16.0% a 3 meses)."
-  },
-  {
-    "id": "dd72db201d5d6e8a",
-    "date": "2026-09-01",
-    "ticker": "ORCL",
-    "name": "Oracle Corporation",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Oracle Corporation entra en el Top 10 (puesto #9) con precio objetivo de 191.24 $ (+35.0% a 3 meses)."
-  },
-  {
-    "id": "c316a26bafa373fa",
-    "date": "2026-09-01",
-    "ticker": "TEAM",
-    "name": "Atlassian Corporation",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Atlassian Corporation entra en el Top 10 (puesto #10) con precio objetivo de 252.38 $ (+35.0% a 3 meses)."
-  },
-  {
-    "id": "e114a030eb8dccb0",
-    "date": "2026-09-01",
-    "ticker": "MU",
-    "name": "Micron Technology, Inc.",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Micron Technology, Inc. sale del Top 10 (antes en el puesto #4)."
-  },
-  {
-    "id": "2a7e74cbee7b86e7",
-    "date": "2026-09-01",
-    "ticker": "AMGN",
-    "name": "Amgen Inc.",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Amgen Inc. sale del Top 10 (antes en el puesto #8)."
-  },
-  {
-    "id": "cac144d66f9e6766",
-    "date": "2026-09-01",
-    "ticker": "REGN",
-    "name": "Regeneron Pharmaceuticals, Inc.",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Regeneron Pharmaceuticals, Inc. entra en el Top 10 (puesto #9) con precio objetivo de 977.51 $ (+18.7% a 3 meses)."
-  },
-  {
-    "id": "8535cbe36fbc2b5a",
-    "date": "2026-09-01",
-    "ticker": "TMUS",
-    "name": "T-Mobile US, Inc.",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "T-Mobile US, Inc. entra en el Top 10 (puesto #10) con precio objetivo de 212.77 $ (+16.8% a 3 meses)."
-  },
-  {
-    "id": "d6f9747a4e1cb391",
-    "date": "2026-09-01",
-    "ticker": "VLO",
-    "name": "Valero Energy Corporation",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Wells Fargo sube su precio objetivo de 356.00 $ a 389.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "f76f459239ca9298",
-    "date": "2026-09-01",
-    "ticker": "MPC",
-    "name": "Marathon Petroleum Corporation",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Wells Fargo sube su precio objetivo de 359.00 $ a 400.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "1482573c1288fced",
-    "date": "2026-09-01",
-    "ticker": "PSX",
-    "name": "Phillips 66",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Wells Fargo sube su precio objetivo de 239.00 $ a 335.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "ca5fd517207a2df6",
-    "date": "2026-09-01",
-    "ticker": "ORCL",
-    "name": "Oracle Corporation",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "TD Cowen baja su precio objetivo de 300.00 $ a 240.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "e3df105221770070",
-    "date": "2026-09-01",
-    "ticker": "TEAM",
-    "name": "Atlassian Corporation",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Citigroup sube su precio objetivo de 170.00 $ a 225.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "215ab8fed3712ace",
-    "date": "2026-09-01",
-    "ticker": "CMG",
-    "name": "Chipotle Mexican Grill, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "B of A Securities sube su precio objetivo de 50.00 $ a 53.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "e57faecffa057af3",
-    "date": "2026-09-01",
-    "ticker": "DELL",
-    "name": "Dell Technologies Inc.",
-    "category": "resultados",
-    "type": "resultados_positivos",
-    "description": "Resultados del 2026-09-01: BPA real 7.04 $ vs estimado 4.92 $ (sorpresa +43.1%)."
-  },
-  {
-    "id": "9455999b751d5944",
-    "date": "2026-09-01",
-    "ticker": "CRM",
-    "name": "Salesforce, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "TD Cowen sube su precio objetivo de 280.00 $ a 300.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "b1067fab09667138",
-    "date": "2026-09-01",
-    "ticker": "CRWD",
-    "name": "CrowdStrike Holdings, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Truist Securities sube su precio objetivo de 245.00 $ a 300.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "708aa33d19362ef2",
-    "date": "2026-09-01",
-    "ticker": "PANW",
-    "name": "Palo Alto Networks, Inc.",
-    "category": "resultados",
-    "type": "resultados_positivos",
-    "description": "Resultados del 2026-09-01: BPA real 1.02 $ vs estimado 0.98 $ (sorpresa +4.3%)."
-  },
-  {
-    "id": "a3b8041e08c7a022",
-    "date": "2026-09-01",
-    "ticker": "MSFT",
-    "name": "Microsoft Corporation",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "B of A Securities sube su precio objetivo de 500.00 $ a 600.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "6f6e6f43d7c10913",
-    "date": "2026-09-01",
-    "ticker": "MDB",
-    "name": "MongoDB, Inc.",
-    "category": "resultados",
-    "type": "resultados_positivos",
-    "description": "Resultados del 2026-09-01: BPA real 1.90 $ vs estimado 1.61 $ (sorpresa +18.1%)."
-  },
-  {
-    "id": "cef72d8aa1a6fa39",
-    "date": "2026-09-01",
-    "ticker": "APP",
-    "name": "AppLovin Corporation",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "Evercore ISI Group baja su precio objetivo de 630.00 $ a 510.00 $ (mantiene Outperform)."
   }
 ]
