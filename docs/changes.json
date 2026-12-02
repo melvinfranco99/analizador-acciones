@@ -1,5 +1,59 @@
 [
   {
+    "id": "a9d993aa1b7da624",
+    "date": "2026-12-02",
+    "ticker": "PARA",
+    "name": "Parabolic Technologies, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Parabolic Technologies, Inc. sale del Top 10 (antes en el puesto #8)."
+  },
+  {
+    "id": "abe8e980f1e4b29c",
+    "date": "2026-12-02",
+    "ticker": "HWM",
+    "name": "Howmet Aerospace Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Howmet Aerospace Inc. sale del Top 10 (antes en el puesto #9)."
+  },
+  {
+    "id": "ebefefdfab2f0936",
+    "date": "2026-12-02",
+    "ticker": "HAL",
+    "name": "Halliburton Company",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Halliburton Company sale del Top 10 (antes en el puesto #10)."
+  },
+  {
+    "id": "8bce694853b53344",
+    "date": "2026-12-02",
+    "ticker": "MRNA",
+    "name": "Moderna, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Moderna, Inc. entra en el Top 10 (puesto #5) con precio objetivo de 329.13 $ (+35.0% a 3 meses)."
+  },
+  {
+    "id": "aa01f36116f5d1b3",
+    "date": "2026-12-02",
+    "ticker": "KEYS",
+    "name": "Keysight Technologies, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Keysight Technologies, Inc. entra en el Top 10 (puesto #7) con precio objetivo de 339.19 $ (+18.1% a 3 meses)."
+  },
+  {
+    "id": "dfe13d98ce69dad0",
+    "date": "2026-12-02",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Zscaler, Inc. entra en el Top 10 (puesto #10) con precio objetivo de 310.29 $ (+19.1% a 3 meses)."
+  },
+  {
     "id": "35ee5d49b6580510",
     "date": "2026-12-01",
     "ticker": "MRNA",
@@ -12310,491 +12364,5 @@
     "category": "analista",
     "type": "downgrade_analista",
     "description": "Rothschild & Co baja la recomendacion de Neutral a Sell. Precio objetivo: 81.00 $."
-  },
-  {
-    "id": "7a0b1ec046d31bda",
-    "date": "2026-09-02",
-    "ticker": "ORCL",
-    "name": "Oracle Corporation",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Oracle Corporation sale del Top 10 (antes en el puesto #7)."
-  },
-  {
-    "id": "563fdff7629dba0e",
-    "date": "2026-09-02",
-    "ticker": "REGN",
-    "name": "Regeneron Pharmaceuticals, Inc.",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Regeneron Pharmaceuticals, Inc. sale del Top 10 (antes en el puesto #9)."
-  },
-  {
-    "id": "59d788ad3828510b",
-    "date": "2026-09-02",
-    "ticker": "TMUS",
-    "name": "T-Mobile US, Inc.",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "T-Mobile US, Inc. sale del Top 10 (antes en el puesto #10)."
-  },
-  {
-    "id": "3be4ea5d1b6879ac",
-    "date": "2026-09-02",
-    "ticker": "INCY",
-    "name": "Incyte Corporation",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Incyte Corporation entra en el Top 10 (puesto #2) con precio objetivo de 150.75 $ (+18.8% a 3 meses)."
-  },
-  {
-    "id": "a9fcd9eb1215a87f",
-    "date": "2026-09-02",
-    "ticker": "MU",
-    "name": "Micron Technology, Inc.",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Micron Technology, Inc. entra en el Top 10 (puesto #5) con precio objetivo de 1229.83 $ (+29.9% a 3 meses)."
-  },
-  {
-    "id": "2986ecc77f41d581",
-    "date": "2026-09-02",
-    "ticker": "AMGN",
-    "name": "Amgen Inc.",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Amgen Inc. entra en el Top 10 (puesto #9) con precio objetivo de 509.46 $ (+16.8% a 3 meses)."
-  },
-  {
-    "id": "9c993af8374ed949",
-    "date": "2026-09-02",
-    "ticker": "INCY",
-    "name": "Incyte Corporation",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Incyte Corporation sale del Top 10 (antes en el puesto #2)."
-  },
-  {
-    "id": "747da88e96f0bf2d",
-    "date": "2026-09-02",
-    "ticker": "TEAM",
-    "name": "Atlassian Corporation",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Atlassian Corporation sale del Top 10 (antes en el puesto #10)."
-  },
-  {
-    "id": "c3bb26c142ca2cb6",
-    "date": "2026-09-02",
-    "ticker": "WDAY",
-    "name": "Workday, Inc.",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Workday, Inc. entra en el Top 10 (puesto #7) con precio objetivo de 237.77 $ (+18.4% a 3 meses)."
-  },
-  {
-    "id": "4e795ca908f9f83a",
-    "date": "2026-09-02",
-    "ticker": "PCTY",
-    "name": "Paylocity Holding Corporation",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Paylocity Holding Corporation entra en el Top 10 (puesto #10) con precio objetivo de 183.23 $ (+18.5% a 3 meses)."
-  },
-  {
-    "id": "7c30a201fa550a80",
-    "date": "2026-09-02",
-    "ticker": "ORCL",
-    "name": "Oracle Corporation",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "Jefferies baja su precio objetivo de 320.00 $ a 290.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "8b101bc6a678c042",
-    "date": "2026-09-02",
-    "ticker": "DELL",
-    "name": "Dell Technologies Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Citigroup sube su precio objetivo de 515.00 $ a 600.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "f731e7d47d0d5206",
-    "date": "2026-09-02",
-    "ticker": "DELL",
-    "name": "Dell Technologies Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "JP Morgan sube su precio objetivo de 565.00 $ a 635.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "c6ea5c68109b9b0d",
-    "date": "2026-09-02",
-    "ticker": "DELL",
-    "name": "Dell Technologies Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Melius Research sube su precio objetivo de 650.00 $ a 735.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "e8fe43aa539cfac0",
-    "date": "2026-09-02",
-    "ticker": "DELL",
-    "name": "Dell Technologies Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Goldman Sachs sube su precio objetivo de 510.00 $ a 570.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "efaa0a727f1b818e",
-    "date": "2026-09-02",
-    "ticker": "DELL",
-    "name": "Dell Technologies Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Piper Sandler sube su precio objetivo de 497.00 $ a 558.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "a6a9d347ef2b9da6",
-    "date": "2026-09-02",
-    "ticker": "DELL",
-    "name": "Dell Technologies Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Truist Securities sube su precio objetivo de 360.00 $ a 505.00 $ (mantiene Hold)."
-  },
-  {
-    "id": "841cc88f409ec259",
-    "date": "2026-09-02",
-    "ticker": "DELL",
-    "name": "Dell Technologies Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Evercore ISI Group sube su precio objetivo de 550.00 $ a 575.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "9725a13c47938e80",
-    "date": "2026-09-02",
-    "ticker": "DELL",
-    "name": "Dell Technologies Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Raymond James sube su precio objetivo de 500.00 $ a 617.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "f33ee34e0bb7217b",
-    "date": "2026-09-02",
-    "ticker": "DELL",
-    "name": "Dell Technologies Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "UBS sube su precio objetivo de 455.00 $ a 500.00 $ (mantiene Neutral)."
-  },
-  {
-    "id": "4498b78bb47dccde",
-    "date": "2026-09-02",
-    "ticker": "DELL",
-    "name": "Dell Technologies Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Bernstein sube su precio objetivo de 500.00 $ a 650.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "f0478f4b9f0b8a15",
-    "date": "2026-09-02",
-    "ticker": "DELL",
-    "name": "Dell Technologies Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "TD Cowen sube su precio objetivo de 450.00 $ a 500.00 $ (mantiene Hold)."
-  },
-  {
-    "id": "31db27f328f74150",
-    "date": "2026-09-02",
-    "ticker": "DELL",
-    "name": "Dell Technologies Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Mizuho sube su precio objetivo de 500.00 $ a 600.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "cf36e956c85698c7",
-    "date": "2026-09-02",
-    "ticker": "DELL",
-    "name": "Dell Technologies Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Barclays sube su precio objetivo de 550.00 $ a 603.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "7591216e81a65901",
-    "date": "2026-09-02",
-    "ticker": "DELL",
-    "name": "Dell Technologies Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Morgan Stanley sube su precio objetivo de 434.00 $ a 499.00 $ (mantiene Equal-Weight)."
-  },
-  {
-    "id": "6adfbba5ea13c288",
-    "date": "2026-09-02",
-    "ticker": "DELL",
-    "name": "Dell Technologies Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "B of A Securities sube su precio objetivo de 505.00 $ a 600.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "3b20dae5f21e8058",
-    "date": "2026-09-02",
-    "ticker": "CRM",
-    "name": "Salesforce, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Cantor Fitzgerald sube su precio objetivo de 250.00 $ a 300.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "85c5fb889a9e7374",
-    "date": "2026-09-02",
-    "ticker": "HPE",
-    "name": "Hewlett Packard Enterprise Company",
-    "category": "resultados",
-    "type": "resultados_positivos",
-    "description": "Resultados del 2026-09-02: BPA real 1.11 $ vs estimado 0.94 $ (sorpresa +18.4%)."
-  },
-  {
-    "id": "72ec5af2e3c2e1de",
-    "date": "2026-09-02",
-    "ticker": "PANW",
-    "name": "Palo Alto Networks, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Citigroup sube su precio objetivo de 400.00 $ a 410.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "5e97c2c0ae677985",
-    "date": "2026-09-02",
-    "ticker": "PANW",
-    "name": "Palo Alto Networks, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Roth Capital sube su precio objetivo de 210.00 $ a 300.00 $ (mantiene Neutral)."
-  },
-  {
-    "id": "6cb1c44823f44735",
-    "date": "2026-09-02",
-    "ticker": "PANW",
-    "name": "Palo Alto Networks, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Oppenheimer sube su precio objetivo de 400.00 $ a 450.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "743c2cd31f00dbca",
-    "date": "2026-09-02",
-    "ticker": "PANW",
-    "name": "Palo Alto Networks, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Piper Sandler sube su precio objetivo de 345.00 $ a 410.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "43518512fe2b1837",
-    "date": "2026-09-02",
-    "ticker": "PANW",
-    "name": "Palo Alto Networks, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "DA Davidson sube su precio objetivo de 345.00 $ a 420.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "9d81ae4cb2687263",
-    "date": "2026-09-02",
-    "ticker": "PANW",
-    "name": "Palo Alto Networks, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Barclays sube su precio objetivo de 370.00 $ a 375.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "6af4897acda5c812",
-    "date": "2026-09-02",
-    "ticker": "PANW",
-    "name": "Palo Alto Networks, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "RBC Capital sube su precio objetivo de 434.00 $ a 475.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "70ac462d23740bb5",
-    "date": "2026-09-02",
-    "ticker": "PANW",
-    "name": "Palo Alto Networks, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Susquehanna sube su precio objetivo de 350.00 $ a 415.00 $ (mantiene Positive)."
-  },
-  {
-    "id": "c300b1c298f72629",
-    "date": "2026-09-02",
-    "ticker": "PANW",
-    "name": "Palo Alto Networks, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Morgan Stanley sube su precio objetivo de 387.00 $ a 394.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "384ff12a8d605e5f",
-    "date": "2026-09-02",
-    "ticker": "PANW",
-    "name": "Palo Alto Networks, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Rosenblatt sube su precio objetivo de 355.00 $ a 415.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "851bb76288088649",
-    "date": "2026-09-02",
-    "ticker": "PANW",
-    "name": "Palo Alto Networks, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "BTIG sube su precio objetivo de 380.00 $ a 404.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "939d91daabd399ab",
-    "date": "2026-09-02",
-    "ticker": "MDB",
-    "name": "MongoDB, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Scotiabank sube su precio objetivo de 395.00 $ a 440.00 $ (mantiene Sector Outperform)."
-  },
-  {
-    "id": "2971d99c17734357",
-    "date": "2026-09-02",
-    "ticker": "MDB",
-    "name": "MongoDB, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Citigroup sube su precio objetivo de 545.00 $ a 565.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "d8a131275355590f",
-    "date": "2026-09-02",
-    "ticker": "MDB",
-    "name": "MongoDB, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Goldman Sachs sube su precio objetivo de 453.00 $ a 520.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "edf367c200a4f986",
-    "date": "2026-09-02",
-    "ticker": "MDB",
-    "name": "MongoDB, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Piper Sandler sube su precio objetivo de 400.00 $ a 470.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "79f02d42fe0354b7",
-    "date": "2026-09-02",
-    "ticker": "MDB",
-    "name": "MongoDB, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Canaccord Genuity sube su precio objetivo de 400.00 $ a 480.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "23cae10e7b46e4e8",
-    "date": "2026-09-02",
-    "ticker": "MDB",
-    "name": "MongoDB, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "UBS baja su precio objetivo de 460.00 $ a 410.00 $ (mantiene Neutral)."
-  },
-  {
-    "id": "197fc0a445b7483d",
-    "date": "2026-09-02",
-    "ticker": "MDB",
-    "name": "MongoDB, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "BMO Capital baja su precio objetivo de 500.00 $ a 450.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "39b52c14b35b964f",
-    "date": "2026-09-02",
-    "ticker": "MDB",
-    "name": "MongoDB, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Bernstein sube su precio objetivo de 449.00 $ a 484.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "57b787104abcb402",
-    "date": "2026-09-02",
-    "ticker": "MDB",
-    "name": "MongoDB, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Mizuho sube su precio objetivo de 400.00 $ a 460.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "c5fd93e5d62bb67f",
-    "date": "2026-09-02",
-    "ticker": "MDB",
-    "name": "MongoDB, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Barclays sube su precio objetivo de 460.00 $ a 480.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "67feb04ea75b0876",
-    "date": "2026-09-02",
-    "ticker": "MDB",
-    "name": "MongoDB, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "RBC Capital baja su precio objetivo de 515.00 $ a 465.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "28ef7962eabb0486",
-    "date": "2026-09-02",
-    "ticker": "MDB",
-    "name": "MongoDB, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Morgan Stanley sube su precio objetivo de 380.00 $ a 430.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "fbd9d52e5b0eb014",
-    "date": "2026-09-02",
-    "ticker": "MDB",
-    "name": "MongoDB, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Rosenblatt sube su precio objetivo de 395.00 $ a 445.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "0eed45b4a5829d1b",
-    "date": "2026-09-02",
-    "ticker": "MDB",
-    "name": "MongoDB, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "Stifel baja su precio objetivo de 475.00 $ a 465.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "cc4bb992e4067504",
-    "date": "2026-09-02",
-    "ticker": "NTAP",
-    "name": "NetApp, Inc.",
-    "category": "resultados",
-    "type": "resultados_positivos",
-    "description": "Resultados del 2026-09-02: BPA real 2.58 $ vs estimado 2.12 $ (sorpresa +21.5%)."
   }
 ]

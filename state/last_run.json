@@ -2,8 +2,8 @@
   "META": {
     "rank": 1,
     "name": "Meta Platforms, Inc.",
-    "target_price": 735.75,
-    "upside_pct": 17.0,
+    "target_price": 738.87,
+    "upside_pct": 16.6,
     "total_score": 86.6
   },
   "TMUS": {
@@ -20,53 +20,53 @@
     "upside_pct": 18.1,
     "total_score": 80.7
   },
-  "EPAM": {
-    "rank": 4,
-    "name": "EPAM Systems, Inc.",
-    "target_price": 198.82,
-    "upside_pct": 21.4,
-    "total_score": 80.5
-  },
-  "APH": {
-    "rank": 5,
-    "name": "Amphenol Corporation",
-    "target_price": 92.53,
-    "upside_pct": 16.7,
-    "total_score": 80.5
-  },
   "GNRC": {
-    "rank": 6,
+    "rank": 4,
     "name": "Generac Holdings Inc.",
     "target_price": 254.27,
     "upside_pct": 15.9,
     "total_score": 79.9
   },
-  "CSCO": {
+  "MRNA": {
+    "rank": 5,
+    "name": "Moderna, Inc.",
+    "target_price": 329.13,
+    "upside_pct": 35.0,
+    "total_score": 78.3
+  },
+  "APH": {
+    "rank": 6,
+    "name": "Amphenol Corporation",
+    "target_price": 92.53,
+    "upside_pct": 16.7,
+    "total_score": 78.2
+  },
+  "KEYS": {
     "rank": 7,
+    "name": "Keysight Technologies, Inc.",
+    "target_price": 339.19,
+    "upside_pct": 18.1,
+    "total_score": 77.0
+  },
+  "CSCO": {
+    "rank": 8,
     "name": "Cisco Systems, Inc.",
     "target_price": 113.59,
     "upside_pct": 15.8,
     "total_score": 76.6
   },
-  "PARA": {
-    "rank": 8,
-    "name": "Parabolic Technologies, Inc.",
-    "target_price": 3.67,
-    "upside_pct": 35.0,
-    "total_score": 76.5
-  },
-  "HWM": {
+  "EPAM": {
     "rank": 9,
-    "name": "Howmet Aerospace Inc.",
-    "target_price": 258.79,
-    "upside_pct": 16.9,
-    "total_score": 76.1
+    "name": "EPAM Systems, Inc.",
+    "target_price": 196.24,
+    "upside_pct": 19.6,
+    "total_score": 76.3
   },
-  "HAL": {
+  "ZS": {
     "rank": 10,
-    "name": "Halliburton Company",
-    "target_price": 38.0,
-    "upside_pct": 17.1,
-    "total_score": 75.2
+    "name": "Zscaler, Inc.",
+    "target_price": 310.29,
+    "upside_pct": 19.1,
+    "total_score": 76.1
   }
 }
