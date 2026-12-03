@@ -1,5 +1,122 @@
 [
   {
+    "id": "6736c441a14612bf",
+    "date": "2026-12-03",
+    "ticker": "META",
+    "name": "Meta Platforms, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Meta Platforms, Inc. sale del Top 10 (antes en el puesto #1)."
+  },
+  {
+    "id": "3688158fa4079313",
+    "date": "2026-12-03",
+    "ticker": "TMUS",
+    "name": "T-Mobile US, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "T-Mobile US, Inc. sale del Top 10 (antes en el puesto #2)."
+  },
+  {
+    "id": "7a3de5dcfec01df6",
+    "date": "2026-12-03",
+    "ticker": "GNRC",
+    "name": "Generac Holdings Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Generac Holdings Inc. sale del Top 10 (antes en el puesto #4)."
+  },
+  {
+    "id": "2d37e9733d50e1ff",
+    "date": "2026-12-03",
+    "ticker": "APH",
+    "name": "Amphenol Corporation",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Amphenol Corporation sale del Top 10 (antes en el puesto #6)."
+  },
+  {
+    "id": "e715476dfe124bd2",
+    "date": "2026-12-03",
+    "ticker": "KEYS",
+    "name": "Keysight Technologies, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Keysight Technologies, Inc. sale del Top 10 (antes en el puesto #7)."
+  },
+  {
+    "id": "79a6f79f5e654ccb",
+    "date": "2026-12-03",
+    "ticker": "CSCO",
+    "name": "Cisco Systems, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Cisco Systems, Inc. sale del Top 10 (antes en el puesto #8)."
+  },
+  {
+    "id": "77e5896f45cc343f",
+    "date": "2026-12-03",
+    "ticker": "APP",
+    "name": "AppLovin Corporation",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "AppLovin Corporation entra en el Top 10 (puesto #1) con precio objetivo de 490.76 $ (+16.2% a 3 meses)."
+  },
+  {
+    "id": "4c1ced30fd3fc6fc",
+    "date": "2026-12-03",
+    "ticker": "MU",
+    "name": "Micron Technology, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Micron Technology, Inc. entra en el Top 10 (puesto #3) con precio objetivo de 971.34 $ (+35.0% a 3 meses)."
+  },
+  {
+    "id": "d46718b978525054",
+    "date": "2026-12-03",
+    "ticker": "AVGO",
+    "name": "Broadcom Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Broadcom Inc. entra en el Top 10 (puesto #4) con precio objetivo de 430.70 $ (+26.5% a 3 meses)."
+  },
+  {
+    "id": "8df687c01e75dc91",
+    "date": "2026-12-03",
+    "ticker": "HPE",
+    "name": "Hewlett Packard Enterprise Company",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Hewlett Packard Enterprise Company entra en el Top 10 (puesto #6) con precio objetivo de 55.45 $ (+20.2% a 3 meses)."
+  },
+  {
+    "id": "ba22d11ec01f33f1",
+    "date": "2026-12-03",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "modelo",
+    "type": "objetivo_subido",
+    "description": "Precio objetivo de nuestro modelo revisado de 310.29 $ a 335.66 $ (+8.2%)."
+  },
+  {
+    "id": "8bbe8d3eeb4c6484",
+    "date": "2026-12-03",
+    "ticker": "DELL",
+    "name": "Dell Technologies Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Dell Technologies Inc. entra en el Top 10 (puesto #9) con precio objetivo de 416.65 $ (+16.7% a 3 meses)."
+  },
+  {
+    "id": "972c02e0a096adac",
+    "date": "2026-12-03",
+    "ticker": "WDC",
+    "name": "Western Digital Corporation",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Western Digital Corporation entra en el Top 10 (puesto #10) con precio objetivo de 436.32 $ (+35.0% a 3 meses)."
+  },
+  {
     "id": "a9d993aa1b7da624",
     "date": "2026-12-02",
     "ticker": "PARA",
@@ -493,6 +610,15 @@
     "category": "resultados",
     "type": "resultados_positivos",
     "description": "Resultados del 2026-11-23: BPA real 1.23 $ vs estimado 1.16 $ (sorpresa +5.9%)."
+  },
+  {
+    "id": "0a6307352f28e750",
+    "date": "2026-11-23",
+    "ticker": "HPE",
+    "name": "Hewlett Packard Enterprise Company",
+    "category": "resultados",
+    "type": "resultados_positivos",
+    "description": "Resultados del 2026-11-23: BPA real 1.43 $ vs estimado 1.29 $ (sorpresa +11.0%)."
   },
   {
     "id": "6fe0a5907b7ef28e",
@@ -11941,428 +12067,5 @@
     "category": "analista",
     "type": "objetivo_analista_subido",
     "description": "Keybanc sube su precio objetivo de 125.00 $ a 165.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "02f6f608bcba8250",
-    "date": "2026-09-03",
-    "ticker": "AMGN",
-    "name": "Amgen Inc.",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Amgen Inc. sale del Top 10 (antes en el puesto #8)."
-  },
-  {
-    "id": "43b2e8fed9cdf2fe",
-    "date": "2026-09-03",
-    "ticker": "PCTY",
-    "name": "Paylocity Holding Corporation",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Paylocity Holding Corporation sale del Top 10 (antes en el puesto #10)."
-  },
-  {
-    "id": "1a3b38bed8e4f563",
-    "date": "2026-09-03",
-    "ticker": "INCY",
-    "name": "Incyte Corporation",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Incyte Corporation entra en el Top 10 (puesto #2) con precio objetivo de 154.38 $ (+19.8% a 3 meses)."
-  },
-  {
-    "id": "ac67277663ab26c0",
-    "date": "2026-09-03",
-    "ticker": "CMG",
-    "name": "Chipotle Mexican Grill, Inc.",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Chipotle Mexican Grill, Inc. entra en el Top 10 (puesto #8) con precio objetivo de 44.62 $ (+15.8% a 3 meses)."
-  },
-  {
-    "id": "9d1e70cef1a4e2c5",
-    "date": "2026-09-03",
-    "ticker": "INCY",
-    "name": "Incyte Corporation",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Incyte Corporation sale del Top 10 (antes en el puesto #2)."
-  },
-  {
-    "id": "c0dbf1ef9b5e4a1e",
-    "date": "2026-09-03",
-    "ticker": "CMG",
-    "name": "Chipotle Mexican Grill, Inc.",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Chipotle Mexican Grill, Inc. sale del Top 10 (antes en el puesto #8)."
-  },
-  {
-    "id": "d0f5e071ca251323",
-    "date": "2026-09-03",
-    "ticker": "WDAY",
-    "name": "Workday, Inc.",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Workday, Inc. sale del Top 10 (antes en el puesto #9)."
-  },
-  {
-    "id": "a12d5b7657ec6b4e",
-    "date": "2026-09-03",
-    "ticker": "ORCL",
-    "name": "Oracle Corporation",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Oracle Corporation entra en el Top 10 (puesto #8) con precio objetivo de 197.70 $ (+28.9% a 3 meses)."
-  },
-  {
-    "id": "9a5bd8f8507e9dca",
-    "date": "2026-09-03",
-    "ticker": "REGN",
-    "name": "Regeneron Pharmaceuticals, Inc.",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Regeneron Pharmaceuticals, Inc. entra en el Top 10 (puesto #9) con precio objetivo de 987.21 $ (+17.1% a 3 meses)."
-  },
-  {
-    "id": "fc9c0c955e7907e5",
-    "date": "2026-09-03",
-    "ticker": "PCTY",
-    "name": "Paylocity Holding Corporation",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Paylocity Holding Corporation entra en el Top 10 (puesto #10) con precio objetivo de 182.05 $ (+18.3% a 3 meses)."
-  },
-  {
-    "id": "7229e30826d65557",
-    "date": "2026-09-03",
-    "ticker": "PYPL",
-    "name": "PayPal Holdings, Inc.",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "PayPal Holdings, Inc. entra en el Top 10 (puesto #6) con precio objetivo de 66.17 $ (+16.5% a 3 meses)."
-  },
-  {
-    "id": "6b7247f002edaa56",
-    "date": "2026-09-03",
-    "ticker": "PSX",
-    "name": "Phillips 66",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Piper Sandler sube su precio objetivo de 209.00 $ a 264.00 $ (mantiene Neutral)."
-  },
-  {
-    "id": "b33d121d8f960f0d",
-    "date": "2026-09-03",
-    "ticker": "MPC",
-    "name": "Marathon Petroleum Corporation",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Piper Sandler sube su precio objetivo de 344.00 $ a 462.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "6ad658a9120da82b",
-    "date": "2026-09-03",
-    "ticker": "VLO",
-    "name": "Valero Energy Corporation",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Piper Sandler sube su precio objetivo de 329.00 $ a 435.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "7e6358bc200cb86a",
-    "date": "2026-09-03",
-    "ticker": "HPE",
-    "name": "Hewlett Packard Enterprise Company",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Raymond James sube su precio objetivo de 74.00 $ a 86.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "61fa5f47794d6e25",
-    "date": "2026-09-03",
-    "ticker": "HPE",
-    "name": "Hewlett Packard Enterprise Company",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "Piper Sandler baja su precio objetivo de 63.00 $ a 57.00 $ (mantiene Neutral)."
-  },
-  {
-    "id": "8637f33fb41e2c5c",
-    "date": "2026-09-03",
-    "ticker": "HPE",
-    "name": "Hewlett Packard Enterprise Company",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "Evercore ISI Group baja su precio objetivo de 70.00 $ a 65.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "e29337b08e0c3729",
-    "date": "2026-09-03",
-    "ticker": "HPE",
-    "name": "Hewlett Packard Enterprise Company",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Citigroup sube su precio objetivo de 74.00 $ a 76.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "b66089a21f002cd9",
-    "date": "2026-09-03",
-    "ticker": "HPE",
-    "name": "Hewlett Packard Enterprise Company",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "UBS baja su precio objetivo de 65.00 $ a 59.00 $ (mantiene Neutral)."
-  },
-  {
-    "id": "e06a743b2a58cc2e",
-    "date": "2026-09-03",
-    "ticker": "HPE",
-    "name": "Hewlett Packard Enterprise Company",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Truist Securities sube su precio objetivo de 69.00 $ a 70.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "4ef76b564dfb349e",
-    "date": "2026-09-03",
-    "ticker": "HPE",
-    "name": "Hewlett Packard Enterprise Company",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "Wells Fargo baja su precio objetivo de 67.00 $ a 54.00 $ (mantiene Equal-Weight)."
-  },
-  {
-    "id": "1c1c0f27d4469dcb",
-    "date": "2026-09-03",
-    "ticker": "HPE",
-    "name": "Hewlett Packard Enterprise Company",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "Morgan Stanley baja su precio objetivo de 69.00 $ a 67.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "9177d0c782d1b27d",
-    "date": "2026-09-03",
-    "ticker": "HPE",
-    "name": "Hewlett Packard Enterprise Company",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Barclays sube su precio objetivo de 67.00 $ a 79.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "e0314433830d548f",
-    "date": "2026-09-03",
-    "ticker": "CRWD",
-    "name": "CrowdStrike Holdings, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Raymond James sube su precio objetivo de 240.00 $ a 250.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "594fed1ed88f7599",
-    "date": "2026-09-03",
-    "ticker": "CRWD",
-    "name": "CrowdStrike Holdings, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Baird sube su precio objetivo de 230.00 $ a 235.00 $ (mantiene Neutral)."
-  },
-  {
-    "id": "b2765f963e53f79a",
-    "date": "2026-09-03",
-    "ticker": "NTAP",
-    "name": "NetApp, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Northland Capital Markets sube su precio objetivo de 171.00 $ a 187.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "904047a087d6a61b",
-    "date": "2026-09-03",
-    "ticker": "NTAP",
-    "name": "NetApp, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "Citigroup baja su precio objetivo de 209.00 $ a 190.00 $ (mantiene Neutral)."
-  },
-  {
-    "id": "d3826f907400b440",
-    "date": "2026-09-03",
-    "ticker": "NTAP",
-    "name": "NetApp, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "UBS sube su precio objetivo de 160.00 $ a 171.00 $ (mantiene Neutral)."
-  },
-  {
-    "id": "a6072ee04660bf9e",
-    "date": "2026-09-03",
-    "ticker": "NTAP",
-    "name": "NetApp, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Wells Fargo sube su precio objetivo de 180.00 $ a 190.00 $ (mantiene Equal-Weight)."
-  },
-  {
-    "id": "82598141cd5873e2",
-    "date": "2026-09-03",
-    "ticker": "NTAP",
-    "name": "NetApp, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Morgan Stanley sube su precio objetivo de 173.00 $ a 191.00 $ (mantiene Equal-Weight)."
-  },
-  {
-    "id": "a668905d4b728c67",
-    "date": "2026-09-03",
-    "ticker": "NTAP",
-    "name": "NetApp, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Barclays sube su precio objetivo de 199.00 $ a 219.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "1ee81c55ea37c566",
-    "date": "2026-09-03",
-    "ticker": "NTAP",
-    "name": "NetApp, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Wedbush sube su precio objetivo de 150.00 $ a 170.00 $ (mantiene Neutral)."
-  },
-  {
-    "id": "7a6968167c20aece",
-    "date": "2026-09-03",
-    "ticker": "NTAP",
-    "name": "NetApp, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Susquehanna sube su precio objetivo de 185.00 $ a 195.00 $ (mantiene Neutral)."
-  },
-  {
-    "id": "fe8cb66991385baa",
-    "date": "2026-09-03",
-    "ticker": "AVGO",
-    "name": "Broadcom Inc.",
-    "category": "analista",
-    "type": "upgrade_analista",
-    "description": "Macquarie sube la recomendacion de Neutral a Outperform. Precio objetivo: 490.00 $."
-  },
-  {
-    "id": "b2ef5eca81b05414",
-    "date": "2026-09-03",
-    "ticker": "AVGO",
-    "name": "Broadcom Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Raymond James sube su precio objetivo de 450.00 $ a 475.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "26a4a9ed0fc6ef6d",
-    "date": "2026-09-03",
-    "ticker": "AVGO",
-    "name": "Broadcom Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "Evercore ISI Group baja su precio objetivo de 582.00 $ a 578.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "a38b984d2780e70c",
-    "date": "2026-09-03",
-    "ticker": "AVGO",
-    "name": "Broadcom Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "TD Cowen baja su precio objetivo de 500.00 $ a 475.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "d2bcaa1f88dbbe06",
-    "date": "2026-09-03",
-    "ticker": "AVGO",
-    "name": "Broadcom Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "Truist Securities baja su precio objetivo de 550.00 $ a 520.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "16bbc9876b357f82",
-    "date": "2026-09-03",
-    "ticker": "AVGO",
-    "name": "Broadcom Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Morgan Stanley sube su precio objetivo de 502.00 $ a 505.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "97ded1d4a0468915",
-    "date": "2026-09-03",
-    "ticker": "AVGO",
-    "name": "Broadcom Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Rosenblatt sube su precio objetivo de 500.00 $ a 600.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "32739fc5c267c91f",
-    "date": "2026-09-03",
-    "ticker": "AVGO",
-    "name": "Broadcom Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "BMO Capital sube su precio objetivo de 455.00 $ a 575.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "5f542e89d4bfcd19",
-    "date": "2026-09-03",
-    "ticker": "AVGO",
-    "name": "Broadcom Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Cantor Fitzgerald sube su precio objetivo de 525.00 $ a 600.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "7aa802b4dd211e69",
-    "date": "2026-09-03",
-    "ticker": "TEAM",
-    "name": "Atlassian Corporation",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "BTIG sube su precio objetivo de 180.00 $ a 230.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "90e27db33c8cfd9c",
-    "date": "2026-09-03",
-    "ticker": "AMZN",
-    "name": "Amazon.com, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Wells Fargo sube su precio objetivo de 328.00 $ a 338.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "4477ebedc501c6f0",
-    "date": "2026-09-03",
-    "ticker": "ILMN",
-    "name": "Illumina, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Argus Research sube su precio objetivo de 180.00 $ a 235.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "1c6dd3e33d7cc4b6",
-    "date": "2026-09-03",
-    "ticker": "ZS",
-    "name": "Zscaler, Inc.",
-    "category": "resultados",
-    "type": "resultados_positivos",
-    "description": "Resultados del 2026-09-03: BPA real 1.19 $ vs estimado 1.09 $ (sorpresa +9.2%)."
-  },
-  {
-    "id": "24c5ed0fde02fdbc",
-    "date": "2026-09-03",
-    "ticker": "MRNA",
-    "name": "Moderna, Inc.",
-    "category": "analista",
-    "type": "downgrade_analista",
-    "description": "Rothschild & Co baja la recomendacion de Neutral a Sell. Precio objetivo: 81.00 $."
   }
 ]
