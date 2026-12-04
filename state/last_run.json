@@ -1,72 +1,72 @@
 {
-  "APP": {
+  "AVGO": {
     "rank": 1,
-    "name": "AppLovin Corporation",
-    "target_price": 490.76,
-    "upside_pct": 16.2,
-    "total_score": 81.3
-  },
-  "DVN": {
-    "rank": 2,
-    "name": "Devon Energy Corporation",
-    "target_price": 52.29,
-    "upside_pct": 16.8,
-    "total_score": 80.7
+    "name": "Broadcom Inc.",
+    "target_price": 431.63,
+    "upside_pct": 25.4,
+    "total_score": 81.8
   },
   "MU": {
-    "rank": 3,
+    "rank": 2,
     "name": "Micron Technology, Inc.",
-    "target_price": 971.34,
+    "target_price": 1027.48,
     "upside_pct": 35.0,
     "total_score": 80.1
   },
-  "AVGO": {
-    "rank": 4,
-    "name": "Broadcom Inc.",
-    "target_price": 430.7,
-    "upside_pct": 26.5,
+  "META": {
+    "rank": 3,
+    "name": "Meta Platforms, Inc.",
+    "target_price": 735.89,
+    "upside_pct": 17.3,
     "total_score": 78.5
   },
   "MRNA": {
-    "rank": 5,
+    "rank": 4,
     "name": "Moderna, Inc.",
-    "target_price": 338.0,
-    "upside_pct": 33.8,
-    "total_score": 78.3
+    "target_price": 326.17,
+    "upside_pct": 32.6,
+    "total_score": 78.2
+  },
+  "PDD": {
+    "rank": 5,
+    "name": "PDD Holdings Inc.",
+    "target_price": 99.48,
+    "upside_pct": 16.6,
+    "total_score": 77.9
+  },
+  "AMD": {
+    "rank": 6,
+    "name": "Advanced Micro Devices, Inc.",
+    "target_price": 568.63,
+    "upside_pct": 15.9,
+    "total_score": 77.7
   },
   "HPE": {
-    "rank": 6,
+    "rank": 7,
     "name": "Hewlett Packard Enterprise Company",
-    "target_price": 55.45,
-    "upside_pct": 20.2,
+    "target_price": 56.39,
+    "upside_pct": 17.5,
     "total_score": 76.8
   },
-  "EPAM": {
-    "rank": 7,
-    "name": "EPAM Systems, Inc.",
-    "target_price": 199.7,
-    "upside_pct": 20.6,
+  "PANW": {
+    "rank": 8,
+    "name": "Palo Alto Networks, Inc.",
+    "target_price": 552.34,
+    "upside_pct": 19.6,
     "total_score": 76.3
   },
-  "ZS": {
-    "rank": 8,
-    "name": "Zscaler, Inc.",
-    "target_price": 335.66,
-    "upside_pct": 26.7,
-    "total_score": 76.1
-  },
-  "DELL": {
+  "TMUS": {
     "rank": 9,
-    "name": "Dell Technologies Inc.",
-    "target_price": 416.65,
-    "upside_pct": 16.7,
-    "total_score": 74.9
+    "name": "T-Mobile US, Inc.",
+    "target_price": 196.72,
+    "upside_pct": 16.6,
+    "total_score": 75.9
   },
-  "WDC": {
+  "SMCI": {
     "rank": 10,
-    "name": "Western Digital Corporation",
-    "target_price": 436.32,
-    "upside_pct": 35.0,
-    "total_score": 74.9
+    "name": "Super Micro Computer, Inc.",
+    "target_price": 34.77,
+    "upside_pct": 34.1,
+    "total_score": 75.2
   }
 }
