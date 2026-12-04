@@ -117,6 +117,69 @@
     "description": "Super Micro Computer, Inc. entra en el Top 10 (puesto #10) con precio objetivo de 34.77 $ (+34.1% a 3 meses)."
   },
   {
+    "id": "026d9d9b66f75a5c",
+    "date": "2026-12-04",
+    "ticker": "AVGO",
+    "name": "Broadcom Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Broadcom Inc. sale del Top 10 (antes en el puesto #1)."
+  },
+  {
+    "id": "fe1ee360ee142a63",
+    "date": "2026-12-04",
+    "ticker": "AMD",
+    "name": "Advanced Micro Devices, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Advanced Micro Devices, Inc. sale del Top 10 (antes en el puesto #6)."
+  },
+  {
+    "id": "d7901a168a1badeb",
+    "date": "2026-12-04",
+    "ticker": "SMCI",
+    "name": "Super Micro Computer, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Super Micro Computer, Inc. sale del Top 10 (antes en el puesto #10)."
+  },
+  {
+    "id": "b77e44d9cf9a9814",
+    "date": "2026-12-04",
+    "ticker": "ACN",
+    "name": "Accenture plc",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Accenture plc entra en el Top 10 (puesto #1) con precio objetivo de 310.25 $ (+19.9% a 3 meses)."
+  },
+  {
+    "id": "4141203f1aa06ea7",
+    "date": "2026-12-04",
+    "ticker": "MRNA",
+    "name": "Moderna, Inc.",
+    "category": "modelo",
+    "type": "objetivo_subido",
+    "description": "Precio objetivo de nuestro modelo revisado de 326.17 $ a 347.96 $ (+6.7%)."
+  },
+  {
+    "id": "5de181becfc9d59f",
+    "date": "2026-12-04",
+    "ticker": "DVN",
+    "name": "Devon Energy Corporation",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Devon Energy Corporation entra en el Top 10 (puesto #8) con precio objetivo de 51.70 $ (+18.6% a 3 meses)."
+  },
+  {
+    "id": "fc301241e76bfbb2",
+    "date": "2026-12-04",
+    "ticker": "APH",
+    "name": "Amphenol Corporation",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Amphenol Corporation entra en el Top 10 (puesto #10) con precio objetivo de 92.51 $ (+16.8% a 3 meses)."
+  },
+  {
     "id": "6736c441a14612bf",
     "date": "2026-12-03",
     "ticker": "META",
