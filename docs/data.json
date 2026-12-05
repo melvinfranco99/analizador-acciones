@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T07:01:29",
-  "duration_seconds": 31.0,
+  "generated_at": "2026-12-05T20:11:09",
+  "duration_seconds": 24.0,
   "universe_size": 436,
   "tickers_with_data": 421,
   "candidates_analyzed": 350,
@@ -44,7 +44,7 @@
         "MACD en cruce alcista con impulso creciente.",
         "Consenso de 25 analistas con precio objetivo medio de 242.64."
       ],
-      "pe": 18.409613,
+      "pe": 18.925516,
       "num_analysts": 25,
       "rank": 1
     },
@@ -120,7 +120,7 @@
         "Crecimiento de ingresos solido (26.1% interanual).",
         "Consenso de 58 analistas con precio objetivo medio de 844.26."
       ],
-      "pe": 21.347664,
+      "pe": 20.643353,
       "num_analysts": 58,
       "rank": 3
     },
@@ -170,9 +170,9 @@
       "industry": "Internet Retail",
       "price": 83.94,
       "price_eur": 77.63,
-      "target_price": 98.8,
-      "target_price_eur": 91.37,
-      "upside_pct": 17.7,
+      "target_price": 98.92,
+      "target_price_eur": 91.48,
+      "upside_pct": 17.9,
       "stop_loss": 78.44,
       "stop_loss_eur": 72.54,
       "stop_loss_pct": 6.6,
@@ -192,9 +192,9 @@
         "analyst_consensus": 89.0
       },
       "rationale": [
-        "Potencial estimado a 3 meses: +17.7% (~+5.6%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el consenso de precio objetivo de analistas).",
+        "Potencial estimado a 3 meses: +17.9% (~+5.6%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el consenso de precio objetivo de analistas).",
         "Valoracion contenida (PER 9.3x).",
-        "Consenso de 33 analistas con precio objetivo medio de 113.66."
+        "Consenso de 33 analistas con precio objetivo medio de 113.91."
       ],
       "pe": 9.254686,
       "num_analysts": 33,
@@ -386,7 +386,7 @@
         "Tendencia alcista clara: precio por encima de sus medias de 50 y 200 sesiones.",
         "Consenso de 17 analistas con precio objetivo medio de 175.06."
       ],
-      "pe": 20.89899,
+      "pe": 20.767881,
       "num_analysts": 17,
       "rank": 10
     }
