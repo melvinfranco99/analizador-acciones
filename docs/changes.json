@@ -1,5 +1,23 @@
 [
   {
+    "id": "85d21f474861aed9",
+    "date": "2026-12-05",
+    "ticker": "APH",
+    "name": "Amphenol Corporation",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Amphenol Corporation sale del Top 10 (antes en el puesto #10)."
+  },
+  {
+    "id": "a4b0490b2cb524fb",
+    "date": "2026-12-05",
+    "ticker": "EPAM",
+    "name": "EPAM Systems, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "EPAM Systems, Inc. entra en el Top 10 (puesto #10) con precio objetivo de 199.80 $ (+20.7% a 3 meses)."
+  },
+  {
     "id": "274195aa5e5f7285",
     "date": "2026-12-04",
     "ticker": "APP",
@@ -11995,23 +12013,5 @@
     "category": "modelo",
     "type": "entra_top10",
     "description": "Paylocity Holding Corporation entra en el Top 10 (puesto #10) con precio objetivo de 178.28 $ (+17.1% a 3 meses)."
-  },
-  {
-    "id": "e9f42fb96b746cf4",
-    "date": "2026-09-05",
-    "ticker": "WDC",
-    "name": "Western Digital Corporation",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Western Digital Corporation sale del Top 10 (antes en el puesto #9)."
-  },
-  {
-    "id": "eefb3cf0b2242ccb",
-    "date": "2026-09-05",
-    "ticker": "WDAY",
-    "name": "Workday, Inc.",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Workday, Inc. entra en el Top 10 (puesto #10) con precio objetivo de 230.74 $ (+17.9% a 3 meses)."
   }
 ]

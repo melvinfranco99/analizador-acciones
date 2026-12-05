@@ -2,50 +2,50 @@
   "ACN": {
     "rank": 1,
     "name": "Accenture plc",
-    "target_price": 310.25,
-    "upside_pct": 19.9,
+    "target_price": 306.09,
+    "upside_pct": 19.3,
     "total_score": 88.3
   },
   "MU": {
     "rank": 2,
     "name": "Micron Technology, Inc.",
-    "target_price": 987.5,
+    "target_price": 981.56,
     "upside_pct": 35.0,
     "total_score": 80.2
   },
   "META": {
     "rank": 3,
     "name": "Meta Platforms, Inc.",
-    "target_price": 734.83,
+    "target_price": 734.98,
     "upside_pct": 17.5,
     "total_score": 78.5
   },
   "MRNA": {
     "rank": 4,
     "name": "Moderna, Inc.",
-    "target_price": 347.96,
+    "target_price": 342.01,
     "upside_pct": 35.0,
     "total_score": 78.2
   },
   "PDD": {
     "rank": 5,
     "name": "PDD Holdings Inc.",
-    "target_price": 98.68,
-    "upside_pct": 18.2,
+    "target_price": 98.8,
+    "upside_pct": 17.7,
     "total_score": 77.9
   },
   "HPE": {
     "rank": 6,
     "name": "Hewlett Packard Enterprise Company",
-    "target_price": 55.43,
-    "upside_pct": 20.3,
+    "target_price": 55.5,
+    "upside_pct": 20.1,
     "total_score": 76.8
   },
   "PANW": {
     "rank": 7,
     "name": "Palo Alto Networks, Inc.",
-    "target_price": 564.52,
-    "upside_pct": 20.4,
+    "target_price": 559.96,
+    "upside_pct": 20.0,
     "total_score": 76.3
   },
   "DVN": {
@@ -58,15 +58,15 @@
   "TMUS": {
     "rank": 9,
     "name": "T-Mobile US, Inc.",
-    "target_price": 196.6,
-    "upside_pct": 16.3,
+    "target_price": 195.08,
+    "upside_pct": 16.0,
     "total_score": 75.8
   },
-  "APH": {
+  "EPAM": {
     "rank": 10,
-    "name": "Amphenol Corporation",
-    "target_price": 92.51,
-    "upside_pct": 16.8,
+    "name": "EPAM Systems, Inc.",
+    "target_price": 199.8,
+    "upside_pct": 20.7,
     "total_score": 75.6
   }
 }
