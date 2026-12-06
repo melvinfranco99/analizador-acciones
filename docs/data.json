@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T20:11:09",
-  "duration_seconds": 24.0,
+  "generated_at": "2026-12-06T06:52:00",
+  "duration_seconds": 21.4,
   "universe_size": 436,
   "tickers_with_data": 421,
   "candidates_analyzed": 350,
@@ -170,9 +170,9 @@
       "industry": "Internet Retail",
       "price": 83.94,
       "price_eur": 77.63,
-      "target_price": 98.92,
-      "target_price_eur": 91.48,
-      "upside_pct": 17.9,
+      "target_price": 98.8,
+      "target_price_eur": 91.37,
+      "upside_pct": 17.7,
       "stop_loss": 78.44,
       "stop_loss_eur": 72.54,
       "stop_loss_pct": 6.6,
@@ -192,9 +192,9 @@
         "analyst_consensus": 89.0
       },
       "rationale": [
-        "Potencial estimado a 3 meses: +17.9% (~+5.6%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el consenso de precio objetivo de analistas).",
+        "Potencial estimado a 3 meses: +17.7% (~+5.6%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el consenso de precio objetivo de analistas).",
         "Valoracion contenida (PER 9.3x).",
-        "Consenso de 33 analistas con precio objetivo medio de 113.91."
+        "Consenso de 33 analistas con precio objetivo medio de 113.66."
       ],
       "pe": 9.254686,
       "num_analysts": 33,
