@@ -13,33 +13,33 @@
     "upside_pct": 35.0,
     "total_score": 80.2
   },
-  "META": {
+  "HPE": {
     "rank": 3,
+    "name": "Hewlett Packard Enterprise Company",
+    "target_price": 55.31,
+    "upside_pct": 19.7,
+    "total_score": 79.6
+  },
+  "META": {
+    "rank": 4,
     "name": "Meta Platforms, Inc.",
     "target_price": 734.98,
     "upside_pct": 17.5,
     "total_score": 78.5
   },
   "MRNA": {
-    "rank": 4,
+    "rank": 5,
     "name": "Moderna, Inc.",
     "target_price": 342.01,
     "upside_pct": 35.0,
     "total_score": 78.2
   },
   "PDD": {
-    "rank": 5,
+    "rank": 6,
     "name": "PDD Holdings Inc.",
-    "target_price": 98.83,
+    "target_price": 98.79,
     "upside_pct": 17.7,
     "total_score": 77.9
-  },
-  "HPE": {
-    "rank": 6,
-    "name": "Hewlett Packard Enterprise Company",
-    "target_price": 55.5,
-    "upside_pct": 20.1,
-    "total_score": 76.8
   },
   "PANW": {
     "rank": 7,
