@@ -27,6 +27,69 @@
     "description": "IDEXX Laboratories, Inc. entra en el Top 10 (puesto #5) con precio objetivo de 867.56 $ (+20.1% a 3 meses)."
   },
   {
+    "id": "5ff0f0fe5cc518e6",
+    "date": "2026-12-09",
+    "ticker": "PCTY",
+    "name": "Paylocity Holding Corporation",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Paylocity Holding Corporation sale del Top 10 (antes en el puesto #3)."
+  },
+  {
+    "id": "2b5f3b13a285f81c",
+    "date": "2026-12-09",
+    "ticker": "IDXX",
+    "name": "IDEXX Laboratories, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "IDEXX Laboratories, Inc. sale del Top 10 (antes en el puesto #5)."
+  },
+  {
+    "id": "12a643672d7204de",
+    "date": "2026-12-09",
+    "ticker": "MTD",
+    "name": "Mettler-Toledo International Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Mettler-Toledo International Inc. sale del Top 10 (antes en el puesto #6)."
+  },
+  {
+    "id": "8bd47c08d8e3cb0c",
+    "date": "2026-12-09",
+    "ticker": "ACN",
+    "name": "Accenture plc",
+    "category": "modelo",
+    "type": "objetivo_bajado",
+    "description": "Precio objetivo de nuestro modelo revisado de 307.97 $ a 287.98 $ (-6.5%)."
+  },
+  {
+    "id": "c484e22a8144b08b",
+    "date": "2026-12-09",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Regeneron Pharmaceuticals, Inc. entra en el Top 10 (puesto #3) con precio objetivo de 1216.43 $ (+16.1% a 3 meses)."
+  },
+  {
+    "id": "89c9337f9c8776e3",
+    "date": "2026-12-09",
+    "ticker": "MU",
+    "name": "Micron Technology, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Micron Technology, Inc. entra en el Top 10 (puesto #4) con precio objetivo de 958.05 $ (+35.0% a 3 meses)."
+  },
+  {
+    "id": "654307a1e50d59b4",
+    "date": "2026-12-09",
+    "ticker": "APH",
+    "name": "Amphenol Corporation",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Amphenol Corporation entra en el Top 10 (puesto #7) con precio objetivo de 90.95 $ (+19.5% a 3 meses)."
+  },
+  {
     "id": "799ebdb914ec1043",
     "date": "2026-12-08",
     "ticker": "MU",
@@ -3834,6 +3897,114 @@
     "description": "Resultados del 2026-11-02: BPA real 4.01 $ vs estimado 3.71 $ (sorpresa +8.0%)."
   },
   {
+    "id": "a6776adc1ef0ddf9",
+    "date": "2026-11-02",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Leerink Partners sube su precio objetivo de 835.00 $ a 997.00 $ (mantiene Market Perform)."
+  },
+  {
+    "id": "cb126fd70f4e8ce9",
+    "date": "2026-11-02",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Bernstein sube su precio objetivo de 756.00 $ a 812.00 $ (mantiene Market Perform)."
+  },
+  {
+    "id": "1ec797a3e68d8469",
+    "date": "2026-11-02",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Morgan Stanley sube su precio objetivo de 779.00 $ a 855.00 $ (mantiene Equal-Weight)."
+  },
+  {
+    "id": "cdc502a90aebe9e6",
+    "date": "2026-11-02",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Truist Securities sube su precio objetivo de 780.00 $ a 982.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "3125fa55eeab762c",
+    "date": "2026-11-02",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "RBC Capital sube su precio objetivo de 810.00 $ a 913.00 $ (mantiene Sector Perform)."
+  },
+  {
+    "id": "64eb161a3a45a309",
+    "date": "2026-11-02",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Guggenheim sube su precio objetivo de 1030.00 $ a 1100.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "6f42fb2dd7230765",
+    "date": "2026-11-02",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Wells Fargo sube su precio objetivo de 750.00 $ a 925.00 $ (mantiene Equal-Weight)."
+  },
+  {
+    "id": "3f4550f66b4ff90e",
+    "date": "2026-11-02",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Evercore ISI Group sube su precio objetivo de 900.00 $ a 1075.00 $ (mantiene Outperform)."
+  },
+  {
+    "id": "292a65d20165ec83",
+    "date": "2026-11-02",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Canaccord Genuity sube su precio objetivo de 922.00 $ a 1175.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "2ec8f4e34cae9278",
+    "date": "2026-11-02",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Cantor Fitzgerald sube su precio objetivo de 795.00 $ a 980.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "6b265684c8032d92",
+    "date": "2026-11-02",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Baird sube su precio objetivo de 761.00 $ a 875.00 $ (mantiene Neutral)."
+  },
+  {
+    "id": "ca4c2e91ed75099f",
+    "date": "2026-11-02",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "B of A Securities sube su precio objetivo de 908.00 $ a 1030.00 $ (mantiene Buy)."
+  },
+  {
     "id": "1446ba9ecf8c7920",
     "date": "2026-10-31",
     "ticker": "APH",
@@ -3904,6 +4075,15 @@
     "category": "analista",
     "type": "objetivo_analista_bajado",
     "description": "UBS baja su precio objetivo de 255.00 $ a 230.00 $ (mantiene Neutral)."
+  },
+  {
+    "id": "71f0c4b4b4305ea3",
+    "date": "2026-10-31",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "JP Morgan sube su precio objetivo de 950.00 $ a 1050.00 $ (mantiene Overweight)."
   },
   {
     "id": "7257dacaa41b97df",
@@ -4237,6 +4417,24 @@
     "category": "resultados",
     "type": "resultados_positivos",
     "description": "Resultados del 2026-10-30: BPA real 3.63 $ vs estimado 3.43 $ (sorpresa +5.7%)."
+  },
+  {
+    "id": "e830b1f696616ad7",
+    "date": "2026-10-30",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Citigroup sube su precio objetivo de 740.00 $ a 825.00 $ (mantiene Neutral)."
+  },
+  {
+    "id": "be8f933dbc87259e",
+    "date": "2026-10-30",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "resultados",
+    "type": "resultados_positivos",
+    "description": "Resultados del 2026-10-30: BPA real 20.07 $ vs estimado 16.25 $ (sorpresa +23.5%)."
   },
   {
     "id": "5ce7e2babb997275",
@@ -4885,6 +5083,15 @@
     "category": "analista",
     "type": "objetivo_analista_subido",
     "description": "Keybanc sube su precio objetivo de 178.00 $ a 190.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "40a9a16c162cf0c1",
+    "date": "2026-10-28",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Canaccord Genuity sube su precio objetivo de 875.00 $ a 922.00 $ (mantiene Buy)."
   },
   {
     "id": "256f48203f313a2c",
@@ -6165,6 +6372,15 @@
     "description": "Oppenheimer sube la recomendacion de Perform a Outperform. Precio objetivo: 130.00 $."
   },
   {
+    "id": "a02bbfe61ebbd8da",
+    "date": "2026-10-21",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "TD Cowen sube su precio objetivo de 960.00 $ a 980.00 $ (mantiene Buy)."
+  },
+  {
     "id": "becd22de87f9aba3",
     "date": "2026-10-20",
     "ticker": "TEAM",
@@ -6642,6 +6858,15 @@
     "description": "Barclays baja su precio objetivo de 124.00 $ a 123.00 $ (mantiene Overweight)."
   },
   {
+    "id": "1cccedeca3fba765",
+    "date": "2026-10-19",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Piper Sandler sube su precio objetivo de 854.00 $ a 865.00 $ (mantiene Overweight)."
+  },
+  {
     "id": "45d9cf86794a23c7",
     "date": "2026-10-16",
     "ticker": "WDAY",
@@ -7063,6 +7288,15 @@
     "category": "analista",
     "type": "objetivo_analista_subido",
     "description": "Citigroup sube su precio objetivo de 410.00 $ a 440.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "d0e2a21b385941fe",
+    "date": "2026-10-15",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "upgrade_analista",
+    "description": "UBS sube la recomendacion de Neutral a Buy. Precio objetivo: 978.00 $."
   },
   {
     "id": "571db89acfc9be10",
@@ -8433,6 +8667,15 @@
     "description": "Jefferies baja su precio objetivo de 550.00 $ a 375.00 $ (mantiene Buy)."
   },
   {
+    "id": "1493c5161c88a14c",
+    "date": "2026-10-08",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "RBC Capital sube su precio objetivo de 737.00 $ a 810.00 $ (mantiene Sector Perform)."
+  },
+  {
     "id": "daddb5665b8967d7",
     "date": "2026-10-07",
     "ticker": "MU",
@@ -8964,6 +9207,24 @@
     "description": "Barclays sube su precio objetivo de 1575.00 $ a 1700.00 $ (mantiene Overweight)."
   },
   {
+    "id": "e023364d9fb911d4",
+    "date": "2026-10-07",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Truist Securities sube su precio objetivo de 772.00 $ a 780.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "8651ec61f7787b38",
+    "date": "2026-10-07",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Morgan Stanley sube su precio objetivo de 758.00 $ a 779.00 $ (mantiene Equal-Weight)."
+  },
+  {
     "id": "bc9922fa4dfdbf6d",
     "date": "2026-10-06",
     "ticker": "IT",
@@ -9196,6 +9457,15 @@
     "category": "analista",
     "type": "objetivo_analista_subido",
     "description": "Goldman Sachs sube su precio objetivo de 452.00 $ a 487.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "953104c1b404753e",
+    "date": "2026-10-06",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "JP Morgan sube su precio objetivo de 900.00 $ a 950.00 $ (mantiene Overweight)."
   },
   {
     "id": "3078b12474b12218",
@@ -9979,6 +10249,24 @@
     "category": "analista",
     "type": "upgrade_analista",
     "description": "Goldman Sachs sube la recomendacion de Neutral a Buy. Precio objetivo: 69.00 $."
+  },
+  {
+    "id": "b78026d9d243ffab",
+    "date": "2026-10-01",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Jefferies sube su precio objetivo de 870.00 $ a 930.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "d0791b576f1f3a82",
+    "date": "2026-10-01",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "upgrade_analista",
+    "description": "Argus Research sube la recomendacion de Hold a Buy. Precio objetivo: 850.00 $."
   },
   {
     "id": "bb6be41fb62f9065",

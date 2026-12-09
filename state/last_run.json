@@ -2,71 +2,71 @@
   "ACN": {
     "rank": 1,
     "name": "Accenture plc",
-    "target_price": 307.97,
-    "upside_pct": 22.2,
-    "total_score": 90.0
+    "target_price": 287.98,
+    "upside_pct": 18.7,
+    "total_score": 85.1
   },
   "CBOE": {
     "rank": 2,
     "name": "Cboe Global Markets, Inc.",
-    "target_price": 453.89,
-    "upside_pct": 16.8,
+    "target_price": 451.42,
+    "upside_pct": 17.2,
     "total_score": 84.5
   },
-  "PCTY": {
+  "REGN": {
     "rank": 3,
-    "name": "Paylocity Holding Corporation",
-    "target_price": 219.26,
-    "upside_pct": 16.3,
-    "total_score": 79.7
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "target_price": 1216.43,
+    "upside_pct": 16.1,
+    "total_score": 84.1
+  },
+  "MU": {
+    "rank": 4,
+    "name": "Micron Technology, Inc.",
+    "target_price": 958.05,
+    "upside_pct": 35.0,
+    "total_score": 80.1
   },
   "APP": {
-    "rank": 4,
+    "rank": 5,
     "name": "AppLovin Corporation",
-    "target_price": 524.53,
-    "upside_pct": 21.0,
+    "target_price": 512.3,
+    "upside_pct": 18.6,
     "total_score": 79.3
   },
-  "IDXX": {
-    "rank": 5,
-    "name": "IDEXX Laboratories, Inc.",
-    "target_price": 867.56,
-    "upside_pct": 20.1,
-    "total_score": 78.4
-  },
-  "MTD": {
-    "rank": 6,
-    "name": "Mettler-Toledo International Inc.",
-    "target_price": 2004.28,
-    "upside_pct": 16.6,
-    "total_score": 77.7
-  },
   "EPAM": {
-    "rank": 7,
+    "rank": 6,
     "name": "EPAM Systems, Inc.",
-    "target_price": 197.82,
-    "upside_pct": 21.2,
+    "target_price": 189.98,
+    "upside_pct": 19.4,
+    "total_score": 75.6
+  },
+  "APH": {
+    "rank": 7,
+    "name": "Amphenol Corporation",
+    "target_price": 90.95,
+    "upside_pct": 19.5,
     "total_score": 75.6
   },
   "NWSA": {
     "rank": 8,
     "name": "News Corporation",
-    "target_price": 31.71,
-    "upside_pct": 17.2,
+    "target_price": 31.57,
+    "upside_pct": 17.9,
     "total_score": 75.3
   },
   "GNRC": {
     "rank": 9,
     "name": "Generac Holdings Inc.",
-    "target_price": 250.95,
-    "upside_pct": 18.0,
+    "target_price": 252.84,
+    "upside_pct": 16.8,
     "total_score": 75.1
   },
   "HPE": {
     "rank": 10,
     "name": "Hewlett Packard Enterprise Company",
-    "target_price": 55.79,
-    "upside_pct": 18.2,
+    "target_price": 55.41,
+    "upside_pct": 19.3,
     "total_score": 74.1
   }
 }
