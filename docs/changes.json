@@ -1,5 +1,32 @@
 [
   {
+    "id": "0b695d4cf96b526a",
+    "date": "2026-12-09",
+    "ticker": "PANW",
+    "name": "Palo Alto Networks, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Palo Alto Networks, Inc. sale del Top 10 (antes en el puesto #6)."
+  },
+  {
+    "id": "438d1d3dfef73208",
+    "date": "2026-12-09",
+    "ticker": "APP",
+    "name": "AppLovin Corporation",
+    "category": "modelo",
+    "type": "objetivo_subido",
+    "description": "Precio objetivo de nuestro modelo revisado de 470.92 $ a 524.53 $ (+11.4%)."
+  },
+  {
+    "id": "fc21c0721dc46b8d",
+    "date": "2026-12-09",
+    "ticker": "IDXX",
+    "name": "IDEXX Laboratories, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "IDEXX Laboratories, Inc. entra en el Top 10 (puesto #5) con precio objetivo de 867.56 $ (+20.1% a 3 meses)."
+  },
+  {
     "id": "799ebdb914ec1043",
     "date": "2026-12-08",
     "ticker": "MU",
@@ -3528,6 +3555,24 @@
     "description": "Keybanc sube la recomendacion de Sector Weight a Overweight. Precio objetivo: 237.00 $."
   },
   {
+    "id": "532e429481560ec1",
+    "date": "2026-11-03",
+    "ticker": "IDXX",
+    "name": "IDEXX Laboratories, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Morgan Stanley sube su precio objetivo de 805.00 $ a 810.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "75656b700ee94ec1",
+    "date": "2026-11-03",
+    "ticker": "IDXX",
+    "name": "IDEXX Laboratories, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "UBS sube su precio objetivo de 627.00 $ a 700.00 $ (mantiene Neutral)."
+  },
+  {
     "id": "e92006ed0cd610b4",
     "date": "2026-11-02",
     "ticker": "IT",
@@ -3778,6 +3823,15 @@
     "category": "resultados",
     "type": "resultados_positivos",
     "description": "Resultados del 2026-11-02: BPA real 5.86 $ vs estimado 5.60 $ (sorpresa +4.6%)."
+  },
+  {
+    "id": "e14794a755cdb90c",
+    "date": "2026-11-02",
+    "ticker": "IDXX",
+    "name": "IDEXX Laboratories, Inc.",
+    "category": "resultados",
+    "type": "resultados_positivos",
+    "description": "Resultados del 2026-11-02: BPA real 4.01 $ vs estimado 3.71 $ (sorpresa +8.0%)."
   },
   {
     "id": "1446ba9ecf8c7920",
@@ -5065,6 +5119,15 @@
     "category": "analista",
     "type": "objetivo_analista_subido",
     "description": "Citigroup sube su precio objetivo de 168.00 $ a 208.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "656c75ef0393bd4e",
+    "date": "2026-10-27",
+    "ticker": "IDXX",
+    "name": "IDEXX Laboratories, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "UBS baja su precio objetivo de 670.00 $ a 627.00 $ (mantiene Neutral)."
   },
   {
     "id": "1c50e1b32721b2de",
@@ -6694,6 +6757,15 @@
     "category": "analista",
     "type": "objetivo_analista_bajado",
     "description": "Wells Fargo baja su precio objetivo de 1180.00 $ a 865.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "297eabc547b03645",
+    "date": "2026-10-16",
+    "ticker": "IDXX",
+    "name": "IDEXX Laboratories, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "JP Morgan baja su precio objetivo de 775.00 $ a 750.00 $ (mantiene Overweight)."
   },
   {
     "id": "9940f122643503f3",
@@ -12112,59 +12184,5 @@
     "category": "analista",
     "type": "upgrade_analista",
     "description": "Wells Fargo sube la recomendacion de Equal-Weight a Overweight. Precio objetivo: 475.00 $."
-  },
-  {
-    "id": "88082c2a8366766e",
-    "date": "2026-09-09",
-    "ticker": "DELL",
-    "name": "Dell Technologies Inc.",
-    "category": "modelo",
-    "type": "objetivo_subido",
-    "description": "Precio objetivo de nuestro modelo revisado de 623.13 $ a 660.52 $ (+6.0%)."
-  },
-  {
-    "id": "4dccf7f8bffb5861",
-    "date": "2026-09-09",
-    "ticker": "DELL",
-    "name": "Dell Technologies Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Evercore ISI Group sube su precio objetivo de 575.00 $ a 650.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "2bfeb7486e079735",
-    "date": "2026-09-09",
-    "ticker": "ORCL",
-    "name": "Oracle Corporation",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "Scotiabank baja su precio objetivo de 241.00 $ a 215.00 $ (mantiene Sector Outperform)."
-  },
-  {
-    "id": "75f3c497e432975f",
-    "date": "2026-09-09",
-    "ticker": "NEM",
-    "name": "Newmont Corporation",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "Bernstein baja su precio objetivo de 147.00 $ a 144.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "500e58add603bf78",
-    "date": "2026-09-09",
-    "ticker": "ILMN",
-    "name": "Illumina, Inc.",
-    "category": "analista",
-    "type": "upgrade_analista",
-    "description": "UBS sube la recomendacion de Neutral a Buy. Precio objetivo: 260.00 $."
-  },
-  {
-    "id": "301aa5f87ea0b23c",
-    "date": "2026-09-09",
-    "ticker": "APH",
-    "name": "Amphenol Corporation",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "TD Cowen baja su precio objetivo de 175.00 $ a 90.00 $ (mantiene Hold)."
   }
 ]

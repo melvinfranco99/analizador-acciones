@@ -2,50 +2,50 @@
   "ACN": {
     "rank": 1,
     "name": "Accenture plc",
-    "target_price": 311.5,
-    "upside_pct": 22.8,
+    "target_price": 307.97,
+    "upside_pct": 22.2,
     "total_score": 90.0
   },
   "CBOE": {
     "rank": 2,
     "name": "Cboe Global Markets, Inc.",
-    "target_price": 444.51,
-    "upside_pct": 15.9,
-    "total_score": 82.8
+    "target_price": 453.89,
+    "upside_pct": 16.8,
+    "total_score": 84.5
   },
   "PCTY": {
     "rank": 3,
     "name": "Paylocity Holding Corporation",
-    "target_price": 220.17,
-    "upside_pct": 16.5,
+    "target_price": 219.26,
+    "upside_pct": 16.3,
     "total_score": 79.7
   },
   "APP": {
     "rank": 4,
     "name": "AppLovin Corporation",
-    "target_price": 470.92,
-    "upside_pct": 16.3,
+    "target_price": 524.53,
+    "upside_pct": 21.0,
     "total_score": 79.3
   },
-  "MTD": {
+  "IDXX": {
     "rank": 5,
-    "name": "Mettler-Toledo International Inc.",
-    "target_price": 1991.56,
-    "upside_pct": 16.3,
-    "total_score": 77.7
+    "name": "IDEXX Laboratories, Inc.",
+    "target_price": 867.56,
+    "upside_pct": 20.1,
+    "total_score": 78.4
   },
-  "PANW": {
+  "MTD": {
     "rank": 6,
-    "name": "Palo Alto Networks, Inc.",
-    "target_price": 583.78,
-    "upside_pct": 21.6,
-    "total_score": 76.3
+    "name": "Mettler-Toledo International Inc.",
+    "target_price": 2004.28,
+    "upside_pct": 16.6,
+    "total_score": 77.7
   },
   "EPAM": {
     "rank": 7,
     "name": "EPAM Systems, Inc.",
-    "target_price": 199.44,
-    "upside_pct": 21.5,
+    "target_price": 197.82,
+    "upside_pct": 21.2,
     "total_score": 75.6
   },
   "NWSA": {
@@ -58,15 +58,15 @@
   "GNRC": {
     "rank": 9,
     "name": "Generac Holdings Inc.",
-    "target_price": 250.62,
-    "upside_pct": 18.2,
+    "target_price": 250.95,
+    "upside_pct": 18.0,
     "total_score": 75.1
   },
   "HPE": {
     "rank": 10,
     "name": "Hewlett Packard Enterprise Company",
-    "target_price": 55.69,
-    "upside_pct": 18.5,
+    "target_price": 55.79,
+    "upside_pct": 18.2,
     "total_score": 74.1
   }
 }
