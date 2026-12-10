@@ -1,27 +1,105 @@
 {
-  "generated_at": "2026-12-09T20:22:07",
-  "duration_seconds": 20.7,
+  "generated_at": "2026-12-10T13:58:00",
+  "duration_seconds": 28.7,
   "universe_size": 436,
   "tickers_with_data": 421,
   "candidates_analyzed": 350,
-  "candidates_below_threshold": 303,
+  "candidates_below_threshold": 306,
   "min_monthly_return_pct": 5.0,
   "min_upside_pct_3m": 15.8,
-  "benchmark_return_3m": -5.5,
-  "eur_usd_rate": 1.0862481594085693,
+  "benchmark_return_3m": -4.4,
+  "eur_usd_rate": 1.0847163200378418,
   "results": [
+    {
+      "ticker": "CCL",
+      "name": "Carnival Corporation Ltd.",
+      "sector": "Consumer Cyclical",
+      "industry": "Travel Services",
+      "price": 29.8,
+      "price_eur": 27.47,
+      "target_price": 34.76,
+      "target_price_eur": 32.05,
+      "upside_pct": 16.6,
+      "stop_loss": 27.75,
+      "stop_loss_eur": 25.58,
+      "stop_loss_pct": 6.9,
+      "technical_score": 100.0,
+      "fundamental_score": 76.1,
+      "total_score": 89.2,
+      "technical_breakdown": {
+        "trend": 100,
+        "momentum": 100,
+        "macd": 100,
+        "relative_strength": 100
+      },
+      "fundamental_breakdown": {
+        "valuation": 100,
+        "growth": 55,
+        "profitability": 75,
+        "analyst_consensus": 78.5
+      },
+      "rationale": [
+        "Potencial estimado a 3 meses: +16.6% (~+5.3%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el momentum tecnico reciente).",
+        "Tendencia alcista clara: precio por encima de sus medias de 50 y 200 sesiones.",
+        "MACD en cruce alcista con impulso creciente.",
+        "Valoracion contenida (PER 12.8x).",
+        "Consenso de 27 analistas con precio objetivo medio de 34.04."
+      ],
+      "pe": 12.7897,
+      "num_analysts": 27,
+      "rank": 1
+    },
+    {
+      "ticker": "REGN",
+      "name": "Regeneron Pharmaceuticals, Inc.",
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "price": 1052.01,
+      "price_eur": 969.85,
+      "target_price": 1224.3,
+      "target_price_eur": 1128.68,
+      "upside_pct": 16.4,
+      "stop_loss": 995.55,
+      "stop_loss_eur": 917.8,
+      "stop_loss_pct": 5.4,
+      "technical_score": 92.5,
+      "fundamental_score": 84.5,
+      "total_score": 88.9,
+      "technical_breakdown": {
+        "trend": 100,
+        "momentum": 70,
+        "macd": 100,
+        "relative_strength": 100
+      },
+      "fundamental_breakdown": {
+        "valuation": 75,
+        "growth": 100,
+        "profitability": 100,
+        "analyst_consensus": 63.1
+      },
+      "rationale": [
+        "Potencial estimado a 3 meses: +16.4% (~+5.2%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el momentum tecnico reciente).",
+        "Tendencia alcista clara: precio por encima de sus medias de 50 y 200 sesiones.",
+        "RSI en zona de sobrecompra (72); posible correccion a corto plazo.",
+        "MACD en cruce alcista con impulso creciente.",
+        "Crecimiento de ingresos solido (36.3% interanual)."
+      ],
+      "pe": 22.701986,
+      "num_analysts": 28,
+      "rank": 2
+    },
     {
       "ticker": "ACN",
       "name": "Accenture plc",
       "sector": "Technology",
       "industry": "Information Technology Services",
-      "price": 242.57,
-      "price_eur": 223.31,
-      "target_price": 287.98,
-      "target_price_eur": 265.11,
-      "upside_pct": 18.7,
-      "stop_loss": 220.38,
-      "stop_loss_eur": 202.88,
+      "price": 243.7,
+      "price_eur": 224.67,
+      "target_price": 290.1,
+      "target_price_eur": 267.44,
+      "upside_pct": 19.0,
+      "stop_loss": 221.45,
+      "stop_loss_eur": 204.15,
       "stop_loss_pct": 9.1,
       "technical_score": 91.2,
       "fundamental_score": 77.7,
@@ -39,27 +117,26 @@
         "analyst_consensus": 55.7
       },
       "rationale": [
-        "Potencial estimado a 3 meses: +18.7% (~+5.9%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el momentum tecnico reciente).",
+        "Potencial estimado a 3 meses: +19.0% (~+6.0%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el momentum tecnico reciente).",
         "Tendencia alcista clara: precio por encima de sus medias de 50 y 200 sesiones.",
-        "Valoracion contenida (PER 17.6x).",
         "Consenso de 25 analistas con precio objetivo medio de 244.92."
       ],
-      "pe": 17.612663,
+      "pe": 18.574696,
       "num_analysts": 25,
-      "rank": 1
+      "rank": 3
     },
     {
       "ticker": "CBOE",
       "name": "Cboe Global Markets, Inc.",
       "sector": "Financial Services",
       "industry": "Financial Data & Stock Exchanges",
-      "price": 385.27,
-      "price_eur": 354.68,
-      "target_price": 451.42,
-      "target_price_eur": 415.58,
-      "upside_pct": 17.2,
-      "stop_loss": 363.09,
-      "stop_loss_eur": 334.26,
+      "price": 383.82,
+      "price_eur": 353.84,
+      "target_price": 448.75,
+      "target_price_eur": 413.7,
+      "upside_pct": 16.9,
+      "stop_loss": 361.53,
+      "stop_loss_eur": 333.29,
       "stop_loss_pct": 5.8,
       "technical_score": 92.5,
       "fundamental_score": 74.8,
@@ -77,67 +154,28 @@
         "analyst_consensus": 49.2
       },
       "rationale": [
-        "Potencial estimado a 3 meses: +17.2% (~+5.4%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el momentum tecnico reciente).",
+        "Potencial estimado a 3 meses: +16.9% (~+5.3%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el momentum tecnico reciente).",
         "Tendencia alcista clara: precio por encima de sus medias de 50 y 200 sesiones.",
         "MACD en cruce alcista con impulso creciente.",
         "Crecimiento de ingresos solido (19.0% interanual).",
         "Consenso de 15 analistas con precio objetivo medio de 369.33."
       ],
-      "pe": 27.055477,
+      "pe": 27.672676,
       "num_analysts": 15,
-      "rank": 2
-    },
-    {
-      "ticker": "REGN",
-      "name": "Regeneron Pharmaceuticals, Inc.",
-      "sector": "Healthcare",
-      "industry": "Biotechnology",
-      "price": 1047.7,
-      "price_eur": 964.51,
-      "target_price": 1216.43,
-      "target_price_eur": 1119.85,
-      "upside_pct": 16.1,
-      "stop_loss": 991.24,
-      "stop_loss_eur": 912.54,
-      "stop_loss_pct": 5.4,
-      "technical_score": 83.8,
-      "fundamental_score": 84.5,
-      "total_score": 84.1,
-      "technical_breakdown": {
-        "trend": 100,
-        "momentum": 70,
-        "macd": 65,
-        "relative_strength": 100
-      },
-      "fundamental_breakdown": {
-        "valuation": 75,
-        "growth": 100,
-        "profitability": 100,
-        "analyst_consensus": 63.1
-      },
-      "rationale": [
-        "Potencial estimado a 3 meses: +16.1% (~+5.1%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el momentum tecnico reciente).",
-        "Tendencia alcista clara: precio por encima de sus medias de 50 y 200 sesiones.",
-        "RSI en zona de sobrecompra (71); posible correccion a corto plazo.",
-        "Crecimiento de ingresos solido (36.3% interanual).",
-        "Consenso de 28 analistas con precio objetivo medio de 1000.69."
-      ],
-      "pe": 22.608976,
-      "num_analysts": 28,
-      "rank": 3
+      "rank": 4
     },
     {
       "ticker": "MU",
       "name": "Micron Technology, Inc.",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "price": 709.67,
-      "price_eur": 653.32,
-      "target_price": 958.05,
-      "target_price_eur": 881.98,
+      "price": 739.08,
+      "price_eur": 681.36,
+      "target_price": 997.76,
+      "target_price_eur": 919.83,
       "upside_pct": 35.0,
-      "stop_loss": 603.22,
-      "stop_loss_eur": 555.32,
+      "stop_loss": 628.22,
+      "stop_loss_eur": 579.16,
       "stop_loss_pct": 15.0,
       "technical_score": 65.0,
       "fundamental_score": 98.6,
@@ -158,26 +196,26 @@
         "Potencial estimado a 3 meses: +35.0% (~+10.5%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el consenso de precio objetivo de analistas).",
         "MACD en cruce alcista con impulso creciente.",
         "Crecimiento de ingresos solido (379.3% interanual).",
-        "Valoracion contenida (PER 9.7x).",
+        "Valoracion contenida (PER 8.9x).",
         "Consenso de 45 analistas con precio objetivo medio de 1450.58."
       ],
-      "pe": 9.742553,
+      "pe": 8.948784,
       "num_analysts": 45,
-      "rank": 4
+      "rank": 5
     },
     {
       "ticker": "APP",
       "name": "AppLovin Corporation",
       "sector": "Communication Services",
       "industry": "Advertising Agencies",
-      "price": 431.78,
-      "price_eur": 397.5,
-      "target_price": 512.3,
-      "target_price_eur": 471.62,
-      "upside_pct": 18.6,
-      "stop_loss": 379.91,
-      "stop_loss_eur": 349.75,
-      "stop_loss_pct": 12.0,
+      "price": 437.0,
+      "price_eur": 402.87,
+      "target_price": 522.12,
+      "target_price_eur": 481.34,
+      "upside_pct": 19.5,
+      "stop_loss": 385.12,
+      "stop_loss_eur": 355.04,
+      "stop_loss_pct": 11.9,
       "technical_score": 76.8,
       "fundamental_score": 82.3,
       "total_score": 79.3,
@@ -194,27 +232,141 @@
         "analyst_consensus": 79.4
       },
       "rationale": [
-        "Potencial estimado a 3 meses: +18.6% (~+5.9%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el momentum tecnico reciente).",
+        "Potencial estimado a 3 meses: +19.5% (~+6.1%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el momentum tecnico reciente).",
         "Crecimiento de ingresos solido (55.5% interanual).",
         "Consenso de 33 analistas con precio objetivo medio de 466.44."
       ],
-      "pe": 26.11064,
+      "pe": 29.191717,
       "num_analysts": 33,
-      "rank": 5
+      "rank": 6
+    },
+    {
+      "ticker": "MTD",
+      "name": "Mettler-Toledo International Inc.",
+      "sector": "Healthcare",
+      "industry": "Diagnostics & Research",
+      "price": 1712.7,
+      "price_eur": 1578.94,
+      "target_price": 2001.67,
+      "target_price_eur": 1845.34,
+      "upside_pct": 16.9,
+      "stop_loss": 1628.72,
+      "stop_loss_eur": 1501.52,
+      "stop_loss_pct": 4.9,
+      "technical_score": 88.8,
+      "fundamental_score": 64.6,
+      "total_score": 77.9,
+      "technical_breakdown": {
+        "trend": 100,
+        "momentum": 100,
+        "macd": 55,
+        "relative_strength": 100
+      },
+      "fundamental_breakdown": {
+        "valuation": 30,
+        "growth": 80,
+        "profitability": 100,
+        "analyst_consensus": 52.5
+      },
+      "rationale": [
+        "Potencial estimado a 3 meses: +16.9% (~+5.3%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el momentum tecnico reciente).",
+        "Tendencia alcista clara: precio por encima de sus medias de 50 y 200 sesiones.",
+        "Consenso de 13 analistas con precio objetivo medio de 1757.69."
+      ],
+      "pe": 36.82434,
+      "num_analysts": 13,
+      "rank": 7
+    },
+    {
+      "ticker": "HPE",
+      "name": "Hewlett Packard Enterprise Company",
+      "sector": "Technology",
+      "industry": "Communication Equipment",
+      "price": 47.15,
+      "price_eur": 43.47,
+      "target_price": 55.77,
+      "target_price_eur": 51.41,
+      "upside_pct": 18.3,
+      "stop_loss": 40.27,
+      "stop_loss_eur": 37.12,
+      "stop_loss_pct": 14.6,
+      "technical_score": 70.0,
+      "fundamental_score": 85.2,
+      "total_score": 76.8,
+      "technical_breakdown": {
+        "trend": 40,
+        "momentum": 100,
+        "macd": 100,
+        "relative_strength": 40
+      },
+      "fundamental_breakdown": {
+        "valuation": 75,
+        "growth": 100,
+        "profitability": 75,
+        "analyst_consensus": 85.6
+      },
+      "rationale": [
+        "Potencial estimado a 3 meses: +18.3% (~+5.8%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el consenso de precio objetivo de analistas).",
+        "MACD en cruce alcista con impulso creciente.",
+        "Crecimiento de ingresos solido (50.3% interanual).",
+        "Valoracion contenida (PER 15.4x).",
+        "Consenso de 21 analistas con precio objetivo medio de 64.39."
+      ],
+      "pe": 15.358307,
+      "num_analysts": 21,
+      "rank": 8
+    },
+    {
+      "ticker": "DVN",
+      "name": "Devon Energy Corporation",
+      "sector": "Energy",
+      "industry": "Oil & Gas E&P",
+      "price": 43.45,
+      "price_eur": 40.06,
+      "target_price": 51.23,
+      "target_price_eur": 47.23,
+      "upside_pct": 17.9,
+      "stop_loss": 40.8,
+      "stop_loss_eur": 37.61,
+      "stop_loss_pct": 6.1,
+      "technical_score": 61.2,
+      "fundamental_score": 93.8,
+      "total_score": 75.9,
+      "technical_breakdown": {
+        "trend": 40,
+        "momentum": 100,
+        "macd": 65,
+        "relative_strength": 40
+      },
+      "fundamental_breakdown": {
+        "valuation": 100,
+        "growth": 100,
+        "profitability": 75,
+        "analyst_consensus": 95.3
+      },
+      "rationale": [
+        "Potencial estimado a 3 meses: +17.9% (~+5.6%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el consenso de precio objetivo de analistas).",
+        "Crecimiento de ingresos solido (74.0% interanual).",
+        "Valoracion contenida (PER 10.2x).",
+        "Consenso de 28 analistas con precio objetivo medio de 59.00."
+      ],
+      "pe": 10.199531,
+      "num_analysts": 28,
+      "rank": 9
     },
     {
       "ticker": "EPAM",
       "name": "EPAM Systems, Inc.",
       "sector": "Technology",
       "industry": "Information Technology Services",
-      "price": 159.05,
-      "price_eur": 146.43,
-      "target_price": 189.98,
-      "target_price_eur": 174.9,
-      "upside_pct": 19.4,
+      "price": 159.75,
+      "price_eur": 147.27,
+      "target_price": 191.3,
+      "target_price_eur": 176.36,
+      "upside_pct": 19.7,
       "stop_loss": 148.39,
-      "stop_loss_eur": 136.61,
-      "stop_loss_pct": 6.7,
+      "stop_loss_eur": 136.8,
+      "stop_loss_pct": 7.1,
       "technical_score": 80.0,
       "fundamental_score": 70.3,
       "total_score": 75.6,
@@ -231,162 +383,12 @@
         "analyst_consensus": 70.1
       },
       "rationale": [
-        "Potencial estimado a 3 meses: +19.4% (~+6.1%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el momentum tecnico reciente).",
+        "Potencial estimado a 3 meses: +19.7% (~+6.2%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el momentum tecnico reciente).",
         "Tendencia alcista clara: precio por encima de sus medias de 50 y 200 sesiones.",
         "Consenso de 17 analistas con precio objetivo medio de 175.06."
       ],
-      "pe": 20.184643,
+      "pe": 20.480768,
       "num_analysts": 17,
-      "rank": 6
-    },
-    {
-      "ticker": "APH",
-      "name": "Amphenol Corporation",
-      "sector": "Technology",
-      "industry": "Electronic Components",
-      "price": 76.11,
-      "price_eur": 70.07,
-      "target_price": 90.95,
-      "target_price_eur": 83.73,
-      "upside_pct": 19.5,
-      "stop_loss": 68.37,
-      "stop_loss_eur": 62.94,
-      "stop_loss_pct": 10.2,
-      "technical_score": 67.2,
-      "fundamental_score": 85.9,
-      "total_score": 75.6,
-      "technical_breakdown": {
-        "trend": 40,
-        "momentum": 100,
-        "macd": 65,
-        "relative_strength": 70
-      },
-      "fundamental_breakdown": {
-        "valuation": 50,
-        "growth": 100,
-        "profitability": 100,
-        "analyst_consensus": 93.7
-      },
-      "rationale": [
-        "Potencial estimado a 3 meses: +19.5% (~+6.1%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el consenso de precio objetivo de analistas).",
-        "Crecimiento de ingresos solido (65.1% interanual).",
-        "Consenso de 19 analistas con precio objetivo medio de 105.79."
-      ],
-      "pe": 32.67382,
-      "num_analysts": 19,
-      "rank": 7
-    },
-    {
-      "ticker": "NWSA",
-      "name": "News Corporation",
-      "sector": "Communication Services",
-      "industry": "Entertainment",
-      "price": 26.77,
-      "price_eur": 24.65,
-      "target_price": 31.57,
-      "target_price_eur": 29.06,
-      "upside_pct": 17.9,
-      "stop_loss": 25.41,
-      "stop_loss_eur": 23.39,
-      "stop_loss_pct": 5.1,
-      "technical_score": 70.0,
-      "fundamental_score": 81.7,
-      "total_score": 75.3,
-      "technical_breakdown": {
-        "trend": 40,
-        "momentum": 100,
-        "macd": 100,
-        "relative_strength": 40
-      },
-      "fundamental_breakdown": {
-        "valuation": 75,
-        "growth": 100,
-        "profitability": 50,
-        "analyst_consensus": 91.7
-      },
-      "rationale": [
-        "Potencial estimado a 3 meses: +17.9% (~+5.6%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el consenso de precio objetivo de analistas).",
-        "MACD en cruce alcista con impulso creciente.",
-        "Consenso de 9 analistas con precio objetivo medio de 36.37."
-      ],
-      "pe": 23.919643,
-      "num_analysts": 9,
-      "rank": 8
-    },
-    {
-      "ticker": "GNRC",
-      "name": "Generac Holdings Inc.",
-      "sector": "Industrials",
-      "industry": "Specialty Industrial Machinery",
-      "price": 216.46,
-      "price_eur": 199.27,
-      "target_price": 252.84,
-      "target_price_eur": 232.76,
-      "upside_pct": 16.8,
-      "stop_loss": 193.23,
-      "stop_loss_eur": 177.89,
-      "stop_loss_pct": 10.7,
-      "technical_score": 79.2,
-      "fundamental_score": 70.1,
-      "total_score": 75.1,
-      "technical_breakdown": {
-        "trend": 60,
-        "momentum": 100,
-        "macd": 65,
-        "relative_strength": 100
-      },
-      "fundamental_breakdown": {
-        "valuation": 30,
-        "growth": 100,
-        "profitability": 50,
-        "analyst_consensus": 90.5
-      },
-      "rationale": [
-        "Potencial estimado a 3 meses: +16.8% (~+5.3%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el consenso de precio objetivo de analistas).",
-        "Crecimiento de ingresos solido (16.2% interanual).",
-        "Consenso de 18 analistas con precio objetivo medio de 289.22."
-      ],
-      "pe": 42.773174,
-      "num_analysts": 18,
-      "rank": 9
-    },
-    {
-      "ticker": "HPE",
-      "name": "Hewlett Packard Enterprise Company",
-      "sector": "Technology",
-      "industry": "Communication Equipment",
-      "price": 46.43,
-      "price_eur": 42.74,
-      "target_price": 55.41,
-      "target_price_eur": 51.01,
-      "upside_pct": 19.3,
-      "stop_loss": 39.56,
-      "stop_loss_eur": 36.42,
-      "stop_loss_pct": 14.8,
-      "technical_score": 65.0,
-      "fundamental_score": 85.2,
-      "total_score": 74.1,
-      "technical_breakdown": {
-        "trend": 40,
-        "momentum": 100,
-        "macd": 100,
-        "relative_strength": 15
-      },
-      "fundamental_breakdown": {
-        "valuation": 75,
-        "growth": 100,
-        "profitability": 75,
-        "analyst_consensus": 85.6
-      },
-      "rationale": [
-        "Potencial estimado a 3 meses: +19.3% (~+6.1%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el consenso de precio objetivo de analistas).",
-        "MACD en cruce alcista con impulso creciente.",
-        "Crecimiento de ingresos solido (50.3% interanual).",
-        "Valoracion contenida (PER 15.1x).",
-        "Consenso de 21 analistas con precio objetivo medio de 64.39."
-      ],
-      "pe": 15.130294,
-      "num_analysts": 21,
       "rank": 10
     }
   ]

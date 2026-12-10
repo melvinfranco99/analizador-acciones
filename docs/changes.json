@@ -1,5 +1,59 @@
 [
   {
+    "id": "2c4a905aa5e35ee1",
+    "date": "2026-12-10",
+    "ticker": "APH",
+    "name": "Amphenol Corporation",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Amphenol Corporation sale del Top 10 (antes en el puesto #7)."
+  },
+  {
+    "id": "47e71d687f1d10ac",
+    "date": "2026-12-10",
+    "ticker": "NWSA",
+    "name": "News Corporation",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "News Corporation sale del Top 10 (antes en el puesto #8)."
+  },
+  {
+    "id": "4b0df23e8c4b2fe2",
+    "date": "2026-12-10",
+    "ticker": "GNRC",
+    "name": "Generac Holdings Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Generac Holdings Inc. sale del Top 10 (antes en el puesto #9)."
+  },
+  {
+    "id": "c909c8ca0788222b",
+    "date": "2026-12-10",
+    "ticker": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Carnival Corporation Ltd. entra en el Top 10 (puesto #1) con precio objetivo de 34.76 $ (+16.6% a 3 meses)."
+  },
+  {
+    "id": "2388c10b11260f84",
+    "date": "2026-12-10",
+    "ticker": "MTD",
+    "name": "Mettler-Toledo International Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Mettler-Toledo International Inc. entra en el Top 10 (puesto #7) con precio objetivo de 2001.67 $ (+16.9% a 3 meses)."
+  },
+  {
+    "id": "5a2daa4f15871703",
+    "date": "2026-12-10",
+    "ticker": "DVN",
+    "name": "Devon Energy Corporation",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Devon Energy Corporation entra en el Top 10 (puesto #9) con precio objetivo de 51.23 $ (+17.9% a 3 meses)."
+  },
+  {
     "id": "0b695d4cf96b526a",
     "date": "2026-12-09",
     "ticker": "PANW",
@@ -10269,6 +10323,33 @@
     "description": "Argus Research sube la recomendacion de Hold a Buy. Precio objetivo: 850.00 $."
   },
   {
+    "id": "e518371234a72853",
+    "date": "2026-10-01",
+    "ticker": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Freedom Broker sube su precio objetivo de 35.00 $ a 36.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "0a5ca6d0bd2af39c",
+    "date": "2026-10-01",
+    "ticker": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "Argus Research baja su precio objetivo de 35.00 $ a 30.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "69a47ca0111a5898",
+    "date": "2026-10-01",
+    "ticker": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "Wells Fargo baja su precio objetivo de 36.00 $ a 34.00 $ (mantiene Overweight)."
+  },
+  {
     "id": "bb6be41fb62f9065",
     "date": "2026-09-30",
     "ticker": "IT",
@@ -10413,6 +10494,42 @@
     "description": "Citigroup baja su precio objetivo de 60.00 $ a 58.00 $ (mantiene Buy)."
   },
   {
+    "id": "9fff574b6aa4d36f",
+    "date": "2026-09-30",
+    "ticker": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Morgan Stanley sube su precio objetivo de 31.00 $ a 32.50 $ (mantiene Overweight)."
+  },
+  {
+    "id": "b456f2ab5375d389",
+    "date": "2026-09-30",
+    "ticker": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Susquehanna sube su precio objetivo de 28.00 $ a 29.00 $ (mantiene Positive)."
+  },
+  {
+    "id": "b7e68ec90ada2d36",
+    "date": "2026-09-30",
+    "ticker": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "Mizuho baja su precio objetivo de 39.00 $ a 38.00 $ (mantiene Outperform)."
+  },
+  {
+    "id": "7d66e8ce1de1de64",
+    "date": "2026-09-30",
+    "ticker": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "BNP Paribas baja su precio objetivo de 33.00 $ a 31.00 $ (mantiene Outperform)."
+  },
+  {
     "id": "009dda56fd136c9d",
     "date": "2026-09-29",
     "ticker": "CRM",
@@ -10483,6 +10600,15 @@
     "category": "analista",
     "type": "objetivo_analista_bajado",
     "description": "Barclays baja su precio objetivo de 215.00 $ a 200.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "036af189cc2fa87e",
+    "date": "2026-09-29",
+    "ticker": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "category": "resultados",
+    "type": "resultados_positivos",
+    "description": "Resultados del 2026-09-29: BPA real 1.43 $ vs estimado 1.35 $ (sorpresa +5.9%)."
   },
   {
     "id": "4774e295bf9ba3c6",
@@ -10836,6 +10962,24 @@
     "description": "BNP Paribas sube la recomendacion de Underperform a Neutral. Precio objetivo: 420.00 $."
   },
   {
+    "id": "484e5bb35f8cebd8",
+    "date": "2026-09-24",
+    "ticker": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "JP Morgan baja su precio objetivo de 43.00 $ a 39.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "7043030649ca50b0",
+    "date": "2026-09-24",
+    "ticker": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "Susquehanna baja su precio objetivo de 33.00 $ a 28.00 $ (mantiene Positive)."
+  },
+  {
     "id": "c5a3d5376b95a5a5",
     "date": "2026-09-23",
     "ticker": "MDB",
@@ -11131,6 +11275,15 @@
     "category": "analista",
     "type": "objetivo_analista_bajado",
     "description": "Piper Sandler baja su precio objetivo de 132.00 $ a 125.00 $ (mantiene Neutral)."
+  },
+  {
+    "id": "c1f7e5e25df7dba0",
+    "date": "2026-09-22",
+    "ticker": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "TD Cowen baja su precio objetivo de 34.00 $ a 32.00 $ (mantiene Buy)."
   },
   {
     "id": "ba6d037cbceab4e1",
@@ -11664,6 +11817,15 @@
     "description": "Raymond James sube su precio objetivo de 248.00 $ a 255.00 $ (mantiene Strong Buy)."
   },
   {
+    "id": "629abd8c1246450b",
+    "date": "2026-09-17",
+    "ticker": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "Goldman Sachs baja su precio objetivo de 35.00 $ a 30.00 $ (mantiene Buy)."
+  },
+  {
     "id": "281e465efda2bae2",
     "date": "2026-09-16",
     "ticker": "GDDY",
@@ -11745,6 +11907,24 @@
     "description": "UBS sube su precio objetivo de 85.00 $ a 90.00 $ (mantiene Neutral)."
   },
   {
+    "id": "65f7c3c4b7c62521",
+    "date": "2026-09-16",
+    "ticker": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "Stifel baja su precio objetivo de 37.00 $ a 35.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "07cbe2c3bf2f5977",
+    "date": "2026-09-16",
+    "ticker": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "Barclays baja su precio objetivo de 35.00 $ a 33.00 $ (mantiene Overweight)."
+  },
+  {
     "id": "e3b09d794f1ca067",
     "date": "2026-09-15",
     "ticker": "ZBRA",
@@ -11806,6 +11986,15 @@
     "category": "analista",
     "type": "upgrade_analista",
     "description": "Wells Fargo sube la recomendacion de Underweight a Equal-Weight. Precio objetivo: 525.00 $."
+  },
+  {
+    "id": "cff08d12ec6793f7",
+    "date": "2026-09-15",
+    "ticker": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "Deutsche Bank baja su precio objetivo de 34.00 $ a 29.00 $ (mantiene Hold)."
   },
   {
     "id": "e893d3fc62601c5f",
@@ -12114,6 +12303,15 @@
     "description": "Ascendiant Capital baja su precio objetivo de 42.00 $ a 24.00 $ (mantiene Buy)."
   },
   {
+    "id": "b6a5180aa7d5d6c3",
+    "date": "2026-09-14",
+    "ticker": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "Wells Fargo baja su precio objetivo de 38.00 $ a 36.00 $ (mantiene Overweight)."
+  },
+  {
     "id": "14b2d913a1596ab2",
     "date": "2026-09-11",
     "ticker": "NEM",
@@ -12319,158 +12517,5 @@
     "category": "analista",
     "type": "objetivo_analista_subido",
     "description": "Evercore ISI Group sube su precio objetivo de 65.00 $ a 70.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "b6291541dbc994b1",
-    "date": "2026-09-10",
-    "ticker": "WDC",
-    "name": "Western Digital Corporation",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Western Digital Corporation sale del Top 10 (antes en el puesto #10)."
-  },
-  {
-    "id": "110e145cdf8ab4e3",
-    "date": "2026-09-10",
-    "ticker": "HPQ",
-    "name": "HP Inc.",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "HP Inc. entra en el Top 10 (puesto #7) con precio objetivo de 37.69 $ (+16.4% a 3 meses)."
-  },
-  {
-    "id": "d7123548623f9efb",
-    "date": "2026-09-10",
-    "ticker": "CRM",
-    "name": "Salesforce, Inc.",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Salesforce, Inc. sale del Top 10 (antes en el puesto #4)."
-  },
-  {
-    "id": "c78a9f520daab776",
-    "date": "2026-09-10",
-    "ticker": "PSX",
-    "name": "Phillips 66",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Phillips 66 sale del Top 10 (antes en el puesto #6)."
-  },
-  {
-    "id": "a43a7ebebc9ad51c",
-    "date": "2026-09-10",
-    "ticker": "ORCL",
-    "name": "Oracle Corporation",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Oracle Corporation sale del Top 10 (antes en el puesto #10)."
-  },
-  {
-    "id": "53df0f5fd702aab0",
-    "date": "2026-09-10",
-    "ticker": "NEM",
-    "name": "Newmont Corporation",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Newmont Corporation entra en el Top 10 (puesto #4) con precio objetivo de 149.38 $ (+18.2% a 3 meses)."
-  },
-  {
-    "id": "57b9f4c3a1f9d534",
-    "date": "2026-09-10",
-    "ticker": "STX",
-    "name": "Seagate Technology Holdings plc",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Seagate Technology Holdings plc entra en el Top 10 (puesto #9) con precio objetivo de 987.69 $ (+16.1% a 3 meses)."
-  },
-  {
-    "id": "5f10074ef9aa8b5c",
-    "date": "2026-09-10",
-    "ticker": "REGN",
-    "name": "Regeneron Pharmaceuticals, Inc.",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Regeneron Pharmaceuticals, Inc. entra en el Top 10 (puesto #10) con precio objetivo de 921.66 $ (+16.1% a 3 meses)."
-  },
-  {
-    "id": "28ea0a448b93b9e7",
-    "date": "2026-09-10",
-    "ticker": "REGN",
-    "name": "Regeneron Pharmaceuticals, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "HSBC sube su precio objetivo de 800.00 $ a 920.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "33806b0ec8ae0a4a",
-    "date": "2026-09-10",
-    "ticker": "VLO",
-    "name": "Valero Energy Corporation",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Valero Energy Corporation sale del Top 10 (antes en el puesto #8)."
-  },
-  {
-    "id": "9c3d6574cb0e8623",
-    "date": "2026-09-10",
-    "ticker": "STX",
-    "name": "Seagate Technology Holdings plc",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Seagate Technology Holdings plc sale del Top 10 (antes en el puesto #9)."
-  },
-  {
-    "id": "3028f2729e7e35f7",
-    "date": "2026-09-10",
-    "ticker": "PSX",
-    "name": "Phillips 66",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Phillips 66 entra en el Top 10 (puesto #3) con precio objetivo de 314.11 $ (+21.5% a 3 meses)."
-  },
-  {
-    "id": "667ce147aa9480b4",
-    "date": "2026-09-10",
-    "ticker": "CRM",
-    "name": "Salesforce, Inc.",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Salesforce, Inc. entra en el Top 10 (puesto #10) con precio objetivo de 294.68 $ (+21.3% a 3 meses)."
-  },
-  {
-    "id": "afb94cfc4d67c2a3",
-    "date": "2026-09-10",
-    "ticker": "ORCL",
-    "name": "Oracle Corporation",
-    "category": "resultados",
-    "type": "resultados_positivos",
-    "description": "Resultados del 2026-09-10: BPA real 1.92 $ vs estimado 1.74 $ (sorpresa +10.4%)."
-  },
-  {
-    "id": "b62cac1bccaf643b",
-    "date": "2026-09-10",
-    "ticker": "PDD",
-    "name": "PDD Holdings Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "JP Morgan baja su precio objetivo de 110.00 $ a 95.00 $ (mantiene Neutral)."
-  },
-  {
-    "id": "0947e6606a0dbd8d",
-    "date": "2026-09-10",
-    "ticker": "META",
-    "name": "Meta Platforms, Inc.",
-    "category": "analista",
-    "type": "upgrade_analista",
-    "description": "JP Morgan sube la recomendacion de Neutral a Overweight. Precio objetivo: 820.00 $."
-  },
-  {
-    "id": "eeb475f45b01d7a2",
-    "date": "2026-09-10",
-    "ticker": "SNPS",
-    "name": "Synopsys, Inc.",
-    "category": "analista",
-    "type": "upgrade_analista",
-    "description": "Wells Fargo sube la recomendacion de Equal-Weight a Overweight. Precio objetivo: 475.00 $."
   }
 ]

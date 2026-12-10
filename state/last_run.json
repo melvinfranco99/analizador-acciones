@@ -1,72 +1,72 @@
 {
-  "ACN": {
+  "CCL": {
     "rank": 1,
+    "name": "Carnival Corporation Ltd.",
+    "target_price": 34.76,
+    "upside_pct": 16.6,
+    "total_score": 89.2
+  },
+  "REGN": {
+    "rank": 2,
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "target_price": 1224.3,
+    "upside_pct": 16.4,
+    "total_score": 88.9
+  },
+  "ACN": {
+    "rank": 3,
     "name": "Accenture plc",
-    "target_price": 287.98,
-    "upside_pct": 18.7,
+    "target_price": 290.1,
+    "upside_pct": 19.0,
     "total_score": 85.1
   },
   "CBOE": {
-    "rank": 2,
+    "rank": 4,
     "name": "Cboe Global Markets, Inc.",
-    "target_price": 451.42,
-    "upside_pct": 17.2,
+    "target_price": 448.75,
+    "upside_pct": 16.9,
     "total_score": 84.5
   },
-  "REGN": {
-    "rank": 3,
-    "name": "Regeneron Pharmaceuticals, Inc.",
-    "target_price": 1216.43,
-    "upside_pct": 16.1,
-    "total_score": 84.1
-  },
   "MU": {
-    "rank": 4,
+    "rank": 5,
     "name": "Micron Technology, Inc.",
-    "target_price": 958.05,
+    "target_price": 997.76,
     "upside_pct": 35.0,
     "total_score": 80.1
   },
   "APP": {
-    "rank": 5,
+    "rank": 6,
     "name": "AppLovin Corporation",
-    "target_price": 512.3,
-    "upside_pct": 18.6,
+    "target_price": 522.12,
+    "upside_pct": 19.5,
     "total_score": 79.3
   },
-  "EPAM": {
-    "rank": 6,
-    "name": "EPAM Systems, Inc.",
-    "target_price": 189.98,
-    "upside_pct": 19.4,
-    "total_score": 75.6
-  },
-  "APH": {
+  "MTD": {
     "rank": 7,
-    "name": "Amphenol Corporation",
-    "target_price": 90.95,
-    "upside_pct": 19.5,
-    "total_score": 75.6
-  },
-  "NWSA": {
-    "rank": 8,
-    "name": "News Corporation",
-    "target_price": 31.57,
-    "upside_pct": 17.9,
-    "total_score": 75.3
-  },
-  "GNRC": {
-    "rank": 9,
-    "name": "Generac Holdings Inc.",
-    "target_price": 252.84,
-    "upside_pct": 16.8,
-    "total_score": 75.1
+    "name": "Mettler-Toledo International Inc.",
+    "target_price": 2001.67,
+    "upside_pct": 16.9,
+    "total_score": 77.9
   },
   "HPE": {
-    "rank": 10,
+    "rank": 8,
     "name": "Hewlett Packard Enterprise Company",
-    "target_price": 55.41,
-    "upside_pct": 19.3,
-    "total_score": 74.1
+    "target_price": 55.77,
+    "upside_pct": 18.3,
+    "total_score": 76.8
+  },
+  "DVN": {
+    "rank": 9,
+    "name": "Devon Energy Corporation",
+    "target_price": 51.23,
+    "upside_pct": 17.9,
+    "total_score": 75.9
+  },
+  "EPAM": {
+    "rank": 10,
+    "name": "EPAM Systems, Inc.",
+    "target_price": 191.3,
+    "upside_pct": 19.7,
+    "total_score": 75.6
   }
 }
