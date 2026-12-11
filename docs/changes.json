@@ -1,5 +1,77 @@
 [
   {
+    "id": "eefa984af97e66a0",
+    "date": "2026-12-11",
+    "ticker": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Carnival Corporation Ltd. sale del Top 10 (antes en el puesto #1)."
+  },
+  {
+    "id": "9ae9a5c7eb819503",
+    "date": "2026-12-11",
+    "ticker": "MTD",
+    "name": "Mettler-Toledo International Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Mettler-Toledo International Inc. sale del Top 10 (antes en el puesto #7)."
+  },
+  {
+    "id": "c9b4059064d48605",
+    "date": "2026-12-11",
+    "ticker": "HPE",
+    "name": "Hewlett Packard Enterprise Company",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Hewlett Packard Enterprise Company sale del Top 10 (antes en el puesto #8)."
+  },
+  {
+    "id": "b0c770bb961b7f26",
+    "date": "2026-12-11",
+    "ticker": "DVN",
+    "name": "Devon Energy Corporation",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Devon Energy Corporation sale del Top 10 (antes en el puesto #9)."
+  },
+  {
+    "id": "3e0e0e8ac10bdf91",
+    "date": "2026-12-11",
+    "ticker": "PANW",
+    "name": "Palo Alto Networks, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Palo Alto Networks, Inc. entra en el Top 10 (puesto #5) con precio objetivo de 511.15 $ (+16.4% a 3 meses)."
+  },
+  {
+    "id": "a36f6c5ac638762d",
+    "date": "2026-12-11",
+    "ticker": "HWM",
+    "name": "Howmet Aerospace Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Howmet Aerospace Inc. entra en el Top 10 (puesto #6) con precio objetivo de 258.91 $ (+16.6% a 3 meses)."
+  },
+  {
+    "id": "7de764e4e4d7842a",
+    "date": "2026-12-11",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Zscaler, Inc. entra en el Top 10 (puesto #9) con precio objetivo de 340.28 $ (+29.7% a 3 meses)."
+  },
+  {
+    "id": "201c6cbf316a0d5b",
+    "date": "2026-12-11",
+    "ticker": "PTC",
+    "name": "PTC Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "PTC Inc. entra en el Top 10 (puesto #10) con precio objetivo de 245.23 $ (+25.0% a 3 meses)."
+  },
+  {
     "id": "2c4a905aa5e35ee1",
     "date": "2026-12-10",
     "ticker": "APH",
@@ -12310,212 +12382,5 @@
     "category": "analista",
     "type": "objetivo_analista_bajado",
     "description": "Wells Fargo baja su precio objetivo de 38.00 $ a 36.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "14b2d913a1596ab2",
-    "date": "2026-09-11",
-    "ticker": "NEM",
-    "name": "Newmont Corporation",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Newmont Corporation sale del Top 10 (antes en el puesto #6)."
-  },
-  {
-    "id": "f42d7099623bf2d9",
-    "date": "2026-09-11",
-    "ticker": "REGN",
-    "name": "Regeneron Pharmaceuticals, Inc.",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Regeneron Pharmaceuticals, Inc. sale del Top 10 (antes en el puesto #9)."
-  },
-  {
-    "id": "743ae0cda82b5103",
-    "date": "2026-09-11",
-    "ticker": "CRM",
-    "name": "Salesforce, Inc.",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Salesforce, Inc. sale del Top 10 (antes en el puesto #10)."
-  },
-  {
-    "id": "71510cd2bbaefb38",
-    "date": "2026-09-11",
-    "ticker": "MPC",
-    "name": "Marathon Petroleum Corporation",
-    "category": "modelo",
-    "type": "objetivo_subido",
-    "description": "Precio objetivo de nuestro modelo revisado de 489.46 $ a 517.19 $ (+5.7%)."
-  },
-  {
-    "id": "7c1a2c65287636ff",
-    "date": "2026-09-11",
-    "ticker": "DELL",
-    "name": "Dell Technologies Inc.",
-    "category": "modelo",
-    "type": "objetivo_subido",
-    "description": "Precio objetivo de nuestro modelo revisado de 600.89 $ a 683.64 $ (+13.8%)."
-  },
-  {
-    "id": "cb23b606e72d65c7",
-    "date": "2026-09-11",
-    "ticker": "VLO",
-    "name": "Valero Energy Corporation",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Valero Energy Corporation entra en el Top 10 (puesto #6) con precio objetivo de 507.30 $ (+27.9% a 3 meses)."
-  },
-  {
-    "id": "80d0f374c174ee7e",
-    "date": "2026-09-11",
-    "ticker": "HPQ",
-    "name": "HP Inc.",
-    "category": "modelo",
-    "type": "objetivo_subido",
-    "description": "Precio objetivo de nuestro modelo revisado de 38.27 $ a 42.40 $ (+10.8%)."
-  },
-  {
-    "id": "084d97e7953a8edc",
-    "date": "2026-09-11",
-    "ticker": "ORCL",
-    "name": "Oracle Corporation",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Oracle Corporation entra en el Top 10 (puesto #9) con precio objetivo de 196.76 $ (+29.4% a 3 meses)."
-  },
-  {
-    "id": "0fa69038bf7a764d",
-    "date": "2026-09-11",
-    "ticker": "WDAY",
-    "name": "Workday, Inc.",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Workday, Inc. entra en el Top 10 (puesto #10) con precio objetivo de 224.16 $ (+21.0% a 3 meses)."
-  },
-  {
-    "id": "37ad8c6a45411aea",
-    "date": "2026-09-11",
-    "ticker": "ORCL",
-    "name": "Oracle Corporation",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "UBS sube su precio objetivo de 245.00 $ a 250.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "49a6484b05139652",
-    "date": "2026-09-11",
-    "ticker": "ORCL",
-    "name": "Oracle Corporation",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "RBC Capital baja su precio objetivo de 190.00 $ a 165.00 $ (mantiene Sector Perform)."
-  },
-  {
-    "id": "c5a70a7fd6905cec",
-    "date": "2026-09-11",
-    "ticker": "ORCL",
-    "name": "Oracle Corporation",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Barclays sube su precio objetivo de 250.00 $ a 252.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "84f3e1bfa6c81e4f",
-    "date": "2026-09-11",
-    "ticker": "ORCL",
-    "name": "Oracle Corporation",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "BMO Capital baja su precio objetivo de 220.00 $ a 195.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "fb7803158037c247",
-    "date": "2026-09-11",
-    "ticker": "VLO",
-    "name": "Valero Energy Corporation",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Valero Energy Corporation sale del Top 10 (antes en el puesto #6)."
-  },
-  {
-    "id": "8b5b2deb4ce8d639",
-    "date": "2026-09-11",
-    "ticker": "ORCL",
-    "name": "Oracle Corporation",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Oracle Corporation sale del Top 10 (antes en el puesto #9)."
-  },
-  {
-    "id": "79686280ab4f76e8",
-    "date": "2026-09-11",
-    "ticker": "WDAY",
-    "name": "Workday, Inc.",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Workday, Inc. sale del Top 10 (antes en el puesto #10)."
-  },
-  {
-    "id": "4333e7cb4ecdfb19",
-    "date": "2026-09-11",
-    "ticker": "HPE",
-    "name": "Hewlett Packard Enterprise Company",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Hewlett Packard Enterprise Company entra en el Top 10 (puesto #1) con precio objetivo de 72.35 $ (+16.5% a 3 meses)."
-  },
-  {
-    "id": "4790e68b63d36306",
-    "date": "2026-09-11",
-    "ticker": "IQV",
-    "name": "IQVIA Holdings Inc.",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "IQVIA Holdings Inc. entra en el Top 10 (puesto #7) con precio objetivo de 320.11 $ (+22.3% a 3 meses)."
-  },
-  {
-    "id": "ee980e27949c134f",
-    "date": "2026-09-11",
-    "ticker": "CRM",
-    "name": "Salesforce, Inc.",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Salesforce, Inc. entra en el Top 10 (puesto #9) con precio objetivo de 308.20 $ (+24.4% a 3 meses)."
-  },
-  {
-    "id": "7f5ece48c9208215",
-    "date": "2026-09-11",
-    "ticker": "NOW",
-    "name": "ServiceNow, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Needham sube su precio objetivo de 115.00 $ a 155.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "24455e37702b994a",
-    "date": "2026-09-11",
-    "ticker": "ORCL",
-    "name": "Oracle Corporation",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "Stifel baja su precio objetivo de 220.00 $ a 200.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "fa868aa2e1f6285e",
-    "date": "2026-09-11",
-    "ticker": "WYNN",
-    "name": "Wynn Resorts, Limited",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "UBS baja su precio objetivo de 145.00 $ a 138.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "75ee89f560e34014",
-    "date": "2026-09-11",
-    "ticker": "OXY",
-    "name": "Occidental Petroleum Corporation",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Evercore ISI Group sube su precio objetivo de 65.00 $ a 70.00 $ (mantiene Outperform)."
   }
 ]

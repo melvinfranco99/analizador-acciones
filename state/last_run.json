@@ -1,72 +1,72 @@
 {
-  "CCL": {
+  "ACN": {
     "rank": 1,
-    "name": "Carnival Corporation Ltd.",
-    "target_price": 34.76,
-    "upside_pct": 16.6,
-    "total_score": 89.2
+    "name": "Accenture plc",
+    "target_price": 277.95,
+    "upside_pct": 15.8,
+    "total_score": 85.1
   },
   "REGN": {
     "rank": 2,
     "name": "Regeneron Pharmaceuticals, Inc.",
-    "target_price": 1224.3,
-    "upside_pct": 16.4,
-    "total_score": 88.9
-  },
-  "ACN": {
-    "rank": 3,
-    "name": "Accenture plc",
-    "target_price": 290.1,
-    "upside_pct": 19.0,
-    "total_score": 85.1
+    "target_price": 1204.67,
+    "upside_pct": 16.3,
+    "total_score": 84.1
   },
   "CBOE": {
-    "rank": 4,
+    "rank": 3,
     "name": "Cboe Global Markets, Inc.",
-    "target_price": 448.75,
-    "upside_pct": 16.9,
-    "total_score": 84.5
-  },
-  "MU": {
-    "rank": 5,
-    "name": "Micron Technology, Inc.",
-    "target_price": 997.76,
-    "upside_pct": 35.0,
-    "total_score": 80.1
+    "target_price": 435.7,
+    "upside_pct": 16.6,
+    "total_score": 83.8
   },
   "APP": {
-    "rank": 6,
+    "rank": 4,
     "name": "AppLovin Corporation",
-    "target_price": 522.12,
-    "upside_pct": 19.5,
-    "total_score": 79.3
+    "target_price": 515.78,
+    "upside_pct": 17.7,
+    "total_score": 81.3
   },
-  "MTD": {
-    "rank": 7,
-    "name": "Mettler-Toledo International Inc.",
-    "target_price": 2001.67,
-    "upside_pct": 16.9,
-    "total_score": 77.9
+  "PANW": {
+    "rank": 5,
+    "name": "Palo Alto Networks, Inc.",
+    "target_price": 511.15,
+    "upside_pct": 16.4,
+    "total_score": 77.2
   },
-  "HPE": {
-    "rank": 8,
-    "name": "Hewlett Packard Enterprise Company",
-    "target_price": 55.77,
-    "upside_pct": 18.3,
+  "HWM": {
+    "rank": 6,
+    "name": "Howmet Aerospace Inc.",
+    "target_price": 258.91,
+    "upside_pct": 16.6,
     "total_score": 76.8
   },
-  "DVN": {
-    "rank": 9,
-    "name": "Devon Energy Corporation",
-    "target_price": 51.23,
-    "upside_pct": 17.9,
-    "total_score": 75.9
-  },
   "EPAM": {
-    "rank": 10,
+    "rank": 7,
     "name": "EPAM Systems, Inc.",
-    "target_price": 191.3,
-    "upside_pct": 19.7,
+    "target_price": 184.33,
+    "upside_pct": 16.9,
     "total_score": 75.6
+  },
+  "MU": {
+    "rank": 8,
+    "name": "Micron Technology, Inc.",
+    "target_price": 958.19,
+    "upside_pct": 35.0,
+    "total_score": 75.3
+  },
+  "ZS": {
+    "rank": 9,
+    "name": "Zscaler, Inc.",
+    "target_price": 340.28,
+    "upside_pct": 29.7,
+    "total_score": 75.2
+  },
+  "PTC": {
+    "rank": 10,
+    "name": "PTC Inc.",
+    "target_price": 245.23,
+    "upside_pct": 25.0,
+    "total_score": 74.0
   }
 }
