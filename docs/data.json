@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T05:35:55",
-  "duration_seconds": 23.2,
+  "generated_at": "2026-12-12T21:53:27",
+  "duration_seconds": 21.5,
   "universe_size": 436,
   "tickers_with_data": 421,
   "candidates_analyzed": 350,
@@ -17,8 +17,8 @@
       "industry": "Semiconductors",
       "price": 350.8,
       "price_eur": 325.96,
-      "target_price": 427.34,
-      "target_price_eur": 397.08,
+      "target_price": 427.39,
+      "target_price_eur": 397.13,
       "upside_pct": 21.8,
       "stop_loss": 312.23,
       "stop_loss_eur": 290.12,
@@ -42,7 +42,7 @@
         "Potencial estimado a 3 meses: +21.8% (~+6.8%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el consenso de precio objetivo de analistas).",
         "MACD en cruce alcista con impulso creciente.",
         "Crecimiento de ingresos solido (96.7% interanual).",
-        "Consenso de 47 analistas con precio objetivo medio de 503.88."
+        "Consenso de 47 analistas con precio objetivo medio de 503.98."
       ],
       "pe": 37.679913,
       "num_analysts": 47,
@@ -80,10 +80,10 @@
         "Potencial estimado a 3 meses: +35.0% (~+10.5%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el consenso de precio objetivo de analistas).",
         "MACD en cruce alcista con impulso creciente.",
         "Crecimiento de ingresos solido (379.3% interanual).",
-        "Valoracion contenida (PER 9.5x).",
+        "Valoracion contenida (PER 10.2x).",
         "Consenso de 45 analistas con precio objetivo medio de 1431.69."
       ],
-      "pe": 9.548896,
+      "pe": 10.180949,
       "num_analysts": 45,
       "rank": 2
     },
@@ -215,8 +215,8 @@
       "stop_loss_eur": 207.31,
       "stop_loss_pct": 13.5,
       "technical_score": 91.2,
-      "fundamental_score": 55.7,
-      "total_score": 75.2,
+      "fundamental_score": 55.8,
+      "total_score": 75.3,
       "technical_breakdown": {
         "trend": 100,
         "momentum": 100,
@@ -227,7 +227,7 @@
         "valuation": 30,
         "growth": 100,
         "profitability": 20,
-        "analyst_consensus": 56.9
+        "analyst_consensus": 57.2
       },
       "rationale": [
         "Potencial estimado a 3 meses: +17.3% (~+5.5%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el momentum tecnico reciente).",
@@ -359,15 +359,15 @@
       "industry": "Entertainment",
       "price": 61.89,
       "price_eur": 57.51,
-      "target_price": 72.94,
-      "target_price_eur": 67.78,
-      "upside_pct": 17.9,
+      "target_price": 72.85,
+      "target_price_eur": 67.69,
+      "upside_pct": 17.7,
       "stop_loss": 57.82,
       "stop_loss_eur": 53.73,
       "stop_loss_pct": 6.6,
       "technical_score": 56.0,
-      "fundamental_score": 90.2,
-      "total_score": 71.4,
+      "fundamental_score": 90.1,
+      "total_score": 71.3,
       "technical_breakdown": {
         "trend": 10,
         "momentum": 100,
@@ -378,14 +378,14 @@
         "valuation": 75,
         "growth": 100,
         "profitability": 100,
-        "analyst_consensus": 85.9
+        "analyst_consensus": 85.6
       },
       "rationale": [
-        "Potencial estimado a 3 meses: +17.9% (~+5.6%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el consenso de precio objetivo de analistas).",
+        "Potencial estimado a 3 meses: +17.7% (~+5.6%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el consenso de precio objetivo de analistas).",
         "Tendencia bajista: precio por debajo de sus medias moviles principales.",
         "MACD en cruce alcista con impulso creciente.",
         "Valoracion contenida (PER 17.9x).",
-        "Consenso de 44 analistas con precio objetivo medio de 83.99."
+        "Consenso de 44 analistas con precio objetivo medio de 83.81."
       ],
       "pe": 17.887283,
       "num_analysts": 44,
