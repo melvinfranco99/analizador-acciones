@@ -1,72 +1,72 @@
 {
-  "ACN": {
+  "AVGO": {
     "rank": 1,
-    "name": "Accenture plc",
-    "target_price": 277.95,
-    "upside_pct": 15.8,
-    "total_score": 85.1
-  },
-  "REGN": {
-    "rank": 2,
-    "name": "Regeneron Pharmaceuticals, Inc.",
-    "target_price": 1204.67,
-    "upside_pct": 16.3,
-    "total_score": 84.1
-  },
-  "CBOE": {
-    "rank": 3,
-    "name": "Cboe Global Markets, Inc.",
-    "target_price": 435.7,
-    "upside_pct": 16.6,
-    "total_score": 83.8
-  },
-  "APP": {
-    "rank": 4,
-    "name": "AppLovin Corporation",
-    "target_price": 515.78,
-    "upside_pct": 17.7,
-    "total_score": 81.3
-  },
-  "PANW": {
-    "rank": 5,
-    "name": "Palo Alto Networks, Inc.",
-    "target_price": 511.15,
-    "upside_pct": 16.4,
-    "total_score": 77.2
-  },
-  "HWM": {
-    "rank": 6,
-    "name": "Howmet Aerospace Inc.",
-    "target_price": 258.91,
-    "upside_pct": 16.6,
-    "total_score": 76.8
-  },
-  "EPAM": {
-    "rank": 7,
-    "name": "EPAM Systems, Inc.",
-    "target_price": 184.33,
-    "upside_pct": 16.9,
-    "total_score": 75.6
+    "name": "Broadcom Inc.",
+    "target_price": 427.34,
+    "upside_pct": 21.8,
+    "total_score": 81.8
   },
   "MU": {
-    "rank": 8,
+    "rank": 2,
     "name": "Micron Technology, Inc.",
-    "target_price": 958.19,
+    "target_price": 1021.61,
     "upside_pct": 35.0,
-    "total_score": 75.3
+    "total_score": 80.1
+  },
+  "APP": {
+    "rank": 3,
+    "name": "AppLovin Corporation",
+    "target_price": 525.22,
+    "upside_pct": 17.1,
+    "total_score": 80.0
+  },
+  "CBOE": {
+    "rank": 4,
+    "name": "Cboe Global Markets, Inc.",
+    "target_price": 434.29,
+    "upside_pct": 16.0,
+    "total_score": 77.7
+  },
+  "BKNG": {
+    "rank": 5,
+    "name": "Booking Holdings Inc.",
+    "target_price": 184.98,
+    "upside_pct": 19.0,
+    "total_score": 77.0
   },
   "ZS": {
-    "rank": 9,
+    "rank": 6,
     "name": "Zscaler, Inc.",
-    "target_price": 340.28,
-    "upside_pct": 29.7,
+    "target_price": 302.55,
+    "upside_pct": 17.3,
     "total_score": 75.2
   },
   "PTC": {
-    "rank": 10,
+    "rank": 7,
     "name": "PTC Inc.",
-    "target_price": 245.23,
-    "upside_pct": 25.0,
+    "target_price": 238.95,
+    "upside_pct": 21.8,
     "total_score": 74.0
+  },
+  "IDXX": {
+    "rank": 8,
+    "name": "IDEXX Laboratories, Inc.",
+    "target_price": 850.74,
+    "upside_pct": 19.7,
+    "total_score": 73.6
+  },
+  "MRNA": {
+    "rank": 9,
+    "name": "Moderna, Inc.",
+    "target_price": 305.97,
+    "upside_pct": 30.1,
+    "total_score": 73.3
+  },
+  "NFLX": {
+    "rank": 10,
+    "name": "Netflix, Inc.",
+    "target_price": 72.94,
+    "upside_pct": 17.9,
+    "total_score": 71.4
   }
 }
