@@ -1,5 +1,95 @@
 [
   {
+    "id": "7142882cc526eb0c",
+    "date": "2026-12-15",
+    "ticker": "APP",
+    "name": "AppLovin Corporation",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "AppLovin Corporation sale del Top 10 (antes en el puesto #3)."
+  },
+  {
+    "id": "748310bdaaf19189",
+    "date": "2026-12-15",
+    "ticker": "BKNG",
+    "name": "Booking Holdings Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Booking Holdings Inc. sale del Top 10 (antes en el puesto #5)."
+  },
+  {
+    "id": "16161298c1f6e954",
+    "date": "2026-12-15",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Zscaler, Inc. sale del Top 10 (antes en el puesto #6)."
+  },
+  {
+    "id": "c84b7a9509cb6581",
+    "date": "2026-12-15",
+    "ticker": "MRNA",
+    "name": "Moderna, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Moderna, Inc. sale del Top 10 (antes en el puesto #9)."
+  },
+  {
+    "id": "4fe9cd947ef14616",
+    "date": "2026-12-15",
+    "ticker": "NFLX",
+    "name": "Netflix, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Netflix, Inc. sale del Top 10 (antes en el puesto #10)."
+  },
+  {
+    "id": "c9d4b63c0c4f08ae",
+    "date": "2026-12-15",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Regeneron Pharmaceuticals, Inc. entra en el Top 10 (puesto #2) con precio objetivo de 1209.14 $ (+16.9% a 3 meses)."
+  },
+  {
+    "id": "787d8272f3d1a8cf",
+    "date": "2026-12-15",
+    "ticker": "PDD",
+    "name": "PDD Holdings Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "PDD Holdings Inc. entra en el Top 10 (puesto #3) con precio objetivo de 99.72 $ (+15.8% a 3 meses)."
+  },
+  {
+    "id": "a9dce21899812726",
+    "date": "2026-12-15",
+    "ticker": "WDC",
+    "name": "Western Digital Corporation",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Western Digital Corporation entra en el Top 10 (puesto #6) con precio objetivo de 425.72 $ (+35.0% a 3 meses)."
+  },
+  {
+    "id": "abfc0671a626eca2",
+    "date": "2026-12-15",
+    "ticker": "CDNS",
+    "name": "Cadence Design Systems, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Cadence Design Systems, Inc. entra en el Top 10 (puesto #9) con precio objetivo de 358.55 $ (+17.3% a 3 meses)."
+  },
+  {
+    "id": "ad6f18741c0281fa",
+    "date": "2026-12-15",
+    "ticker": "BIIB",
+    "name": "Biogen Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Biogen Inc. entra en el Top 10 (puesto #10) con precio objetivo de 358.77 $ (+19.5% a 3 meses)."
+  },
+  {
     "id": "cbafaa46942b1dbf",
     "date": "2026-12-12",
     "ticker": "ACN",
@@ -2610,6 +2700,15 @@
     "description": "Citigroup sube su precio objetivo de 208.00 $ a 214.00 $ (mantiene Buy)."
   },
   {
+    "id": "01bcb26f3aa6f091",
+    "date": "2026-11-09",
+    "ticker": "BIIB",
+    "name": "Biogen Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Piper Sandler sube su precio objetivo de 245.00 $ a 305.00 $ (mantiene Overweight)."
+  },
+  {
     "id": "4f7460bfc35275d6",
     "date": "2026-11-07",
     "ticker": "WYNN",
@@ -4239,6 +4338,24 @@
     "description": "B of A Securities sube su precio objetivo de 908.00 $ a 1030.00 $ (mantiene Buy)."
   },
   {
+    "id": "121ede76e857b9c6",
+    "date": "2026-11-02",
+    "ticker": "BIIB",
+    "name": "Biogen Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Guggenheim sube su precio objetivo de 280.00 $ a 300.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "04f053f57725700f",
+    "date": "2026-11-02",
+    "ticker": "BIIB",
+    "name": "Biogen Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "HC Wainwright & Co. sube su precio objetivo de 251.00 $ a 270.00 $ (mantiene Buy)."
+  },
+  {
     "id": "1446ba9ecf8c7920",
     "date": "2026-10-31",
     "ticker": "APH",
@@ -5022,6 +5139,96 @@
     "description": "Barclays baja la recomendacion de Overweight a Equal-Weight. Precio objetivo: 104.00 $."
   },
   {
+    "id": "20ca8fd924ef55a6",
+    "date": "2026-10-29",
+    "ticker": "BIIB",
+    "name": "Biogen Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Canaccord Genuity sube su precio objetivo de 248.00 $ a 272.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "0a0eeefda768b1ef",
+    "date": "2026-10-29",
+    "ticker": "BIIB",
+    "name": "Biogen Inc.",
+    "category": "analista",
+    "type": "upgrade_analista",
+    "description": "Argus Research sube la recomendacion de Hold a Buy. Precio objetivo: 280.00 $."
+  },
+  {
+    "id": "75f5810dc0c63ecb",
+    "date": "2026-10-29",
+    "ticker": "BIIB",
+    "name": "Biogen Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "RBC Capital sube su precio objetivo de 256.00 $ a 272.00 $ (mantiene Outperform)."
+  },
+  {
+    "id": "173cd3da26c5c5e5",
+    "date": "2026-10-29",
+    "ticker": "BIIB",
+    "name": "Biogen Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Morgan Stanley sube su precio objetivo de 231.00 $ a 238.00 $ (mantiene Equal-Weight)."
+  },
+  {
+    "id": "65906a8fb7b477ce",
+    "date": "2026-10-29",
+    "ticker": "BIIB",
+    "name": "Biogen Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "UBS sube su precio objetivo de 270.00 $ a 300.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "ab936f066c24d9f1",
+    "date": "2026-10-29",
+    "ticker": "BIIB",
+    "name": "Biogen Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "TD Cowen sube su precio objetivo de 250.00 $ a 260.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "4a6712da52dfbce2",
+    "date": "2026-10-29",
+    "ticker": "BIIB",
+    "name": "Biogen Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Wedbush sube su precio objetivo de 212.00 $ a 225.00 $ (mantiene Neutral)."
+  },
+  {
+    "id": "d44a9435aa5ef901",
+    "date": "2026-10-29",
+    "ticker": "BIIB",
+    "name": "Biogen Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Truist Securities sube su precio objetivo de 235.00 $ a 260.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "d28b3b085dbca437",
+    "date": "2026-10-29",
+    "ticker": "BIIB",
+    "name": "Biogen Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Baird sube su precio objetivo de 250.00 $ a 290.00 $ (mantiene Outperform)."
+  },
+  {
+    "id": "c257e68635ab0cf6",
+    "date": "2026-10-29",
+    "ticker": "BIIB",
+    "name": "Biogen Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Needham sube su precio objetivo de 256.00 $ a 290.00 $ (mantiene Buy)."
+  },
+  {
     "id": "d17c4723fecfac6f",
     "date": "2026-10-28",
     "ticker": "MSFT",
@@ -5328,6 +5535,24 @@
     "description": "Canaccord Genuity sube su precio objetivo de 875.00 $ a 922.00 $ (mantiene Buy)."
   },
   {
+    "id": "9517d4a09595639f",
+    "date": "2026-10-28",
+    "ticker": "BIIB",
+    "name": "Biogen Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Barclays sube su precio objetivo de 200.00 $ a 230.00 $ (mantiene Equal-Weight)."
+  },
+  {
+    "id": "dca524959a437171",
+    "date": "2026-10-28",
+    "ticker": "BIIB",
+    "name": "Biogen Inc.",
+    "category": "resultados",
+    "type": "resultados_positivos",
+    "description": "Resultados del 2026-10-28: BPA real 2.62 $ vs estimado 1.99 $ (sorpresa +31.5%)."
+  },
+  {
     "id": "256f48203f313a2c",
     "date": "2026-10-27",
     "ticker": "CRM",
@@ -5569,6 +5794,42 @@
     "category": "analista",
     "type": "objetivo_analista_bajado",
     "description": "UBS baja su precio objetivo de 670.00 $ a 627.00 $ (mantiene Neutral)."
+  },
+  {
+    "id": "7dcf44afa11f5882",
+    "date": "2026-10-27",
+    "ticker": "CDNS",
+    "name": "Cadence Design Systems, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Rosenblatt sube su precio objetivo de 420.00 $ a 425.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "36daebbb72594370",
+    "date": "2026-10-27",
+    "ticker": "CDNS",
+    "name": "Cadence Design Systems, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "JP Morgan sube su precio objetivo de 405.00 $ a 420.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "4bcc495fb1373637",
+    "date": "2026-10-27",
+    "ticker": "CDNS",
+    "name": "Cadence Design Systems, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Baird sube su precio objetivo de 420.00 $ a 440.00 $ (mantiene Outperform)."
+  },
+  {
+    "id": "ecef1cffdf8a37cd",
+    "date": "2026-10-27",
+    "ticker": "CDNS",
+    "name": "Cadence Design Systems, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Needham sube su precio objetivo de 400.00 $ a 430.00 $ (mantiene Buy)."
   },
   {
     "id": "1c50e1b32721b2de",
@@ -6426,6 +6687,15 @@
     "description": "Pivotal Research baja su precio objetivo de 70.00 $ a 65.00 $ (mantiene Hold)."
   },
   {
+    "id": "55ef18d4e825e3b5",
+    "date": "2026-10-22",
+    "ticker": "BIIB",
+    "name": "Biogen Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "B of A Securities sube su precio objetivo de 219.00 $ a 244.00 $ (mantiene Neutral)."
+  },
+  {
     "id": "7af8908e19e59d9d",
     "date": "2026-10-21",
     "ticker": "MSFT",
@@ -6768,6 +7038,15 @@
     "description": "B of A Securities baja su precio objetivo de 105.00 $ a 90.00 $ (mantiene Buy)."
   },
   {
+    "id": "4aa46567f6a234e5",
+    "date": "2026-10-21",
+    "ticker": "BIIB",
+    "name": "Biogen Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "TD Cowen sube su precio objetivo de 225.00 $ a 250.00 $ (mantiene Buy)."
+  },
+  {
     "id": "becd22de87f9aba3",
     "date": "2026-10-20",
     "ticker": "TEAM",
@@ -7027,6 +7306,15 @@
     "category": "resultados",
     "type": "resultados_positivos",
     "description": "Resultados del 2026-10-20: BPA real 0.87 $ vs estimado 0.82 $ (sorpresa +5.8%)."
+  },
+  {
+    "id": "b0dfb66ca46b923c",
+    "date": "2026-10-20",
+    "ticker": "BIIB",
+    "name": "Biogen Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Wells Fargo sube su precio objetivo de 250.00 $ a 310.00 $ (mantiene Overweight)."
   },
   {
     "id": "c3804cca21517150",
@@ -8793,6 +9081,15 @@
     "description": "Citigroup baja su precio objetivo de 172.00 $ a 148.00 $ (mantiene Buy)."
   },
   {
+    "id": "335e76defd6f8934",
+    "date": "2026-10-12",
+    "ticker": "BIIB",
+    "name": "Biogen Inc.",
+    "category": "analista",
+    "type": "upgrade_analista",
+    "description": "JP Morgan sube la recomendacion de Neutral a Overweight. Precio objetivo: 300.00 $."
+  },
+  {
     "id": "c08fd052669f175e",
     "date": "2026-10-09",
     "ticker": "ADSK",
@@ -8908,6 +9205,15 @@
     "category": "analista",
     "type": "upgrade_analista",
     "description": "Morgan Stanley sube la recomendacion de Underweight a Overweight. Precio objetivo: 358.00 $."
+  },
+  {
+    "id": "bf2fd091d5cbcc97",
+    "date": "2026-10-09",
+    "ticker": "BIIB",
+    "name": "Biogen Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "UBS sube su precio objetivo de 240.00 $ a 270.00 $ (mantiene Buy)."
   },
   {
     "id": "5d479a547381d39e",
@@ -9106,6 +9412,15 @@
     "category": "analista",
     "type": "objetivo_analista_bajado",
     "description": "Morgan Stanley baja su precio objetivo de 83.00 $ a 80.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "463dc93c52308f3e",
+    "date": "2026-10-08",
+    "ticker": "BIIB",
+    "name": "Biogen Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "RBC Capital baja su precio objetivo de 260.00 $ a 256.00 $ (mantiene Outperform)."
   },
   {
     "id": "daddb5665b8967d7",
@@ -12346,77 +12661,5 @@
     "category": "analista",
     "type": "objetivo_analista_bajado",
     "description": "Barclays baja su precio objetivo de 35.00 $ a 33.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "e3b09d794f1ca067",
-    "date": "2026-09-15",
-    "ticker": "ZBRA",
-    "name": "Zebra Technologies Corporation",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Needham sube su precio objetivo de 410.00 $ a 435.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "d067db64e222dec3",
-    "date": "2026-09-15",
-    "ticker": "HPQ",
-    "name": "HP Inc.",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "HP Inc. sale del Top 10 (antes en el puesto #10)."
-  },
-  {
-    "id": "8a32cccd188711fc",
-    "date": "2026-09-15",
-    "ticker": "MPC",
-    "name": "Marathon Petroleum Corporation",
-    "category": "modelo",
-    "type": "objetivo_subido",
-    "description": "Precio objetivo de nuestro modelo revisado de 497.19 $ a 542.21 $ (+9.1%)."
-  },
-  {
-    "id": "120321244e4b1935",
-    "date": "2026-09-15",
-    "ticker": "GDDY",
-    "name": "GoDaddy Inc.",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "GoDaddy Inc. entra en el Top 10 (puesto #4) con precio objetivo de 122.59 $ (+17.4% a 3 meses)."
-  },
-  {
-    "id": "68465d7106420a60",
-    "date": "2026-09-15",
-    "ticker": "ZBRA",
-    "name": "Zebra Technologies Corporation",
-    "category": "modelo",
-    "type": "objetivo_bajado",
-    "description": "Precio objetivo de nuestro modelo revisado de 446.83 $ a 413.84 $ (-7.4%)."
-  },
-  {
-    "id": "37e2886b3977a0c9",
-    "date": "2026-09-15",
-    "ticker": "VLO",
-    "name": "Valero Energy Corporation",
-    "category": "modelo",
-    "type": "objetivo_subido",
-    "description": "Precio objetivo de nuestro modelo revisado de 476.04 $ a 514.79 $ (+8.1%)."
-  },
-  {
-    "id": "1c94c4d23266d2e9",
-    "date": "2026-09-15",
-    "ticker": "ULTA",
-    "name": "Ulta Beauty, Inc.",
-    "category": "analista",
-    "type": "upgrade_analista",
-    "description": "Wells Fargo sube la recomendacion de Underweight a Equal-Weight. Precio objetivo: 525.00 $."
-  },
-  {
-    "id": "cff08d12ec6793f7",
-    "date": "2026-09-15",
-    "ticker": "CCL",
-    "name": "Carnival Corporation Ltd.",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "Deutsche Bank baja su precio objetivo de 34.00 $ a 29.00 $ (mantiene Hold)."
   }
 ]
