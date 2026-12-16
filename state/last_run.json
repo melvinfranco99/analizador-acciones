@@ -2,8 +2,8 @@
   "AVGO": {
     "rank": 1,
     "name": "Broadcom Inc.",
-    "target_price": 425.62,
-    "upside_pct": 22.3,
+    "target_price": 425.09,
+    "upside_pct": 22.1,
     "total_score": 85.1
   },
   "REGN": {
@@ -16,9 +16,9 @@
   "PDD": {
     "rank": 3,
     "name": "PDD Holdings Inc.",
-    "target_price": 99.72,
-    "upside_pct": 15.8,
-    "total_score": 81.2
+    "target_price": 99.81,
+    "upside_pct": 16.0,
+    "total_score": 81.4
   },
   "MU": {
     "rank": 4,
