@@ -1,5 +1,86 @@
 [
   {
+    "id": "0b88c2f13e32262b",
+    "date": "2026-12-16",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Regeneron Pharmaceuticals, Inc. sale del Top 10 (antes en el puesto #2)."
+  },
+  {
+    "id": "29f6acee2f9b73c9",
+    "date": "2026-12-16",
+    "ticker": "PDD",
+    "name": "PDD Holdings Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "PDD Holdings Inc. sale del Top 10 (antes en el puesto #3)."
+  },
+  {
+    "id": "43db98f8ed59a62b",
+    "date": "2026-12-16",
+    "ticker": "BIIB",
+    "name": "Biogen Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Biogen Inc. sale del Top 10 (antes en el puesto #10)."
+  },
+  {
+    "id": "d0f2f1ed2b786873",
+    "date": "2026-12-16",
+    "ticker": "JBL",
+    "name": "Jabil Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Jabil Inc. entra en el Top 10 (puesto #2) con precio objetivo de 330.10 $ (+21.9% a 3 meses)."
+  },
+  {
+    "id": "38ed208b09880f52",
+    "date": "2026-12-16",
+    "ticker": "WDC",
+    "name": "Western Digital Corporation",
+    "category": "modelo",
+    "type": "objetivo_subido",
+    "description": "Precio objetivo de nuestro modelo revisado de 425.72 $ a 451.85 $ (+6.1%)."
+  },
+  {
+    "id": "1d09cde5539891d8",
+    "date": "2026-12-16",
+    "ticker": "MU",
+    "name": "Micron Technology, Inc.",
+    "category": "modelo",
+    "type": "objetivo_subido",
+    "description": "Precio objetivo de nuestro modelo revisado de 998.53 $ a 1057.24 $ (+5.9%)."
+  },
+  {
+    "id": "971606de410477cf",
+    "date": "2026-12-16",
+    "ticker": "APP",
+    "name": "AppLovin Corporation",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "AppLovin Corporation entra en el Top 10 (puesto #7) con precio objetivo de 515.46 $ (+17.9% a 3 meses)."
+  },
+  {
+    "id": "f3478f6dbdf61e47",
+    "date": "2026-12-16",
+    "ticker": "GNRC",
+    "name": "Generac Holdings Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Generac Holdings Inc. entra en el Top 10 (puesto #9) con precio objetivo de 252.18 $ (+17.2% a 3 meses)."
+  },
+  {
+    "id": "6c3aa46a31ccf61e",
+    "date": "2026-12-16",
+    "ticker": "JBL",
+    "name": "Jabil Inc.",
+    "category": "resultados",
+    "type": "resultados_positivos",
+    "description": "Resultados del 2026-12-16: BPA real 4.96 $ vs estimado 4.05 $ (sorpresa +22.4%)."
+  },
+  {
     "id": "7142882cc526eb0c",
     "date": "2026-12-15",
     "ticker": "APP",
