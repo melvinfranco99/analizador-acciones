@@ -1,72 +1,72 @@
 {
-  "AVGO": {
+  "MU": {
     "rank": 1,
+    "name": "Micron Technology, Inc.",
+    "target_price": 1082.42,
+    "upside_pct": 35.0,
+    "total_score": 92.8
+  },
+  "WDC": {
+    "rank": 2,
+    "name": "Western Digital Corporation",
+    "target_price": 458.65,
+    "upside_pct": 31.9,
+    "total_score": 85.9
+  },
+  "APP": {
+    "rank": 3,
+    "name": "AppLovin Corporation",
+    "target_price": 536.44,
+    "upside_pct": 19.7,
+    "total_score": 85.5
+  },
+  "AVGO": {
+    "rank": 4,
     "name": "Broadcom Inc.",
-    "target_price": 429.27,
-    "upside_pct": 20.4,
+    "target_price": 431.37,
+    "upside_pct": 19.6,
     "total_score": 85.1
   },
   "JBL": {
-    "rank": 2,
+    "rank": 5,
     "name": "Jabil Inc.",
-    "target_price": 330.1,
-    "upside_pct": 21.9,
-    "total_score": 83.8
-  },
-  "WDC": {
-    "rank": 3,
-    "name": "Western Digital Corporation",
-    "target_price": 451.85,
-    "upside_pct": 35.0,
-    "total_score": 83.2
-  },
-  "MU": {
-    "rank": 4,
-    "name": "Micron Technology, Inc.",
-    "target_price": 1057.24,
-    "upside_pct": 35.0,
-    "total_score": 80.1
+    "target_price": 338.43,
+    "upside_pct": 17.7,
+    "total_score": 79.7
   },
   "IDXX": {
-    "rank": 5,
+    "rank": 6,
     "name": "IDEXX Laboratories, Inc.",
-    "target_price": 828.54,
-    "upside_pct": 18.8,
+    "target_price": 831.98,
+    "upside_pct": 19.0,
     "total_score": 78.4
   },
   "CBOE": {
-    "rank": 6,
+    "rank": 7,
     "name": "Cboe Global Markets, Inc.",
-    "target_price": 434.5,
-    "upside_pct": 18.8,
+    "target_price": 430.2,
+    "upside_pct": 18.3,
     "total_score": 77.7
   },
-  "APP": {
-    "rank": 7,
-    "name": "AppLovin Corporation",
-    "target_price": 515.46,
-    "upside_pct": 17.9,
-    "total_score": 74.5
-  },
-  "PTC": {
+  "HPE": {
     "rank": 8,
-    "name": "PTC Inc.",
-    "target_price": 242.18,
-    "upside_pct": 23.1,
-    "total_score": 74.0
+    "name": "Hewlett Packard Enterprise Company",
+    "target_price": 54.38,
+    "upside_pct": 22.6,
+    "total_score": 76.9
   },
-  "GNRC": {
+  "DELL": {
     "rank": 9,
-    "name": "Generac Holdings Inc.",
-    "target_price": 252.18,
-    "upside_pct": 17.2,
-    "total_score": 73.8
+    "name": "Dell Technologies Inc.",
+    "target_price": 399.97,
+    "upside_pct": 23.9,
+    "total_score": 74.9
   },
-  "CDNS": {
+  "SNPS": {
     "rank": 10,
-    "name": "Cadence Design Systems, Inc.",
-    "target_price": 358.01,
-    "upside_pct": 16.7,
-    "total_score": 72.3
+    "name": "Synopsys, Inc.",
+    "target_price": 523.09,
+    "upside_pct": 16.0,
+    "total_score": 74.6
   }
 }

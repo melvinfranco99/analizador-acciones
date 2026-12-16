@@ -81,6 +81,60 @@
     "description": "Resultados del 2026-12-16: BPA real 4.96 $ vs estimado 4.05 $ (sorpresa +22.4%)."
   },
   {
+    "id": "d3d4f4d16aff725c",
+    "date": "2026-12-16",
+    "ticker": "PTC",
+    "name": "PTC Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "PTC Inc. sale del Top 10 (antes en el puesto #8)."
+  },
+  {
+    "id": "867a659daf6b0b05",
+    "date": "2026-12-16",
+    "ticker": "GNRC",
+    "name": "Generac Holdings Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Generac Holdings Inc. sale del Top 10 (antes en el puesto #9)."
+  },
+  {
+    "id": "f260719382021d74",
+    "date": "2026-12-16",
+    "ticker": "CDNS",
+    "name": "Cadence Design Systems, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Cadence Design Systems, Inc. sale del Top 10 (antes en el puesto #10)."
+  },
+  {
+    "id": "297ad0bfaf6c0336",
+    "date": "2026-12-16",
+    "ticker": "HPE",
+    "name": "Hewlett Packard Enterprise Company",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Hewlett Packard Enterprise Company entra en el Top 10 (puesto #8) con precio objetivo de 54.38 $ (+22.6% a 3 meses)."
+  },
+  {
+    "id": "5b23ac124a7afe77",
+    "date": "2026-12-16",
+    "ticker": "DELL",
+    "name": "Dell Technologies Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Dell Technologies Inc. entra en el Top 10 (puesto #9) con precio objetivo de 399.97 $ (+23.9% a 3 meses)."
+  },
+  {
+    "id": "39a8003e12985049",
+    "date": "2026-12-16",
+    "ticker": "SNPS",
+    "name": "Synopsys, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Synopsys, Inc. entra en el Top 10 (puesto #10) con precio objetivo de 523.09 $ (+16.0% a 3 meses)."
+  },
+  {
     "id": "7142882cc526eb0c",
     "date": "2026-12-15",
     "ticker": "APP",
@@ -601,6 +655,15 @@
     "category": "modelo",
     "type": "entra_top10",
     "description": "Generac Holdings Inc. entra en el Top 10 (puesto #9) con precio objetivo de 250.62 $ (+18.2% a 3 meses)."
+  },
+  {
+    "id": "7df9a06891719131",
+    "date": "2026-12-08",
+    "ticker": "SNPS",
+    "name": "Synopsys, Inc.",
+    "category": "resultados",
+    "type": "resultados_positivos",
+    "description": "Resultados del 2026-12-08: BPA real 4.42 $ vs estimado 4.13 $ (sorpresa +7.0%)."
   },
   {
     "id": "85d21f474861aed9",
