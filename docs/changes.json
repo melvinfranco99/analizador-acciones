@@ -18,6 +18,78 @@
     "description": "PDD Holdings Inc. entra en el Top 10 (puesto #9) con precio objetivo de 100.16 $ (+15.8% a 3 meses)."
   },
   {
+    "id": "eb4c8c6a094d4fa8",
+    "date": "2026-12-17",
+    "ticker": "AVGO",
+    "name": "Broadcom Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Broadcom Inc. sale del Top 10 (antes en el puesto #4)."
+  },
+  {
+    "id": "afc35d64b7d9040e",
+    "date": "2026-12-17",
+    "ticker": "JBL",
+    "name": "Jabil Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Jabil Inc. sale del Top 10 (antes en el puesto #5)."
+  },
+  {
+    "id": "ad10ef11f3fd7f9c",
+    "date": "2026-12-17",
+    "ticker": "HPE",
+    "name": "Hewlett Packard Enterprise Company",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Hewlett Packard Enterprise Company sale del Top 10 (antes en el puesto #8)."
+  },
+  {
+    "id": "10f35abb59797581",
+    "date": "2026-12-17",
+    "ticker": "DELL",
+    "name": "Dell Technologies Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Dell Technologies Inc. sale del Top 10 (antes en el puesto #10)."
+  },
+  {
+    "id": "20ae8092ec5f0741",
+    "date": "2026-12-17",
+    "ticker": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Carnival Corporation Ltd. entra en el Top 10 (puesto #3) con precio objetivo de 34.48 $ (+17.5% a 3 meses)."
+  },
+  {
+    "id": "eadbc8a64f85814e",
+    "date": "2026-12-17",
+    "ticker": "CLX",
+    "name": "The Clorox Company",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "The Clorox Company entra en el Top 10 (puesto #5) con precio objetivo de 126.57 $ (+16.4% a 3 meses)."
+  },
+  {
+    "id": "80485052ad87f079",
+    "date": "2026-12-17",
+    "ticker": "DLTR",
+    "name": "Dollar Tree, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Dollar Tree, Inc. entra en el Top 10 (puesto #6) con precio objetivo de 170.91 $ (+15.9% a 3 meses)."
+  },
+  {
+    "id": "7ac2342136c18904",
+    "date": "2026-12-17",
+    "ticker": "STX",
+    "name": "Seagate Technology Holdings plc",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Seagate Technology Holdings plc entra en el Top 10 (puesto #9) con precio objetivo de 803.33 $ (+27.4% a 3 meses)."
+  },
+  {
     "id": "0b88c2f13e32262b",
     "date": "2026-12-16",
     "ticker": "REGN",
@@ -1375,6 +1447,15 @@
     "category": "resultados",
     "type": "resultados_positivos",
     "description": "Resultados del 2026-11-24: BPA real 9.45 $ vs estimado 6.59 $ (sorpresa +43.5%)."
+  },
+  {
+    "id": "e18e298c2f467a81",
+    "date": "2026-11-24",
+    "ticker": "DLTR",
+    "name": "Dollar Tree, Inc.",
+    "category": "resultados",
+    "type": "resultados_positivos",
+    "description": "Resultados del 2026-11-24: BPA real 1.16 $ vs estimado 0.92 $ (sorpresa +25.4%)."
   },
   {
     "id": "08e0a68f737d9955",
@@ -3366,6 +3447,15 @@
     "description": "Resultados del 2026-11-05: BPA real 2.09 $ vs estimado 1.89 $ (sorpresa +10.3%)."
   },
   {
+    "id": "7661cf87b368f461",
+    "date": "2026-11-05",
+    "ticker": "DLTR",
+    "name": "Dollar Tree, Inc.",
+    "category": "analista",
+    "type": "downgrade_analista",
+    "description": "Loop Capital baja la recomendacion de Buy a Hold. Precio objetivo: 140.00 $."
+  },
+  {
     "id": "721d1bdcb5f5a55a",
     "date": "2026-11-04",
     "ticker": "MPC",
@@ -3888,6 +3978,15 @@
     "description": "Resultados del 2026-11-04: BPA real 0.28 $ vs estimado 0.26 $ (sorpresa +7.7%)."
   },
   {
+    "id": "42d0a67ffb0fe6dc",
+    "date": "2026-11-04",
+    "ticker": "CLX",
+    "name": "The Clorox Company",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Morgan Stanley sube su precio objetivo de 87.00 $ a 94.00 $ (mantiene Equal-Weight)."
+  },
+  {
     "id": "f950afb0da48636c",
     "date": "2026-11-03",
     "ticker": "GDDY",
@@ -4129,6 +4228,33 @@
     "category": "analista",
     "type": "objetivo_analista_subido",
     "description": "UBS sube su precio objetivo de 627.00 $ a 700.00 $ (mantiene Neutral)."
+  },
+  {
+    "id": "70130a4afc724772",
+    "date": "2026-11-03",
+    "ticker": "CLX",
+    "name": "The Clorox Company",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "JP Morgan sube su precio objetivo de 83.00 $ a 86.00 $ (mantiene Underweight)."
+  },
+  {
+    "id": "6d5b20fcc800e951",
+    "date": "2026-11-03",
+    "ticker": "CLX",
+    "name": "The Clorox Company",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "UBS sube su precio objetivo de 91.00 $ a 96.00 $ (mantiene Neutral)."
+  },
+  {
+    "id": "40e85579632206fd",
+    "date": "2026-11-03",
+    "ticker": "CLX",
+    "name": "The Clorox Company",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Wells Fargo sube su precio objetivo de 85.00 $ a 90.00 $ (mantiene Equal-Weight)."
   },
   {
     "id": "e92006ed0cd610b4",
@@ -4516,6 +4642,24 @@
     "category": "analista",
     "type": "objetivo_analista_subido",
     "description": "HC Wainwright & Co. sube su precio objetivo de 251.00 $ a 270.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "632ea5160050a302",
+    "date": "2026-11-02",
+    "ticker": "CLX",
+    "name": "The Clorox Company",
+    "category": "analista",
+    "type": "upgrade_analista",
+    "description": "Evercore ISI Group sube la recomendacion de Underperform a In-Line. Precio objetivo: 99.00 $."
+  },
+  {
+    "id": "d290030af57ecced",
+    "date": "2026-11-02",
+    "ticker": "CLX",
+    "name": "The Clorox Company",
+    "category": "resultados",
+    "type": "resultados_positivos",
+    "description": "Resultados del 2026-11-02: BPA real 1.55 $ vs estimado 1.07 $ (sorpresa +45.2%)."
   },
   {
     "id": "1446ba9ecf8c7920",
@@ -7713,6 +7857,15 @@
     "description": "Piper Sandler sube su precio objetivo de 854.00 $ a 865.00 $ (mantiene Overweight)."
   },
   {
+    "id": "a6480eba87b98238",
+    "date": "2026-10-19",
+    "ticker": "CLX",
+    "name": "The Clorox Company",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "JP Morgan baja su precio objetivo de 95.00 $ a 83.00 $ (mantiene Underweight)."
+  },
+  {
     "id": "45d9cf86794a23c7",
     "date": "2026-10-16",
     "ticker": "WDAY",
@@ -7855,6 +8008,15 @@
     "category": "analista",
     "type": "objetivo_analista_bajado",
     "description": "Wedbush baja su precio objetivo de 105.00 $ a 90.00 $ (mantiene Outperform)."
+  },
+  {
+    "id": "268dc0484dbb10c7",
+    "date": "2026-10-16",
+    "ticker": "CLX",
+    "name": "The Clorox Company",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "Barclays baja su precio objetivo de 84.00 $ a 80.00 $ (mantiene Underweight)."
   },
   {
     "id": "9940f122643503f3",
@@ -8161,6 +8323,15 @@
     "category": "analista",
     "type": "upgrade_analista",
     "description": "UBS sube la recomendacion de Neutral a Buy. Precio objetivo: 978.00 $."
+  },
+  {
+    "id": "8bfdd00c01a5b3f1",
+    "date": "2026-10-15",
+    "ticker": "CLX",
+    "name": "The Clorox Company",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "Morgan Stanley baja su precio objetivo de 97.00 $ a 87.00 $ (mantiene Equal-Weight)."
   },
   {
     "id": "571db89acfc9be10",
@@ -8476,6 +8647,15 @@
     "category": "analista",
     "type": "downgrade_analista",
     "description": "Barclays baja la recomendacion de Overweight a Equal-Weight. Precio objetivo: 574.00 $."
+  },
+  {
+    "id": "de99bdfedb0a06e8",
+    "date": "2026-10-14",
+    "ticker": "CLX",
+    "name": "The Clorox Company",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "Citigroup baja su precio objetivo de 97.00 $ a 90.00 $ (mantiene Neutral)."
   },
   {
     "id": "f1d08bff8de59838",
@@ -8917,6 +9097,15 @@
     "category": "analista",
     "type": "objetivo_analista_bajado",
     "description": "Keybanc baja su precio objetivo de 92.00 $ a 85.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "84a5c5081906f291",
+    "date": "2026-10-13",
+    "ticker": "CLX",
+    "name": "The Clorox Company",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "TD Cowen baja su precio objetivo de 85.00 $ a 80.00 $ (mantiene Hold)."
   },
   {
     "id": "324391fd3df87488",
@@ -10611,6 +10800,15 @@
     "description": "UBS baja su precio objetivo de 138.00 $ a 112.00 $ (mantiene Neutral)."
   },
   {
+    "id": "a0260f89fa44d74b",
+    "date": "2026-10-05",
+    "ticker": "CLX",
+    "name": "The Clorox Company",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "Wells Fargo baja su precio objetivo de 90.00 $ a 85.00 $ (mantiene Equal-Weight)."
+  },
+  {
     "id": "4bec64be7b5d9018",
     "date": "2026-10-03",
     "ticker": "HPQ",
@@ -11223,6 +11421,15 @@
     "description": "Guggenheim sube su precio objetivo de 75.00 $ a 80.00 $ (mantiene Buy)."
   },
   {
+    "id": "1214b5d8d1db9884",
+    "date": "2026-10-01",
+    "ticker": "DLTR",
+    "name": "Dollar Tree, Inc.",
+    "category": "analista",
+    "type": "upgrade_analista",
+    "description": "Loop Capital sube la recomendacion de Hold a Buy. Precio objetivo: 140.00 $."
+  },
+  {
     "id": "bb6be41fb62f9065",
     "date": "2026-09-30",
     "ticker": "IT",
@@ -11491,6 +11698,15 @@
     "category": "analista",
     "type": "upgrade_analista",
     "description": "Deutsche Bank sube la recomendacion de Hold a Buy. Precio objetivo: 95.00 $."
+  },
+  {
+    "id": "7a4e9f7aa5aeb19e",
+    "date": "2026-09-29",
+    "ticker": "DLTR",
+    "name": "Dollar Tree, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "Evercore ISI Group baja su precio objetivo de 140.00 $ a 135.00 $ (mantiene In-Line)."
   },
   {
     "id": "4774e295bf9ba3c6",
