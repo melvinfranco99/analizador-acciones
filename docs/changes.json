@@ -1,5 +1,23 @@
 [
   {
+    "id": "d7cfa4fb2cfc4e8d",
+    "date": "2026-12-17",
+    "ticker": "SNPS",
+    "name": "Synopsys, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Synopsys, Inc. sale del Top 10 (antes en el puesto #10)."
+  },
+  {
+    "id": "c50b4b602980911e",
+    "date": "2026-12-17",
+    "ticker": "PDD",
+    "name": "PDD Holdings Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "PDD Holdings Inc. entra en el Top 10 (puesto #9) con precio objetivo de 100.16 $ (+15.8% a 3 meses)."
+  },
+  {
     "id": "0b88c2f13e32262b",
     "date": "2026-12-16",
     "ticker": "REGN",

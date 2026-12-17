@@ -55,18 +55,18 @@
     "upside_pct": 22.6,
     "total_score": 76.9
   },
-  "DELL": {
+  "PDD": {
     "rank": 9,
+    "name": "PDD Holdings Inc.",
+    "target_price": 100.16,
+    "upside_pct": 15.8,
+    "total_score": 75.2
+  },
+  "DELL": {
+    "rank": 10,
     "name": "Dell Technologies Inc.",
     "target_price": 399.97,
     "upside_pct": 23.9,
     "total_score": 74.9
-  },
-  "SNPS": {
-    "rank": 10,
-    "name": "Synopsys, Inc.",
-    "target_price": 523.09,
-    "upside_pct": 16.0,
-    "total_score": 74.6
   }
 }
