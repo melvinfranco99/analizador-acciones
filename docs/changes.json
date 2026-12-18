@@ -36,6 +36,78 @@
     "description": "PDD Holdings Inc. entra en el Top 10 (puesto #10) con precio objetivo de 99.99 $ (+15.9% a 3 meses)."
   },
   {
+    "id": "51f55754928f98e6",
+    "date": "2026-12-18",
+    "ticker": "CLX",
+    "name": "The Clorox Company",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "The Clorox Company sale del Top 10 (antes en el puesto #5)."
+  },
+  {
+    "id": "1e6460a26e8543dd",
+    "date": "2026-12-18",
+    "ticker": "STX",
+    "name": "Seagate Technology Holdings plc",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Seagate Technology Holdings plc sale del Top 10 (antes en el puesto #9)."
+  },
+  {
+    "id": "94a1f3f4e3fe4ddc",
+    "date": "2026-12-18",
+    "ticker": "APH",
+    "name": "Amphenol Corporation",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Amphenol Corporation entra en el Top 10 (puesto #1) con precio objetivo de 91.86 $ (+16.8% a 3 meses)."
+  },
+  {
+    "id": "e45b325a232208a6",
+    "date": "2026-12-18",
+    "ticker": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "category": "modelo",
+    "type": "objetivo_subido",
+    "description": "Precio objetivo de nuestro modelo revisado de 34.48 $ a 37.62 $ (+9.1%)."
+  },
+  {
+    "id": "80d69e5f37bb8ca6",
+    "date": "2026-12-18",
+    "ticker": "EPAM",
+    "name": "EPAM Systems, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "EPAM Systems, Inc. entra en el Top 10 (puesto #5) con precio objetivo de 181.11 $ (+17.9% a 3 meses)."
+  },
+  {
+    "id": "089d349c0ebe17ec",
+    "date": "2026-12-18",
+    "ticker": "APP",
+    "name": "AppLovin Corporation",
+    "category": "modelo",
+    "type": "objetivo_subido",
+    "description": "Precio objetivo de nuestro modelo revisado de 553.83 $ a 612.00 $ (+10.5%)."
+  },
+  {
+    "id": "9414eb32be4ad946",
+    "date": "2026-12-18",
+    "ticker": "TMUS",
+    "name": "T-Mobile US, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "T-Mobile US, Inc. entra en el Top 10 (puesto #10) con precio objetivo de 193.90 $ (+17.5% a 3 meses)."
+  },
+  {
+    "id": "5087b7ac7abc85ed",
+    "date": "2026-12-18",
+    "ticker": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "category": "resultados",
+    "type": "resultados_positivos",
+    "description": "Resultados del 2026-12-18: BPA real 0.24 $ vs estimado 0.22 $ (sorpresa +8.0%)."
+  },
+  {
     "id": "d7cfa4fb2cfc4e8d",
     "date": "2026-12-17",
     "ticker": "SNPS",

@@ -1,72 +1,72 @@
 {
-  "MU": {
+  "APH": {
     "rank": 1,
-    "name": "Micron Technology, Inc.",
-    "target_price": 1106.3,
-    "upside_pct": 28.7,
-    "total_score": 86.2
-  },
-  "WDC": {
-    "rank": 2,
-    "name": "Western Digital Corporation",
-    "target_price": 474.76,
-    "upside_pct": 24.9,
-    "total_score": 85.9
+    "name": "Amphenol Corporation",
+    "target_price": 91.86,
+    "upside_pct": 16.8,
+    "total_score": 90.4
   },
   "CCL": {
-    "rank": 3,
+    "rank": 2,
     "name": "Carnival Corporation Ltd.",
-    "target_price": 34.48,
-    "upside_pct": 17.5,
-    "total_score": 84.5
+    "target_price": 37.62,
+    "upside_pct": 20.4,
+    "total_score": 89.2
   },
-  "APP": {
-    "rank": 4,
-    "name": "AppLovin Corporation",
-    "target_price": 553.83,
-    "upside_pct": 23.1,
-    "total_score": 81.4
-  },
-  "CLX": {
-    "rank": 5,
-    "name": "The Clorox Company",
-    "target_price": 126.57,
-    "upside_pct": 16.4,
-    "total_score": 80.2
-  },
-  "DLTR": {
-    "rank": 6,
-    "name": "Dollar Tree, Inc.",
-    "target_price": 170.91,
-    "upside_pct": 15.9,
-    "total_score": 79.6
-  },
-  "IDXX": {
-    "rank": 7,
-    "name": "IDEXX Laboratories, Inc.",
-    "target_price": 841.78,
-    "upside_pct": 19.1,
-    "total_score": 78.4
+  "WDC": {
+    "rank": 3,
+    "name": "Western Digital Corporation",
+    "target_price": 467.3,
+    "upside_pct": 28.0,
+    "total_score": 83.2
   },
   "CBOE": {
-    "rank": 8,
+    "rank": 4,
     "name": "Cboe Global Markets, Inc.",
-    "target_price": 425.79,
-    "upside_pct": 16.9,
-    "total_score": 77.7
+    "target_price": 439.09,
+    "upside_pct": 18.5,
+    "total_score": 82.5
   },
-  "STX": {
+  "EPAM": {
+    "rank": 5,
+    "name": "EPAM Systems, Inc.",
+    "target_price": 181.11,
+    "upside_pct": 17.9,
+    "total_score": 80.5
+  },
+  "APP": {
+    "rank": 6,
+    "name": "AppLovin Corporation",
+    "target_price": 612.0,
+    "upside_pct": 24.5,
+    "total_score": 80.0
+  },
+  "DLTR": {
+    "rank": 7,
+    "name": "Dollar Tree, Inc.",
+    "target_price": 177.25,
+    "upside_pct": 17.3,
+    "total_score": 79.6
+  },
+  "MU": {
+    "rank": 8,
+    "name": "Micron Technology, Inc.",
+    "target_price": 1079.58,
+    "upside_pct": 33.9,
+    "total_score": 78.6
+  },
+  "IDXX": {
     "rank": 9,
-    "name": "Seagate Technology Holdings plc",
-    "target_price": 803.33,
-    "upside_pct": 27.4,
-    "total_score": 77.6
+    "name": "IDEXX Laboratories, Inc.",
+    "target_price": 845.5,
+    "upside_pct": 19.0,
+    "total_score": 78.4
   },
-  "PDD": {
+  "TMUS": {
     "rank": 10,
-    "name": "PDD Holdings Inc.",
-    "target_price": 99.99,
-    "upside_pct": 15.9,
-    "total_score": 75.2
+    "name": "T-Mobile US, Inc.",
+    "target_price": 193.9,
+    "upside_pct": 17.5,
+    "total_score": 78.0
   }
 }
