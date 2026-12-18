@@ -13,19 +13,19 @@
     "upside_pct": 24.9,
     "total_score": 85.9
   },
-  "CCL": {
+  "APP": {
     "rank": 3,
+    "name": "AppLovin Corporation",
+    "target_price": 536.44,
+    "upside_pct": 19.7,
+    "total_score": 85.5
+  },
+  "CCL": {
+    "rank": 4,
     "name": "Carnival Corporation Ltd.",
     "target_price": 34.48,
     "upside_pct": 17.5,
     "total_score": 84.5
-  },
-  "APP": {
-    "rank": 4,
-    "name": "AppLovin Corporation",
-    "target_price": 553.83,
-    "upside_pct": 23.1,
-    "total_score": 81.4
   },
   "CLX": {
     "rank": 5,
@@ -62,11 +62,11 @@
     "upside_pct": 27.4,
     "total_score": 77.6
   },
-  "PDD": {
+  "DELL": {
     "rank": 10,
-    "name": "PDD Holdings Inc.",
-    "target_price": 100.03,
-    "upside_pct": 15.9,
-    "total_score": 75.2
+    "name": "Dell Technologies Inc.",
+    "target_price": 398.68,
+    "upside_pct": 23.5,
+    "total_score": 74.9
   }
 }

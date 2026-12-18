@@ -1,5 +1,23 @@
 [
   {
+    "id": "6f559b451cdc29ef",
+    "date": "2026-12-18",
+    "ticker": "PDD",
+    "name": "PDD Holdings Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "PDD Holdings Inc. sale del Top 10 (antes en el puesto #10)."
+  },
+  {
+    "id": "a8a1342ac7190ac7",
+    "date": "2026-12-18",
+    "ticker": "DELL",
+    "name": "Dell Technologies Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Dell Technologies Inc. entra en el Top 10 (puesto #10) con precio objetivo de 398.68 $ (+23.5% a 3 meses)."
+  },
+  {
     "id": "d7cfa4fb2cfc4e8d",
     "date": "2026-12-17",
     "ticker": "SNPS",
@@ -88,6 +106,15 @@
     "category": "modelo",
     "type": "entra_top10",
     "description": "Seagate Technology Holdings plc entra en el Top 10 (puesto #9) con precio objetivo de 803.33 $ (+27.4% a 3 meses)."
+  },
+  {
+    "id": "8ee2907c2930be91",
+    "date": "2026-12-17",
+    "ticker": "MU",
+    "name": "Micron Technology, Inc.",
+    "category": "resultados",
+    "type": "resultados_positivos",
+    "description": "Resultados del 2026-12-17: BPA real 39.93 $ vs estimado 38.44 $ (sorpresa +3.9%)."
   },
   {
     "id": "0b88c2f13e32262b",
@@ -12544,185 +12571,5 @@
     "category": "analista",
     "type": "objetivo_analista_subido",
     "description": "Wells Fargo sube su precio objetivo de 640.00 $ a 796.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "aa7132a16fde1670",
-    "date": "2026-09-18",
-    "ticker": "DELL",
-    "name": "Dell Technologies Inc.",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Dell Technologies Inc. sale del Top 10 (antes en el puesto #10)."
-  },
-  {
-    "id": "a51cee7c7498cc8e",
-    "date": "2026-09-18",
-    "ticker": "BBY",
-    "name": "Best Buy Co., Inc.",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Best Buy Co., Inc. entra en el Top 10 (puesto #1) con precio objetivo de 109.90 $ (+16.2% a 3 meses)."
-  },
-  {
-    "id": "22c5e9544ff79934",
-    "date": "2026-09-18",
-    "ticker": "BBY",
-    "name": "Best Buy Co., Inc.",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Best Buy Co., Inc. sale del Top 10 (antes en el puesto #1)."
-  },
-  {
-    "id": "dd7512cf854ac241",
-    "date": "2026-09-18",
-    "ticker": "MSFT",
-    "name": "Microsoft Corporation",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Microsoft Corporation sale del Top 10 (antes en el puesto #2)."
-  },
-  {
-    "id": "dd26d704c4f65a95",
-    "date": "2026-09-18",
-    "ticker": "SMCI",
-    "name": "Super Micro Computer, Inc.",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Super Micro Computer, Inc. sale del Top 10 (antes en el puesto #3)."
-  },
-  {
-    "id": "c328447df6e19a5a",
-    "date": "2026-09-18",
-    "ticker": "PANW",
-    "name": "Palo Alto Networks, Inc.",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Palo Alto Networks, Inc. sale del Top 10 (antes en el puesto #9)."
-  },
-  {
-    "id": "b79bee754f23bf23",
-    "date": "2026-09-18",
-    "ticker": "WDAY",
-    "name": "Workday, Inc.",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Workday, Inc. entra en el Top 10 (puesto #7) con precio objetivo de 259.84 $ (+33.3% a 3 meses)."
-  },
-  {
-    "id": "516203d49ec344e8",
-    "date": "2026-09-18",
-    "ticker": "PSX",
-    "name": "Phillips 66",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Phillips 66 entra en el Top 10 (puesto #8) con precio objetivo de 367.06 $ (+33.3% a 3 meses)."
-  },
-  {
-    "id": "2938de611daa0f34",
-    "date": "2026-09-18",
-    "ticker": "VLO",
-    "name": "Valero Energy Corporation",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Valero Energy Corporation entra en el Top 10 (puesto #9) con precio objetivo de 559.80 $ (+35.0% a 3 meses)."
-  },
-  {
-    "id": "145f11e7952ff3cf",
-    "date": "2026-09-18",
-    "ticker": "CRWD",
-    "name": "CrowdStrike Holdings, Inc.",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "CrowdStrike Holdings, Inc. entra en el Top 10 (puesto #10) con precio objetivo de 285.02 $ (+19.6% a 3 meses)."
-  },
-  {
-    "id": "ce6530cd592ef0f5",
-    "date": "2026-09-18",
-    "ticker": "CRM",
-    "name": "Salesforce, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Wells Fargo sube su precio objetivo de 230.00 $ a 250.00 $ (mantiene Equal-Weight)."
-  },
-  {
-    "id": "596c92f4e112d6ed",
-    "date": "2026-09-18",
-    "ticker": "CRWD",
-    "name": "CrowdStrike Holdings, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Stephens & Co. sube su precio objetivo de 260.00 $ a 280.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "2ab1d0939b603ddb",
-    "date": "2026-09-18",
-    "ticker": "CRWD",
-    "name": "CrowdStrike Holdings, Inc.",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "CrowdStrike Holdings, Inc. sale del Top 10 (antes en el puesto #10)."
-  },
-  {
-    "id": "d0bb5617a613be95",
-    "date": "2026-09-18",
-    "ticker": "DELL",
-    "name": "Dell Technologies Inc.",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Dell Technologies Inc. entra en el Top 10 (puesto #6) con precio objetivo de 678.69 $ (+19.5% a 3 meses)."
-  },
-  {
-    "id": "a20ac4c273ee696e",
-    "date": "2026-09-18",
-    "ticker": "ACN",
-    "name": "Accenture plc",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Deutsche Bank sube su precio objetivo de 136.00 $ a 175.00 $ (mantiene Hold)."
-  },
-  {
-    "id": "4d8ccd2ba5f278ee",
-    "date": "2026-09-18",
-    "ticker": "ACN",
-    "name": "Accenture plc",
-    "category": "analista",
-    "type": "downgrade_analista",
-    "description": "Guggenheim baja la recomendacion de Buy a Neutral."
-  },
-  {
-    "id": "d1bea7e6b66e8cdc",
-    "date": "2026-09-18",
-    "ticker": "CTSH",
-    "name": "Cognizant Technology Solutions Corporation",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Deutsche Bank sube su precio objetivo de 65.00 $ a 70.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "e99790afcb41e956",
-    "date": "2026-09-18",
-    "ticker": "CRWD",
-    "name": "CrowdStrike Holdings, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "B of A Securities sube su precio objetivo de 230.00 $ a 260.00 $ (mantiene Neutral)."
-  },
-  {
-    "id": "2beae77d3e523179",
-    "date": "2026-09-18",
-    "ticker": "GNRC",
-    "name": "Generac Holdings Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "JP Morgan sube su precio objetivo de 261.00 $ a 265.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "a7bbda75c011ce61",
-    "date": "2026-09-18",
-    "ticker": "NFLX",
-    "name": "Netflix, Inc.",
-    "category": "analista",
-    "type": "downgrade_analista",
-    "description": "Wells Fargo baja la recomendacion de Equal-Weight a Underweight. Precio objetivo: 57.00 $."
   }
 ]
