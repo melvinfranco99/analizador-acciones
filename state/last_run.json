@@ -11,7 +11,7 @@
     "name": "Carnival Corporation Ltd.",
     "target_price": 37.62,
     "upside_pct": 20.4,
-    "total_score": 89.2
+    "total_score": 84.5
   },
   "WDC": {
     "rank": 3,
@@ -65,7 +65,7 @@
   "TMUS": {
     "rank": 10,
     "name": "T-Mobile US, Inc.",
-    "target_price": 193.9,
+    "target_price": 193.79,
     "upside_pct": 17.5,
     "total_score": 78.0
   }
