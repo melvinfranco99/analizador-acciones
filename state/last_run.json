@@ -32,7 +32,7 @@
     "name": "EPAM Systems, Inc.",
     "target_price": 181.11,
     "upside_pct": 17.9,
-    "total_score": 80.5
+    "total_score": 80.6
   },
   "APP": {
     "rank": 6,
@@ -51,9 +51,9 @@
   "MU": {
     "rank": 8,
     "name": "Micron Technology, Inc.",
-    "target_price": 1079.58,
-    "upside_pct": 33.9,
-    "total_score": 78.6
+    "target_price": 1059.64,
+    "upside_pct": 31.4,
+    "total_score": 78.5
   },
   "IDXX": {
     "rank": 9,
