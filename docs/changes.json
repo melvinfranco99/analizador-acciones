@@ -108,6 +108,15 @@
     "description": "Resultados del 2026-12-18: BPA real 0.24 $ vs estimado 0.22 $ (sorpresa +8.0%)."
   },
   {
+    "id": "67128851d6ddd327",
+    "date": "2026-12-18",
+    "ticker": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "category": "resultados",
+    "type": "resultados_positivos",
+    "description": "Resultados del 2026-12-18: BPA real 0.24 $ vs estimado 0.22 $ (sorpresa +8.2%)."
+  },
+  {
     "id": "d7cfa4fb2cfc4e8d",
     "date": "2026-12-17",
     "ticker": "SNPS",
