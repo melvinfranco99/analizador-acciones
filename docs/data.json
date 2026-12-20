@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19T21:03:37",
-  "duration_seconds": 32.5,
+  "generated_at": "2026-12-20T04:29:06",
+  "duration_seconds": 24.2,
   "universe_size": 436,
   "tickers_with_data": 421,
   "candidates_analyzed": 350,
-  "candidates_below_threshold": 295,
+  "candidates_below_threshold": 296,
   "min_monthly_return_pct": 5.0,
   "min_upside_pct_3m": 15.8,
   "benchmark_return_3m": -6.0,
@@ -82,7 +82,7 @@
         "Tendencia alcista clara: precio por encima de sus medias de 50 y 200 sesiones.",
         "MACD en cruce alcista con impulso creciente.",
         "Valoracion contenida (PER 13.8x).",
-        "Consenso de 27 analistas con precio objetivo medio de 34.79."
+        "Consenso de 27 analistas con precio objetivo medio de 35.53."
       ],
       "pe": 13.76652,
       "num_analysts": 27,
@@ -286,9 +286,9 @@
       "industry": "Semiconductors",
       "price": 806.37,
       "price_eur": 755.81,
-      "target_price": 1059.64,
-      "target_price_eur": 993.2,
-      "upside_pct": 31.4,
+      "target_price": 1052.53,
+      "target_price_eur": 986.54,
+      "upside_pct": 30.5,
       "stop_loss": 685.41,
       "stop_loss_eur": 642.43,
       "stop_loss_pct": 15.0,
@@ -308,10 +308,10 @@
         "analyst_consensus": 93.4
       },
       "rationale": [
-        "Potencial estimado a 3 meses: +31.4% (~+9.5%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el consenso de precio objetivo de analistas).",
+        "Potencial estimado a 3 meses: +30.5% (~+9.3%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el consenso de precio objetivo de analistas).",
         "Crecimiento de ingresos solido (366.3% interanual).",
         "Valoracion contenida (PER 7.8x).",
-        "Consenso de 45 analistas con precio objetivo medio de 1312.91."
+        "Consenso de 45 analistas con precio objetivo medio de 1298.69."
       ],
       "pe": 7.755795,
       "num_analysts": 45,
@@ -385,10 +385,10 @@
       },
       "rationale": [
         "Potencial estimado a 3 meses: +17.5% (~+5.5%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el consenso de precio objetivo de analistas).",
-        "Valoracion contenida (PER 15.9x).",
+        "Valoracion contenida (PER 16.3x).",
         "Consenso de 24 analistas con precio objetivo medio de 222.62."
       ],
-      "pe": 15.907426,
+      "pe": 16.252218,
       "num_analysts": 24,
       "rank": 10
     }
