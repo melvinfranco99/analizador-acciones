@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T11:52:14",
-  "duration_seconds": 22.0,
+  "generated_at": "2026-12-20T17:04:34",
+  "duration_seconds": 29.1,
   "universe_size": 436,
   "tickers_with_data": 421,
   "candidates_analyzed": 350,
@@ -280,44 +280,6 @@
       "rank": 7
     },
     {
-      "ticker": "MU",
-      "name": "Micron Technology, Inc.",
-      "sector": "Technology",
-      "industry": "Semiconductors",
-      "price": 806.37,
-      "price_eur": 755.81,
-      "target_price": 1052.53,
-      "target_price_eur": 986.54,
-      "upside_pct": 30.5,
-      "stop_loss": 685.41,
-      "stop_loss_eur": 642.43,
-      "stop_loss_pct": 15.0,
-      "technical_score": 62.2,
-      "fundamental_score": 98.4,
-      "total_score": 78.5,
-      "technical_breakdown": {
-        "trend": 60,
-        "momentum": 100,
-        "macd": 65,
-        "relative_strength": 15
-      },
-      "fundamental_breakdown": {
-        "valuation": 100,
-        "growth": 100,
-        "profitability": 100,
-        "analyst_consensus": 93.4
-      },
-      "rationale": [
-        "Potencial estimado a 3 meses: +30.5% (~+9.3%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el consenso de precio objetivo de analistas).",
-        "Crecimiento de ingresos solido (366.3% interanual).",
-        "Valoracion contenida (PER 7.8x).",
-        "Consenso de 45 analistas con precio objetivo medio de 1298.69."
-      ],
-      "pe": 7.755795,
-      "num_analysts": 45,
-      "rank": 8
-    },
-    {
       "ticker": "IDXX",
       "name": "IDEXX Laboratories, Inc.",
       "sector": "Healthcare",
@@ -353,6 +315,44 @@
       ],
       "pe": 47.892857,
       "num_analysts": 12,
+      "rank": 8
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology, Inc.",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "price": 806.37,
+      "price_eur": 755.81,
+      "target_price": 1052.53,
+      "target_price_eur": 986.54,
+      "upside_pct": 30.5,
+      "stop_loss": 685.41,
+      "stop_loss_eur": 642.43,
+      "stop_loss_pct": 15.0,
+      "technical_score": 62.2,
+      "fundamental_score": 98.3,
+      "total_score": 78.4,
+      "technical_breakdown": {
+        "trend": 60,
+        "momentum": 100,
+        "macd": 65,
+        "relative_strength": 15
+      },
+      "fundamental_breakdown": {
+        "valuation": 100,
+        "growth": 100,
+        "profitability": 100,
+        "analyst_consensus": 93.1
+      },
+      "rationale": [
+        "Potencial estimado a 3 meses: +30.5% (~+9.3%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el consenso de precio objetivo de analistas).",
+        "Crecimiento de ingresos solido (366.3% interanual).",
+        "Valoracion contenida (PER 7.8x).",
+        "Consenso de 45 analistas con precio objetivo medio de 1298.69."
+      ],
+      "pe": 7.755795,
+      "num_analysts": 45,
       "rank": 9
     },
     {

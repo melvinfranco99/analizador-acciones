@@ -48,18 +48,18 @@
     "upside_pct": 17.3,
     "total_score": 79.6
   },
-  "MU": {
-    "rank": 8,
-    "name": "Micron Technology, Inc.",
-    "target_price": 1052.53,
-    "upside_pct": 30.5,
-    "total_score": 78.5
-  },
   "IDXX": {
-    "rank": 9,
+    "rank": 8,
     "name": "IDEXX Laboratories, Inc.",
     "target_price": 845.5,
     "upside_pct": 19.0,
+    "total_score": 78.4
+  },
+  "MU": {
+    "rank": 9,
+    "name": "Micron Technology, Inc.",
+    "target_price": 1052.53,
+    "upside_pct": 30.5,
     "total_score": 78.4
   },
   "TMUS": {
