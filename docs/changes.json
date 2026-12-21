@@ -1,5 +1,59 @@
 [
   {
+    "id": "60711b3e4cca0d23",
+    "date": "2026-12-21",
+    "ticker": "APH",
+    "name": "Amphenol Corporation",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Amphenol Corporation sale del Top 10 (antes en el puesto #1)."
+  },
+  {
+    "id": "d36dabddf29583c6",
+    "date": "2026-12-21",
+    "ticker": "CBOE",
+    "name": "Cboe Global Markets, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Cboe Global Markets, Inc. sale del Top 10 (antes en el puesto #4)."
+  },
+  {
+    "id": "daeefbe2f287c5a5",
+    "date": "2026-12-21",
+    "ticker": "DLTR",
+    "name": "Dollar Tree, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Dollar Tree, Inc. sale del Top 10 (antes en el puesto #7)."
+  },
+  {
+    "id": "72eaacf0a82d0636",
+    "date": "2026-12-21",
+    "ticker": "RCL",
+    "name": "Royal Caribbean Cruises Ltd.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Royal Caribbean Cruises Ltd. entra en el Top 10 (puesto #1) con precio objetivo de 379.06 $ (+18.2% a 3 meses)."
+  },
+  {
+    "id": "3345d4a2b7da184f",
+    "date": "2026-12-21",
+    "ticker": "NCLH",
+    "name": "Norwegian Cruise Line Holdings Ltd.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Norwegian Cruise Line Holdings Ltd. entra en el Top 10 (puesto #3) con precio objetivo de 22.74 $ (+17.8% a 3 meses)."
+  },
+  {
+    "id": "33a1208734950b70",
+    "date": "2026-12-21",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Microsoft Corporation entra en el Top 10 (puesto #5) con precio objetivo de 547.76 $ (+18.7% a 3 meses)."
+  },
+  {
     "id": "6f559b451cdc29ef",
     "date": "2026-12-18",
     "ticker": "PDD",
@@ -2898,6 +2952,15 @@
     "description": "Jefferies baja su precio objetivo de 450.00 $ a 400.00 $ (mantiene Buy)."
   },
   {
+    "id": "a173e89bab0e5c95",
+    "date": "2026-11-12",
+    "ticker": "RCL",
+    "name": "Royal Caribbean Cruises Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Morgan Stanley sube su precio objetivo de 300.00 $ a 330.00 $ (mantiene Equal-Weight)."
+  },
+  {
     "id": "e63b3a1186250ac8",
     "date": "2026-11-11",
     "ticker": "EPAM",
@@ -5148,6 +5211,15 @@
     "description": "JP Morgan sube su precio objetivo de 950.00 $ a 1050.00 $ (mantiene Overweight)."
   },
   {
+    "id": "0ae5e1201e4d0455",
+    "date": "2026-10-31",
+    "ticker": "NCLH",
+    "name": "Norwegian Cruise Line Holdings Ltd.",
+    "category": "analista",
+    "type": "upgrade_analista",
+    "description": "Freedom Broker sube la recomendacion de Hold a Buy. Precio objetivo: 22.00 $."
+  },
+  {
     "id": "7257dacaa41b97df",
     "date": "2026-10-30",
     "ticker": "MU",
@@ -5497,6 +5569,42 @@
     "category": "resultados",
     "type": "resultados_positivos",
     "description": "Resultados del 2026-10-30: BPA real 20.07 $ vs estimado 16.25 $ (sorpresa +23.5%)."
+  },
+  {
+    "id": "5243e5edd4f1c659",
+    "date": "2026-10-30",
+    "ticker": "NCLH",
+    "name": "Norwegian Cruise Line Holdings Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Citigroup sube su precio objetivo de 19.00 $ a 21.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "ad39d7146d711af3",
+    "date": "2026-10-30",
+    "ticker": "NCLH",
+    "name": "Norwegian Cruise Line Holdings Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Goldman Sachs sube su precio objetivo de 14.00 $ a 16.00 $ (mantiene Neutral)."
+  },
+  {
+    "id": "ad5865ac2df09d82",
+    "date": "2026-10-30",
+    "ticker": "NCLH",
+    "name": "Norwegian Cruise Line Holdings Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "BNP Paribas sube su precio objetivo de 15.00 $ a 18.00 $ (mantiene Neutral)."
+  },
+  {
+    "id": "c10fce6e659d8876",
+    "date": "2026-10-30",
+    "ticker": "NCLH",
+    "name": "Norwegian Cruise Line Holdings Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Wells Fargo sube su precio objetivo de 18.00 $ a 22.00 $ (mantiene Overweight)."
   },
   {
     "id": "5ce7e2babb997275",
@@ -5940,6 +6048,159 @@
     "description": "Needham sube su precio objetivo de 256.00 $ a 290.00 $ (mantiene Buy)."
   },
   {
+    "id": "d274b3081cf71f47",
+    "date": "2026-10-29",
+    "ticker": "RCL",
+    "name": "Royal Caribbean Cruises Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Citigroup sube su precio objetivo de 362.00 $ a 364.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "9397de342699804c",
+    "date": "2026-10-29",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Bernstein sube su precio objetivo de 662.00 $ a 722.00 $ (mantiene Outperform)."
+  },
+  {
+    "id": "773915a2f5a449d7",
+    "date": "2026-10-29",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Citigroup sube su precio objetivo de 636.00 $ a 680.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "15a84d31a0ad34cf",
+    "date": "2026-10-29",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "DA Davidson sube su precio objetivo de 550.00 $ a 650.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "2ae74526263e0d84",
+    "date": "2026-10-29",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "TD Cowen sube su precio objetivo de 625.00 $ a 650.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "60416876b2b880da",
+    "date": "2026-10-29",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Scotiabank sube su precio objetivo de 625.00 $ a 650.00 $ (mantiene Sector Outperform)."
+  },
+  {
+    "id": "384de78ef473e509",
+    "date": "2026-10-29",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Citizens sube su precio objetivo de 550.00 $ a 625.00 $ (mantiene Market Outperform)."
+  },
+  {
+    "id": "26d4ac849c199585",
+    "date": "2026-10-29",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Truist Securities sube su precio objetivo de 600.00 $ a 630.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "25139e49df3b8a31",
+    "date": "2026-10-29",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Barclays sube su precio objetivo de 600.00 $ a 610.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "012d3dd0d107105b",
+    "date": "2026-10-29",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Wells Fargo sube su precio objetivo de 725.00 $ a 750.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "650bb185f58d14d4",
+    "date": "2026-10-29",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "StoneX sube su precio objetivo de 600.00 $ a 630.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "166cf42d92cc06f8",
+    "date": "2026-10-29",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Guggenheim sube su precio objetivo de 586.00 $ a 595.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "79304b030e3d6383",
+    "date": "2026-10-29",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Keybanc sube su precio objetivo de 600.00 $ a 630.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "49ea871c4916eb77",
+    "date": "2026-10-29",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Stifel sube su precio objetivo de 575.00 $ a 650.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "31b7115f3b94b050",
+    "date": "2026-10-29",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Cantor Fitzgerald sube su precio objetivo de 608.00 $ a 630.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "8e25a59cd7f9cc8d",
+    "date": "2026-10-29",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Piper Sandler sube su precio objetivo de 610.00 $ a 650.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "1cf71bd8bd967cd3",
+    "date": "2026-10-29",
+    "ticker": "NCLH",
+    "name": "Norwegian Cruise Line Holdings Ltd.",
+    "category": "resultados",
+    "type": "resultados_positivos",
+    "description": "Resultados del 2026-10-29: BPA real 1.12 $ vs estimado 0.94 $ (sorpresa +19.1%)."
+  },
+  {
     "id": "d17c4723fecfac6f",
     "date": "2026-10-28",
     "ticker": "MSFT",
@@ -6264,6 +6525,60 @@
     "description": "Resultados del 2026-10-28: BPA real 2.62 $ vs estimado 1.99 $ (sorpresa +31.5%)."
   },
   {
+    "id": "e0debae9345ab19f",
+    "date": "2026-10-28",
+    "ticker": "RCL",
+    "name": "Royal Caribbean Cruises Ltd.",
+    "category": "analista",
+    "type": "upgrade_analista",
+    "description": "Freedom Broker sube la recomendacion de Hold a Buy. Precio objetivo: 379.00 $."
+  },
+  {
+    "id": "b1d5856266516d36",
+    "date": "2026-10-28",
+    "ticker": "RCL",
+    "name": "Royal Caribbean Cruises Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Jefferies sube su precio objetivo de 330.00 $ a 350.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "45d8a5ff56957057",
+    "date": "2026-10-28",
+    "ticker": "RCL",
+    "name": "Royal Caribbean Cruises Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Barclays sube su precio objetivo de 337.00 $ a 350.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "7d4942cb01814c1f",
+    "date": "2026-10-28",
+    "ticker": "RCL",
+    "name": "Royal Caribbean Cruises Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Wells Fargo sube su precio objetivo de 358.00 $ a 361.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "adcda4a52b4ff39a",
+    "date": "2026-10-28",
+    "ticker": "RCL",
+    "name": "Royal Caribbean Cruises Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Susquehanna sube su precio objetivo de 355.00 $ a 360.00 $ (mantiene Positive)."
+  },
+  {
+    "id": "fe7eb93027b80533",
+    "date": "2026-10-28",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "category": "resultados",
+    "type": "resultados_positivos",
+    "description": "Resultados del 2026-10-28: BPA real 4.89 $ vs estimado 4.72 $ (sorpresa +3.6%)."
+  },
+  {
     "id": "256f48203f313a2c",
     "date": "2026-10-27",
     "ticker": "CRM",
@@ -6541,6 +6856,15 @@
     "category": "analista",
     "type": "objetivo_analista_subido",
     "description": "Needham sube su precio objetivo de 400.00 $ a 430.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "7b79986978508414",
+    "date": "2026-10-27",
+    "ticker": "RCL",
+    "name": "Royal Caribbean Cruises Ltd.",
+    "category": "resultados",
+    "type": "resultados_positivos",
+    "description": "Resultados del 2026-10-27: BPA real 6.57 $ vs estimado 6.38 $ (sorpresa +3.0%)."
   },
   {
     "id": "1c50e1b32721b2de",
@@ -6964,6 +7288,15 @@
     "category": "analista",
     "type": "objetivo_analista_subido",
     "description": "Guggenheim sube su precio objetivo de 180.00 $ a 200.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "c94c87fb7e1ad2e2",
+    "date": "2026-10-23",
+    "ticker": "NCLH",
+    "name": "Norwegian Cruise Line Holdings Ltd.",
+    "category": "analista",
+    "type": "downgrade_analista",
+    "description": "JP Morgan baja la recomendacion de Neutral a Underweight. Precio objetivo: 11.00 $."
   },
   {
     "id": "566f550aca56ff64",
@@ -8026,6 +8359,42 @@
     "category": "analista",
     "type": "objetivo_analista_subido",
     "description": "Wells Fargo sube su precio objetivo de 250.00 $ a 310.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "9ef7841e83e02642",
+    "date": "2026-10-20",
+    "ticker": "NCLH",
+    "name": "Norwegian Cruise Line Holdings Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "TD Cowen baja su precio objetivo de 24.00 $ a 20.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "70f904dffa396d47",
+    "date": "2026-10-20",
+    "ticker": "NCLH",
+    "name": "Norwegian Cruise Line Holdings Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "Susquehanna baja su precio objetivo de 17.00 $ a 16.00 $ (mantiene Neutral)."
+  },
+  {
+    "id": "9aa3fd4545abc2a3",
+    "date": "2026-10-20",
+    "ticker": "RCL",
+    "name": "Royal Caribbean Cruises Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "TD Cowen sube su precio objetivo de 337.00 $ a 340.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "4ac2db07af52969e",
+    "date": "2026-10-20",
+    "ticker": "RCL",
+    "name": "Royal Caribbean Cruises Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "Susquehanna baja su precio objetivo de 372.00 $ a 355.00 $ (mantiene Positive)."
   },
   {
     "id": "c3804cca21517150",
@@ -9846,6 +10215,24 @@
     "description": "JP Morgan sube la recomendacion de Neutral a Overweight. Precio objetivo: 300.00 $."
   },
   {
+    "id": "032495c5f88ff1e7",
+    "date": "2026-10-12",
+    "ticker": "NCLH",
+    "name": "Norwegian Cruise Line Holdings Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "Wells Fargo baja su precio objetivo de 20.00 $ a 18.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "c4d22fc38a2fa1b9",
+    "date": "2026-10-12",
+    "ticker": "RCL",
+    "name": "Royal Caribbean Cruises Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "Wells Fargo baja su precio objetivo de 388.00 $ a 358.00 $ (mantiene Overweight)."
+  },
+  {
     "id": "c08fd052669f175e",
     "date": "2026-10-09",
     "ticker": "ADSK",
@@ -10177,6 +10564,15 @@
     "category": "analista",
     "type": "objetivo_analista_bajado",
     "description": "RBC Capital baja su precio objetivo de 260.00 $ a 256.00 $ (mantiene Outperform)."
+  },
+  {
+    "id": "93b49612bd5a84b4",
+    "date": "2026-10-08",
+    "ticker": "RCL",
+    "name": "Royal Caribbean Cruises Ltd.",
+    "category": "analista",
+    "type": "upgrade_analista",
+    "description": "Jefferies sube la recomendacion de Hold a Buy. Precio objetivo: 330.00 $."
   },
   {
     "id": "daddb5665b8967d7",
@@ -10735,6 +11131,15 @@
     "category": "analista",
     "type": "objetivo_analista_bajado",
     "description": "Barclays baja su precio objetivo de 80.00 $ a 70.00 $ (mantiene Equal-Weight)."
+  },
+  {
+    "id": "30ecc57d0b0a2310",
+    "date": "2026-10-07",
+    "ticker": "RCL",
+    "name": "Royal Caribbean Cruises Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "Barclays baja su precio objetivo de 340.00 $ a 337.00 $ (mantiene Overweight)."
   },
   {
     "id": "bc9922fa4dfdbf6d",
@@ -11547,6 +11952,15 @@
     "description": "TD Cowen sube su precio objetivo de 400.00 $ a 440.00 $ (mantiene Buy)."
   },
   {
+    "id": "e5cb10837a1ca9a8",
+    "date": "2026-10-02",
+    "ticker": "NCLH",
+    "name": "Norwegian Cruise Line Holdings Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "Citigroup baja su precio objetivo de 22.00 $ a 19.00 $ (mantiene Buy)."
+  },
+  {
     "id": "8b722bf324443710",
     "date": "2026-10-01",
     "ticker": "MU",
@@ -12204,6 +12618,15 @@
     "description": "BTIG sube su precio objetivo de 404.00 $ a 425.00 $ (mantiene Buy)."
   },
   {
+    "id": "e6675d2ec1eaf8f6",
+    "date": "2026-09-28",
+    "ticker": "RCL",
+    "name": "Royal Caribbean Cruises Ltd.",
+    "category": "analista",
+    "type": "upgrade_analista",
+    "description": "Deutsche Bank sube la recomendacion de Hold a Buy. Precio objetivo: 299.00 $."
+  },
+  {
     "id": "a2e2312aca4bf11c",
     "date": "2026-09-25",
     "ticker": "MDB",
@@ -12481,6 +12904,42 @@
     "category": "analista",
     "type": "objetivo_analista_bajado",
     "description": "Susquehanna baja su precio objetivo de 33.00 $ a 28.00 $ (mantiene Positive)."
+  },
+  {
+    "id": "301dd6ac47093b54",
+    "date": "2026-09-24",
+    "ticker": "NCLH",
+    "name": "Norwegian Cruise Line Holdings Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "Truist Securities baja su precio objetivo de 20.00 $ a 16.00 $ (mantiene Hold)."
+  },
+  {
+    "id": "366ebfa132357942",
+    "date": "2026-09-24",
+    "ticker": "NCLH",
+    "name": "Norwegian Cruise Line Holdings Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "JP Morgan baja su precio objetivo de 17.00 $ a 13.00 $ (mantiene Neutral)."
+  },
+  {
+    "id": "b819acb9f279208a",
+    "date": "2026-09-24",
+    "ticker": "RCL",
+    "name": "Royal Caribbean Cruises Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Truist Securities sube su precio objetivo de 297.00 $ a 298.00 $ (mantiene Hold)."
+  },
+  {
+    "id": "202a3ace61099466",
+    "date": "2026-09-24",
+    "ticker": "RCL",
+    "name": "Royal Caribbean Cruises Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "JP Morgan sube su precio objetivo de 345.00 $ a 394.00 $ (mantiene Overweight)."
   },
   {
     "id": "c5a3d5376b95a5a5",
