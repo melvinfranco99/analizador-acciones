@@ -1,72 +1,72 @@
 {
-  "APH": {
-    "rank": 1,
-    "name": "Amphenol Corporation",
-    "target_price": 92.21,
-    "upside_pct": 16.4,
-    "total_score": 90.4
-  },
-  "RCL": {
-    "rank": 2,
-    "name": "Royal Caribbean Cruises Ltd.",
-    "target_price": 374.46,
-    "upside_pct": 17.7,
-    "total_score": 86.1
-  },
   "CCL": {
-    "rank": 3,
+    "rank": 1,
     "name": "Carnival Corporation Ltd.",
-    "target_price": 37.35,
-    "upside_pct": 20.1,
+    "target_price": 36.77,
+    "upside_pct": 20.4,
     "total_score": 86.0
   },
-  "NCLH": {
-    "rank": 4,
-    "name": "Norwegian Cruise Line Holdings Ltd.",
-    "target_price": 22.64,
-    "upside_pct": 17.7,
-    "total_score": 83.4
+  "TMUS": {
+    "rank": 2,
+    "name": "T-Mobile US, Inc.",
+    "target_price": 195.83,
+    "upside_pct": 15.8,
+    "total_score": 84.1
   },
   "CBOE": {
-    "rank": 5,
+    "rank": 3,
     "name": "Cboe Global Markets, Inc.",
-    "target_price": 438.63,
-    "upside_pct": 19.2,
+    "target_price": 443.94,
+    "upside_pct": 19.3,
     "total_score": 82.5
   },
   "NFLX": {
-    "rank": 6,
+    "rank": 4,
     "name": "Netflix, Inc.",
-    "target_price": 73.16,
-    "upside_pct": 16.0,
+    "target_price": 73.22,
+    "upside_pct": 15.9,
     "total_score": 82.3
   },
+  "JBL": {
+    "rank": 5,
+    "name": "Jabil Inc.",
+    "target_price": 349.88,
+    "upside_pct": 17.2,
+    "total_score": 81.4
+  },
   "EPAM": {
-    "rank": 7,
+    "rank": 6,
     "name": "EPAM Systems, Inc.",
-    "target_price": 187.22,
-    "upside_pct": 20.0,
+    "target_price": 190.88,
+    "upside_pct": 21.4,
     "total_score": 80.6
   },
   "MSFT": {
-    "rank": 8,
+    "rank": 7,
     "name": "Microsoft Corporation",
-    "target_price": 546.45,
+    "target_price": 546.52,
     "upside_pct": 19.1,
     "total_score": 80.1
   },
   "APP": {
-    "rank": 9,
+    "rank": 8,
     "name": "AppLovin Corporation",
-    "target_price": 622.51,
-    "upside_pct": 25.5,
+    "target_price": 641.51,
+    "upside_pct": 28.9,
     "total_score": 80.0
+  },
+  "ZS": {
+    "rank": 9,
+    "name": "Zscaler, Inc.",
+    "target_price": 327.76,
+    "upside_pct": 15.9,
+    "total_score": 78.4
   },
   "IDXX": {
     "rank": 10,
     "name": "IDEXX Laboratories, Inc.",
-    "target_price": 855.67,
-    "upside_pct": 19.0,
+    "target_price": 865.86,
+    "upside_pct": 19.4,
     "total_score": 78.4
   }
 }

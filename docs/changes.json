@@ -54,6 +54,60 @@
     "description": "Netflix, Inc. entra en el Top 10 (puesto #6) con precio objetivo de 73.16 $ (+16.0% a 3 meses)."
   },
   {
+    "id": "6b2436d64b16309b",
+    "date": "2026-12-22",
+    "ticker": "APH",
+    "name": "Amphenol Corporation",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Amphenol Corporation sale del Top 10 (antes en el puesto #1)."
+  },
+  {
+    "id": "bd20a5744208acbe",
+    "date": "2026-12-22",
+    "ticker": "RCL",
+    "name": "Royal Caribbean Cruises Ltd.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Royal Caribbean Cruises Ltd. sale del Top 10 (antes en el puesto #2)."
+  },
+  {
+    "id": "838ceb574b552d2f",
+    "date": "2026-12-22",
+    "ticker": "NCLH",
+    "name": "Norwegian Cruise Line Holdings Ltd.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Norwegian Cruise Line Holdings Ltd. sale del Top 10 (antes en el puesto #4)."
+  },
+  {
+    "id": "82ad3cf44d973acc",
+    "date": "2026-12-22",
+    "ticker": "TMUS",
+    "name": "T-Mobile US, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "T-Mobile US, Inc. entra en el Top 10 (puesto #2) con precio objetivo de 195.83 $ (+15.8% a 3 meses)."
+  },
+  {
+    "id": "14c278a2182731e8",
+    "date": "2026-12-22",
+    "ticker": "JBL",
+    "name": "Jabil Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Jabil Inc. entra en el Top 10 (puesto #5) con precio objetivo de 349.88 $ (+17.2% a 3 meses)."
+  },
+  {
+    "id": "c96b49632640744a",
+    "date": "2026-12-22",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Zscaler, Inc. entra en el Top 10 (puesto #9) con precio objetivo de 327.76 $ (+15.9% a 3 meses)."
+  },
+  {
     "id": "60711b3e4cca0d23",
     "date": "2026-12-21",
     "ticker": "APH",
