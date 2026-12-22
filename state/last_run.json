@@ -1,72 +1,72 @@
 {
-  "RCL": {
+  "APH": {
     "rank": 1,
+    "name": "Amphenol Corporation",
+    "target_price": 92.16,
+    "upside_pct": 16.3,
+    "total_score": 90.4
+  },
+  "RCL": {
+    "rank": 2,
     "name": "Royal Caribbean Cruises Ltd.",
-    "target_price": 379.06,
-    "upside_pct": 18.2,
+    "target_price": 374.46,
+    "upside_pct": 17.7,
     "total_score": 86.1
   },
   "CCL": {
-    "rank": 2,
+    "rank": 3,
     "name": "Carnival Corporation Ltd.",
-    "target_price": 37.5,
-    "upside_pct": 20.3,
+    "target_price": 37.35,
+    "upside_pct": 20.1,
     "total_score": 84.5
   },
   "NCLH": {
-    "rank": 3,
+    "rank": 4,
     "name": "Norwegian Cruise Line Holdings Ltd.",
-    "target_price": 22.74,
-    "upside_pct": 17.8,
+    "target_price": 22.64,
+    "upside_pct": 17.7,
     "total_score": 83.4
   },
+  "CBOE": {
+    "rank": 5,
+    "name": "Cboe Global Markets, Inc.",
+    "target_price": 438.63,
+    "upside_pct": 19.2,
+    "total_score": 82.5
+  },
+  "NFLX": {
+    "rank": 6,
+    "name": "Netflix, Inc.",
+    "target_price": 73.16,
+    "upside_pct": 16.0,
+    "total_score": 82.3
+  },
   "EPAM": {
-    "rank": 4,
+    "rank": 7,
     "name": "EPAM Systems, Inc.",
-    "target_price": 184.37,
-    "upside_pct": 19.3,
+    "target_price": 187.22,
+    "upside_pct": 20.0,
     "total_score": 80.6
   },
   "MSFT": {
-    "rank": 5,
+    "rank": 8,
     "name": "Microsoft Corporation",
-    "target_price": 547.76,
-    "upside_pct": 18.7,
+    "target_price": 546.45,
+    "upside_pct": 19.1,
     "total_score": 80.1
   },
   "APP": {
-    "rank": 6,
+    "rank": 9,
     "name": "AppLovin Corporation",
-    "target_price": 621.37,
-    "upside_pct": 25.4,
+    "target_price": 622.51,
+    "upside_pct": 25.5,
     "total_score": 80.0
   },
   "IDXX": {
-    "rank": 7,
-    "name": "IDEXX Laboratories, Inc.",
-    "target_price": 849.58,
-    "upside_pct": 18.7,
-    "total_score": 78.4
-  },
-  "MU": {
-    "rank": 8,
-    "name": "Micron Technology, Inc.",
-    "target_price": 1049.69,
-    "upside_pct": 31.1,
-    "total_score": 78.4
-  },
-  "WDC": {
-    "rank": 9,
-    "name": "Western Digital Corporation",
-    "target_price": 465.98,
-    "upside_pct": 28.6,
-    "total_score": 78.3
-  },
-  "TMUS": {
     "rank": 10,
-    "name": "T-Mobile US, Inc.",
-    "target_price": 194.77,
-    "upside_pct": 16.7,
-    "total_score": 78.0
+    "name": "IDEXX Laboratories, Inc.",
+    "target_price": 855.67,
+    "upside_pct": 19.0,
+    "total_score": 78.4
   }
 }

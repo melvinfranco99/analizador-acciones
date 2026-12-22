@@ -1,5 +1,59 @@
 [
   {
+    "id": "7d44d4d412c5adfb",
+    "date": "2026-12-22",
+    "ticker": "MU",
+    "name": "Micron Technology, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Micron Technology, Inc. sale del Top 10 (antes en el puesto #8)."
+  },
+  {
+    "id": "f3956aabfa469d4f",
+    "date": "2026-12-22",
+    "ticker": "WDC",
+    "name": "Western Digital Corporation",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Western Digital Corporation sale del Top 10 (antes en el puesto #9)."
+  },
+  {
+    "id": "6fbfb4129e811565",
+    "date": "2026-12-22",
+    "ticker": "TMUS",
+    "name": "T-Mobile US, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "T-Mobile US, Inc. sale del Top 10 (antes en el puesto #10)."
+  },
+  {
+    "id": "3a957b7cd111a04f",
+    "date": "2026-12-22",
+    "ticker": "APH",
+    "name": "Amphenol Corporation",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Amphenol Corporation entra en el Top 10 (puesto #1) con precio objetivo de 92.16 $ (+16.3% a 3 meses)."
+  },
+  {
+    "id": "ce231f15b0df7061",
+    "date": "2026-12-22",
+    "ticker": "CBOE",
+    "name": "Cboe Global Markets, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Cboe Global Markets, Inc. entra en el Top 10 (puesto #5) con precio objetivo de 438.63 $ (+19.2% a 3 meses)."
+  },
+  {
+    "id": "6b792950d0a12352",
+    "date": "2026-12-22",
+    "ticker": "NFLX",
+    "name": "Netflix, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Netflix, Inc. entra en el Top 10 (puesto #6) con precio objetivo de 73.16 $ (+16.0% a 3 meses)."
+  },
+  {
     "id": "60711b3e4cca0d23",
     "date": "2026-12-21",
     "ticker": "APH",
@@ -981,6 +1035,15 @@
     "description": "Stifel baja su precio objetivo de 1500.00 $ a 1000.00 $ (mantiene Buy)."
   },
   {
+    "id": "9e7953210bd84abe",
+    "date": "2026-12-08",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Tigress Financial sube su precio objetivo de 690.00 $ a 710.00 $ (mantiene Buy)."
+  },
+  {
     "id": "7d996f9ac98d7ab8",
     "date": "2026-12-07",
     "ticker": "WDC",
@@ -1429,6 +1492,15 @@
     "category": "analista",
     "type": "objetivo_analista_bajado",
     "description": "Truist Securities baja su precio objetivo de 31.00 $ a 30.00 $ (mantiene Hold)."
+  },
+  {
+    "id": "3a8aab7404cbe224",
+    "date": "2026-12-02",
+    "ticker": "RCL",
+    "name": "Royal Caribbean Cruises Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Truist Securities sube su precio objetivo de 298.00 $ a 316.00 $ (mantiene Hold)."
   },
   {
     "id": "35ee5d49b6580510",
@@ -2194,6 +2266,15 @@
     "category": "modelo",
     "type": "entra_top10",
     "description": "Xylem Inc. entra en el Top 10 (puesto #10) con precio objetivo de 110.05 $ (+16.3% a 3 meses)."
+  },
+  {
+    "id": "994e9f7cba0641a1",
+    "date": "2026-11-20",
+    "ticker": "NCLH",
+    "name": "Norwegian Cruise Line Holdings Ltd.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "UBS baja su precio objetivo de 20.00 $ a 19.00 $ (mantiene Neutral)."
   },
   {
     "id": "880ca51c63ba8f48",
@@ -13102,158 +13183,5 @@
     "category": "analista",
     "type": "objetivo_analista_subido",
     "description": "Cantor Fitzgerald sube su precio objetivo de 680.00 $ a 860.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "e6d88f9bdb0a7044",
-    "date": "2026-09-22",
-    "ticker": "VLO",
-    "name": "Valero Energy Corporation",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Valero Energy Corporation sale del Top 10 (antes en el puesto #7)."
-  },
-  {
-    "id": "a412684fb6a3720d",
-    "date": "2026-09-22",
-    "ticker": "GDDY",
-    "name": "GoDaddy Inc.",
-    "category": "modelo",
-    "type": "objetivo_bajado",
-    "description": "Precio objetivo de nuestro modelo revisado de 125.57 $ a 116.54 $ (-7.2%)."
-  },
-  {
-    "id": "49be1d9a61c940a3",
-    "date": "2026-09-22",
-    "ticker": "FOXA",
-    "name": "Fox Corporation",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Fox Corporation entra en el Top 10 (puesto #9) con precio objetivo de 74.76 $ (+16.2% a 3 meses)."
-  },
-  {
-    "id": "8d3ebb70d39b4934",
-    "date": "2026-09-22",
-    "ticker": "MPC",
-    "name": "Marathon Petroleum Corporation",
-    "category": "analista",
-    "type": "downgrade_analista",
-    "description": "Jefferies baja la recomendacion de Buy a Hold. Precio objetivo: 413.00 $."
-  },
-  {
-    "id": "28285c06a36c14fc",
-    "date": "2026-09-22",
-    "ticker": "GDDY",
-    "name": "GoDaddy Inc.",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "GoDaddy Inc. sale del Top 10 (antes en el puesto #4)."
-  },
-  {
-    "id": "196f2365dd8fa4aa",
-    "date": "2026-09-22",
-    "ticker": "FOXA",
-    "name": "Fox Corporation",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Fox Corporation sale del Top 10 (antes en el puesto #9)."
-  },
-  {
-    "id": "53d2441d600bfcf9",
-    "date": "2026-09-22",
-    "ticker": "MPC",
-    "name": "Marathon Petroleum Corporation",
-    "category": "modelo",
-    "type": "objetivo_bajado",
-    "description": "Precio objetivo de nuestro modelo revisado de 529.42 $ a 501.19 $ (-5.3%)."
-  },
-  {
-    "id": "064332d1102d2a6a",
-    "date": "2026-09-22",
-    "ticker": "MDB",
-    "name": "MongoDB, Inc.",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "MongoDB, Inc. entra en el Top 10 (puesto #6) con precio objetivo de 498.79 $ (+16.6% a 3 meses)."
-  },
-  {
-    "id": "db003a949ba4dad1",
-    "date": "2026-09-22",
-    "ticker": "A",
-    "name": "Agilent Technologies, Inc.",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Agilent Technologies, Inc. entra en el Top 10 (puesto #10) con precio objetivo de 194.27 $ (+16.1% a 3 meses)."
-  },
-  {
-    "id": "edd86b49b478171e",
-    "date": "2026-09-22",
-    "ticker": "MSFT",
-    "name": "Microsoft Corporation",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Oppenheimer sube su precio objetivo de 515.00 $ a 570.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "52dd80cdebd1baea",
-    "date": "2026-09-22",
-    "ticker": "VLO",
-    "name": "Valero Energy Corporation",
-    "category": "analista",
-    "type": "downgrade_analista",
-    "description": "Jefferies baja la recomendacion de Buy a Hold. Precio objetivo: 401.00 $."
-  },
-  {
-    "id": "b513beb1dde87e6c",
-    "date": "2026-09-22",
-    "ticker": "APH",
-    "name": "Amphenol Corporation",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "BNP Paribas sube su precio objetivo de 107.50 $ a 110.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "67404b9355f748f0",
-    "date": "2026-09-22",
-    "ticker": "META",
-    "name": "Meta Platforms, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Jefferies sube su precio objetivo de 710.00 $ a 875.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "f8ef28d8dedb516b",
-    "date": "2026-09-22",
-    "ticker": "FSLR",
-    "name": "First Solar, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "GLJ Research baja su precio objetivo de 315.00 $ a 250.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "055140913b74abb4",
-    "date": "2026-09-22",
-    "ticker": "CSCO",
-    "name": "Cisco Systems, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "Piper Sandler baja su precio objetivo de 132.00 $ a 125.00 $ (mantiene Neutral)."
-  },
-  {
-    "id": "c1f7e5e25df7dba0",
-    "date": "2026-09-22",
-    "ticker": "CCL",
-    "name": "Carnival Corporation Ltd.",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "TD Cowen baja su precio objetivo de 34.00 $ a 32.00 $ (mantiene Buy)."
-  },
-  {
-    "id": "18c68c3b00c2082d",
-    "date": "2026-09-22",
-    "ticker": "NFLX",
-    "name": "Netflix, Inc.",
-    "category": "analista",
-    "type": "downgrade_analista",
-    "description": "HSBC baja la recomendacion de Buy a Hold. Precio objetivo: 76.00 $."
   }
 ]
