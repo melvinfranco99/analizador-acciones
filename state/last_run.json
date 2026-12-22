@@ -2,8 +2,8 @@
   "APH": {
     "rank": 1,
     "name": "Amphenol Corporation",
-    "target_price": 92.16,
-    "upside_pct": 16.3,
+    "target_price": 92.21,
+    "upside_pct": 16.4,
     "total_score": 90.4
   },
   "RCL": {
@@ -18,7 +18,7 @@
     "name": "Carnival Corporation Ltd.",
     "target_price": 37.35,
     "upside_pct": 20.1,
-    "total_score": 84.5
+    "total_score": 86.0
   },
   "NCLH": {
     "rank": 4,
