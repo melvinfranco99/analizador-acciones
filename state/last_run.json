@@ -18,7 +18,7 @@
     "name": "Carnival Corporation Ltd.",
     "target_price": 37.35,
     "upside_pct": 20.1,
-    "total_score": 86.0
+    "total_score": 85.9
   },
   "NCLH": {
     "rank": 4,
@@ -51,8 +51,8 @@
   "MSFT": {
     "rank": 8,
     "name": "Microsoft Corporation",
-    "target_price": 546.45,
-    "upside_pct": 19.1,
+    "target_price": 547.04,
+    "upside_pct": 19.2,
     "total_score": 80.1
   },
   "APP": {

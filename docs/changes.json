@@ -1152,6 +1152,15 @@
     "description": "Tigress Financial sube su precio objetivo de 690.00 $ a 710.00 $ (mantiene Buy)."
   },
   {
+    "id": "256faf61dc488794",
+    "date": "2026-12-08",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Wedbush sube su precio objetivo de 260.00 $ a 285.00 $ (mantiene Neutral)."
+  },
+  {
     "id": "7d996f9ac98d7ab8",
     "date": "2026-12-07",
     "ticker": "WDC",
@@ -1195,6 +1204,15 @@
     "category": "analista",
     "type": "downgrade_analista",
     "description": "Bernstein baja la recomendacion de Outperform a Market Perform. Precio objetivo: 760.00 $."
+  },
+  {
+    "id": "53c24be399381c60",
+    "date": "2026-12-07",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Mizuho sube su precio objetivo de 265.00 $ a 310.00 $ (mantiene Outperform)."
   },
   {
     "id": "85d21f474861aed9",
@@ -1393,6 +1411,15 @@
     "category": "modelo",
     "type": "entra_top10",
     "description": "Amphenol Corporation entra en el Top 10 (puesto #10) con precio objetivo de 92.51 $ (+16.8% a 3 meses)."
+  },
+  {
+    "id": "79d04bcda48b58b3",
+    "date": "2026-12-04",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "analista",
+    "type": "downgrade_analista",
+    "description": "Baird baja la recomendacion de Outperform a Neutral. Precio objetivo: 285.00 $."
   },
   {
     "id": "6736c441a14612bf",
@@ -1647,6 +1674,15 @@
     "description": "Halliburton Company entra en el Top 10 (puesto #10) con precio objetivo de 38.00 $ (+17.1% a 3 meses)."
   },
   {
+    "id": "699fef78bc73ca15",
+    "date": "2026-12-01",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "analista",
+    "type": "downgrade_analista",
+    "description": "Citizens baja la recomendacion de Market Outperform a Market Perform."
+  },
+  {
     "id": "25937d6172685137",
     "date": "2026-11-27",
     "ticker": "DVN",
@@ -1708,6 +1744,15 @@
     "category": "modelo",
     "type": "entra_top10",
     "description": "Keysight Technologies, Inc. entra en el Top 10 (puesto #10) con precio objetivo de 334.91 $ (+20.2% a 3 meses)."
+  },
+  {
+    "id": "be618c374a01febe",
+    "date": "2026-11-27",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "analista",
+    "type": "downgrade_analista",
+    "description": "B. Riley Securities baja la recomendacion de Buy a Neutral. Precio objetivo: 245.00 $."
   },
   {
     "id": "ac5b2b9ecb1d4b7d",
@@ -2052,6 +2097,141 @@
     "description": "Evercore ISI Group baja su precio objetivo de 575.00 $ a 400.00 $ (mantiene Outperform)."
   },
   {
+    "id": "753ef6e818698369",
+    "date": "2026-11-24",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Mizuho sube su precio objetivo de 235.00 $ a 265.00 $ (mantiene Outperform)."
+  },
+  {
+    "id": "0d12716a914b0165",
+    "date": "2026-11-24",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "analista",
+    "type": "downgrade_analista",
+    "description": "Amerx baja la recomendacion de Buy a Hold."
+  },
+  {
+    "id": "3f4b0bc753c943e7",
+    "date": "2026-11-24",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "analista",
+    "type": "downgrade_analista",
+    "description": "Stifel baja la recomendacion de Buy a Hold. Precio objetivo: 260.00 $."
+  },
+  {
+    "id": "1250efc2bde88395",
+    "date": "2026-11-24",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "analista",
+    "type": "downgrade_analista",
+    "description": "Jefferies baja la recomendacion de Buy a Hold. Precio objetivo: 260.00 $."
+  },
+  {
+    "id": "3cc47ef75b5e7549",
+    "date": "2026-11-24",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Truist Securities sube su precio objetivo de 250.00 $ a 340.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "e22bed7916abbd41",
+    "date": "2026-11-24",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "analista",
+    "type": "upgrade_analista",
+    "description": "DA Davidson sube la recomendacion de Neutral a Buy. Precio objetivo: 278.00 $."
+  },
+  {
+    "id": "3ff76b334f819938",
+    "date": "2026-11-24",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "RBC Capital sube su precio objetivo de 236.00 $ a 280.00 $ (mantiene Outperform)."
+  },
+  {
+    "id": "0a04cae9ee01e50f",
+    "date": "2026-11-24",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Barclays sube su precio objetivo de 225.00 $ a 260.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "d39e095549f345ad",
+    "date": "2026-11-24",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "analista",
+    "type": "downgrade_analista",
+    "description": "Wedbush baja la recomendacion de Outperform a Neutral. Precio objetivo: 260.00 $."
+  },
+  {
+    "id": "1a56118ee58bfaaa",
+    "date": "2026-11-24",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Keybanc sube su precio objetivo de 210.00 $ a 300.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "dd93a51f60c40c8c",
+    "date": "2026-11-24",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Morgan Stanley sube su precio objetivo de 185.00 $ a 260.00 $ (mantiene Equal-Weight)."
+  },
+  {
+    "id": "a1c437a5946a4c62",
+    "date": "2026-11-24",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "analista",
+    "type": "downgrade_analista",
+    "description": "Rosenblatt baja la recomendacion de Buy a Neutral. Precio objetivo: 250.00 $."
+  },
+  {
+    "id": "04c5e978205be1c8",
+    "date": "2026-11-24",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "Cantor Fitzgerald baja su precio objetivo de 275.00 $ a 260.41 $ (mantiene Overweight)."
+  },
+  {
+    "id": "04c9101b1365cde4",
+    "date": "2026-11-24",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "analista",
+    "type": "downgrade_analista",
+    "description": "TD Cowen baja la recomendacion de Buy a Hold. Precio objetivo: 260.00 $."
+  },
+  {
+    "id": "8a7046452f8b5391",
+    "date": "2026-11-24",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "analista",
+    "type": "downgrade_analista",
+    "description": "Bernstein baja la recomendacion de Outperform a Market Perform. Precio objetivo: 229.00 $."
+  },
+  {
     "id": "08e0a68f737d9955",
     "date": "2026-11-23",
     "ticker": "APP",
@@ -2185,6 +2365,24 @@
     "category": "analista",
     "type": "objetivo_analista_bajado",
     "description": "Baird baja su precio objetivo de 105.00 $ a 90.00 $ (mantiene Outperform)."
+  },
+  {
+    "id": "53c20544d63d73cc",
+    "date": "2026-11-23",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "B. Riley Securities sube su precio objetivo de 215.00 $ a 260.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "f483acf09221242b",
+    "date": "2026-11-23",
+    "ticker": "ZS",
+    "name": "Zscaler, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Needham sube su precio objetivo de 255.00 $ a 295.00 $ (mantiene Buy)."
   },
   {
     "id": "6fe0a5907b7ef28e",
