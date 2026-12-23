@@ -2,71 +2,71 @@
   "APH": {
     "rank": 1,
     "name": "Amphenol Corporation",
-    "target_price": 92.21,
-    "upside_pct": 16.4,
-    "total_score": 90.4
+    "target_price": 91.76,
+    "upside_pct": 17.2,
+    "total_score": 87.1
   },
-  "RCL": {
+  "CBOE": {
     "rank": 2,
-    "name": "Royal Caribbean Cruises Ltd.",
-    "target_price": 374.46,
-    "upside_pct": 17.7,
-    "total_score": 86.1
+    "name": "Cboe Global Markets, Inc.",
+    "target_price": 446.05,
+    "upside_pct": 19.6,
+    "total_score": 82.5
   },
   "CCL": {
     "rank": 3,
     "name": "Carnival Corporation Ltd.",
-    "target_price": 37.35,
+    "target_price": 36.5,
     "upside_pct": 20.1,
-    "total_score": 85.9
-  },
-  "NCLH": {
-    "rank": 4,
-    "name": "Norwegian Cruise Line Holdings Ltd.",
-    "target_price": 22.64,
-    "upside_pct": 17.7,
-    "total_score": 83.4
-  },
-  "CBOE": {
-    "rank": 5,
-    "name": "Cboe Global Markets, Inc.",
-    "target_price": 438.63,
-    "upside_pct": 19.2,
-    "total_score": 82.5
-  },
-  "NFLX": {
-    "rank": 6,
-    "name": "Netflix, Inc.",
-    "target_price": 73.16,
-    "upside_pct": 16.0,
-    "total_score": 82.3
+    "total_score": 81.0
   },
   "EPAM": {
-    "rank": 7,
+    "rank": 4,
     "name": "EPAM Systems, Inc.",
-    "target_price": 187.22,
-    "upside_pct": 20.0,
+    "target_price": 188.23,
+    "upside_pct": 20.8,
     "total_score": 80.6
   },
   "MSFT": {
-    "rank": 8,
+    "rank": 5,
     "name": "Microsoft Corporation",
-    "target_price": 547.04,
-    "upside_pct": 19.2,
+    "target_price": 547.77,
+    "upside_pct": 19.0,
     "total_score": 80.1
   },
   "APP": {
-    "rank": 9,
+    "rank": 6,
     "name": "AppLovin Corporation",
-    "target_price": 622.51,
-    "upside_pct": 25.5,
+    "target_price": 639.21,
+    "upside_pct": 28.7,
     "total_score": 80.0
+  },
+  "IDXX": {
+    "rank": 7,
+    "name": "IDEXX Laboratories, Inc.",
+    "target_price": 864.88,
+    "upside_pct": 19.4,
+    "total_score": 78.4
+  },
+  "WDC": {
+    "rank": 8,
+    "name": "Western Digital Corporation",
+    "target_price": 466.06,
+    "upside_pct": 28.5,
+    "total_score": 78.3
+  },
+  "MRNA": {
+    "rank": 9,
+    "name": "Moderna, Inc.",
+    "target_price": 300.58,
+    "upside_pct": 19.2,
+    "total_score": 78.2
   },
   "ZS": {
     "rank": 10,
     "name": "Zscaler, Inc.",
-    "target_price": 337.94,
-    "upside_pct": 18.1,
-    "total_score": 78.4
+    "target_price": 335.99,
+    "upside_pct": 17.0,
+    "total_score": 76.7
   }
 }

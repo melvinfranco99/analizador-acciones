@@ -54,6 +54,60 @@
     "description": "Norwegian Cruise Line Holdings Ltd. entra en el Top 10 (puesto #4) con precio objetivo de 22.64 $ (+17.7% a 3 meses)."
   },
   {
+    "id": "50bfb39611000b2b",
+    "date": "2026-12-23",
+    "ticker": "RCL",
+    "name": "Royal Caribbean Cruises Ltd.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Royal Caribbean Cruises Ltd. sale del Top 10 (antes en el puesto #2)."
+  },
+  {
+    "id": "1bee21c2b4036eb5",
+    "date": "2026-12-23",
+    "ticker": "NCLH",
+    "name": "Norwegian Cruise Line Holdings Ltd.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Norwegian Cruise Line Holdings Ltd. sale del Top 10 (antes en el puesto #4)."
+  },
+  {
+    "id": "0a3138921ea63f07",
+    "date": "2026-12-23",
+    "ticker": "NFLX",
+    "name": "Netflix, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Netflix, Inc. sale del Top 10 (antes en el puesto #6)."
+  },
+  {
+    "id": "0f2997a0f9686119",
+    "date": "2026-12-23",
+    "ticker": "IDXX",
+    "name": "IDEXX Laboratories, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "IDEXX Laboratories, Inc. entra en el Top 10 (puesto #7) con precio objetivo de 864.88 $ (+19.4% a 3 meses)."
+  },
+  {
+    "id": "a4680983cf114a0f",
+    "date": "2026-12-23",
+    "ticker": "WDC",
+    "name": "Western Digital Corporation",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Western Digital Corporation entra en el Top 10 (puesto #8) con precio objetivo de 466.06 $ (+28.5% a 3 meses)."
+  },
+  {
+    "id": "a826b2b0ce46d575",
+    "date": "2026-12-23",
+    "ticker": "MRNA",
+    "name": "Moderna, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Moderna, Inc. entra en el Top 10 (puesto #9) con precio objetivo de 300.58 $ (+19.2% a 3 meses)."
+  },
+  {
     "id": "7d44d4d412c5adfb",
     "date": "2026-12-22",
     "ticker": "MU",
