@@ -54,6 +54,51 @@
     "description": "CDW Corporation entra en el Top 10 (puesto #1) con precio objetivo de 215.48 $ (+16.6% a 3 meses)."
   },
   {
+    "id": "a8ae4fb928c4254c",
+    "date": "2026-12-24",
+    "ticker": "JBL",
+    "name": "Jabil Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Jabil Inc. sale del Top 10 (antes en el puesto #5)."
+  },
+  {
+    "id": "68eba05c81869d64",
+    "date": "2026-12-24",
+    "ticker": "IDXX",
+    "name": "IDEXX Laboratories, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "IDEXX Laboratories, Inc. sale del Top 10 (antes en el puesto #9)."
+  },
+  {
+    "id": "27fb27a5e738f0a3",
+    "date": "2026-12-24",
+    "ticker": "GEN",
+    "name": "Gen Digital Inc.",
+    "category": "modelo",
+    "type": "objetivo_subido",
+    "description": "Precio objetivo de nuestro modelo revisado de 38.72 $ a 41.42 $ (+7.0%)."
+  },
+  {
+    "id": "fb1e1c15affd39b1",
+    "date": "2026-12-24",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Regeneron Pharmaceuticals, Inc. entra en el Top 10 (puesto #4) con precio objetivo de 1224.33 $ (+16.7% a 3 meses)."
+  },
+  {
+    "id": "ff34bda13dbd51e8",
+    "date": "2026-12-24",
+    "ticker": "SMCI",
+    "name": "Super Micro Computer, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Super Micro Computer, Inc. entra en el Top 10 (puesto #9) con precio objetivo de 35.37 $ (+27.8% a 3 meses)."
+  },
+  {
     "id": "3e8366b60bd33d1e",
     "date": "2026-12-23",
     "ticker": "TMUS",
@@ -1323,6 +1368,15 @@
     "description": "Mizuho sube su precio objetivo de 265.00 $ a 310.00 $ (mantiene Outperform)."
   },
   {
+    "id": "d4f196ae8622c42e",
+    "date": "2026-12-07",
+    "ticker": "CDW",
+    "name": "CDW Corporation",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Morgan Stanley sube su precio objetivo de 193.00 $ a 205.00 $ (mantiene Overweight)."
+  },
+  {
     "id": "85d21f474861aed9",
     "date": "2026-12-05",
     "ticker": "APH",
@@ -1861,6 +1915,15 @@
     "category": "analista",
     "type": "downgrade_analista",
     "description": "B. Riley Securities baja la recomendacion de Buy a Neutral. Precio objetivo: 245.00 $."
+  },
+  {
+    "id": "aa5dbf0995ffcbc4",
+    "date": "2026-11-27",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "B of A Securities sube su precio objetivo de 1030.00 $ a 1104.00 $ (mantiene Buy)."
   },
   {
     "id": "ac5b2b9ecb1d4b7d",
@@ -3132,6 +3195,15 @@
     "description": "Citigroup sube su precio objetivo de 165.00 $ a 185.00 $ (mantiene Neutral)."
   },
   {
+    "id": "cccd5b9ec0f8fc08",
+    "date": "2026-11-17",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Barclays sube su precio objetivo de 917.00 $ a 1075.00 $ (mantiene Overweight)."
+  },
+  {
     "id": "bb41dc0fbd79c932",
     "date": "2026-11-16",
     "ticker": "ULTA",
@@ -3247,6 +3319,15 @@
     "category": "analista",
     "type": "objetivo_analista_subido",
     "description": "UBS sube su precio objetivo de 150.00 $ a 165.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "3f53334a7f29a485",
+    "date": "2026-11-16",
+    "ticker": "CDW",
+    "name": "CDW Corporation",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Barclays sube su precio objetivo de 148.00 $ a 164.00 $ (mantiene Equal-Weight)."
   },
   {
     "id": "19bd8789d3eb7593",
@@ -8307,6 +8388,15 @@
     "description": "B of A Securities sube su precio objetivo de 219.00 $ a 244.00 $ (mantiene Neutral)."
   },
   {
+    "id": "c3d112e2fa9cf15c",
+    "date": "2026-10-22",
+    "ticker": "SMCI",
+    "name": "Super Micro Computer, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "B of A Securities sube su precio objetivo de 33.00 $ a 38.00 $ (mantiene Underperform)."
+  },
+  {
     "id": "7af8908e19e59d9d",
     "date": "2026-10-21",
     "ticker": "MSFT",
@@ -10798,6 +10888,15 @@
     "category": "analista",
     "type": "objetivo_analista_bajado",
     "description": "Wells Fargo baja su precio objetivo de 388.00 $ a 358.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "af4b6695e95a60ce",
+    "date": "2026-10-12",
+    "ticker": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "B of A Securities sube su precio objetivo de 891.00 $ a 908.00 $ (mantiene Buy)."
   },
   {
     "id": "c08fd052669f175e",
