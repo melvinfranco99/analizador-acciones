@@ -36,6 +36,24 @@
     "description": "Jabil Inc. entra en el Top 10 (puesto #4) con precio objetivo de 351.94 $ (+16.3% a 3 meses)."
   },
   {
+    "id": "34d2514eaa3591cf",
+    "date": "2026-12-24",
+    "ticker": "APP",
+    "name": "AppLovin Corporation",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "AppLovin Corporation sale del Top 10 (antes en el puesto #8)."
+  },
+  {
+    "id": "2525bc834f025979",
+    "date": "2026-12-24",
+    "ticker": "CDW",
+    "name": "CDW Corporation",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "CDW Corporation entra en el Top 10 (puesto #1) con precio objetivo de 215.48 $ (+16.6% a 3 meses)."
+  },
+  {
     "id": "3e8366b60bd33d1e",
     "date": "2026-12-23",
     "ticker": "TMUS",
@@ -4167,6 +4185,15 @@
     "description": "BTIG sube su precio objetivo de 200.00 $ a 210.00 $ (mantiene Buy)."
   },
   {
+    "id": "d3edd5decf16e285",
+    "date": "2026-11-06",
+    "ticker": "CDW",
+    "name": "CDW Corporation",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "UBS sube su precio objetivo de 159.00 $ a 195.00 $ (mantiene Buy)."
+  },
+  {
     "id": "1b7688d1974a0ae9",
     "date": "2026-11-05",
     "ticker": "EL",
@@ -4417,6 +4444,24 @@
     "category": "analista",
     "type": "downgrade_analista",
     "description": "Loop Capital baja la recomendacion de Buy a Hold. Precio objetivo: 140.00 $."
+  },
+  {
+    "id": "782c7d632f9a2c40",
+    "date": "2026-11-05",
+    "ticker": "CDW",
+    "name": "CDW Corporation",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "JP Morgan sube su precio objetivo de 170.00 $ a 195.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "9cd2e82193042f0f",
+    "date": "2026-11-05",
+    "ticker": "CDW",
+    "name": "CDW Corporation",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Citigroup sube su precio objetivo de 150.00 $ a 170.00 $ (mantiene Neutral)."
   },
   {
     "id": "721d1bdcb5f5a55a",
@@ -4948,6 +4993,15 @@
     "category": "analista",
     "type": "objetivo_analista_subido",
     "description": "Morgan Stanley sube su precio objetivo de 87.00 $ a 94.00 $ (mantiene Equal-Weight)."
+  },
+  {
+    "id": "22222d933a86c8fd",
+    "date": "2026-11-04",
+    "ticker": "CDW",
+    "name": "CDW Corporation",
+    "category": "resultados",
+    "type": "resultados_positivos",
+    "description": "Resultados del 2026-11-04: BPA real 3.26 $ vs estimado 2.98 $ (sorpresa +9.4%)."
   },
   {
     "id": "f950afb0da48636c",
