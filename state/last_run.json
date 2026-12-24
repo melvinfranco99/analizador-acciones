@@ -6,67 +6,67 @@
     "upside_pct": 17.2,
     "total_score": 87.1
   },
-  "CBOE": {
+  "GEN": {
     "rank": 2,
+    "name": "Gen Digital Inc.",
+    "target_price": 38.72,
+    "upside_pct": 20.1,
+    "total_score": 86.4
+  },
+  "CBOE": {
+    "rank": 3,
     "name": "Cboe Global Markets, Inc.",
-    "target_price": 446.05,
-    "upside_pct": 19.6,
+    "target_price": 447.31,
+    "upside_pct": 19.9,
     "total_score": 82.5
   },
+  "JBL": {
+    "rank": 4,
+    "name": "Jabil Inc.",
+    "target_price": 351.94,
+    "upside_pct": 16.3,
+    "total_score": 81.4
+  },
   "CCL": {
-    "rank": 3,
+    "rank": 5,
     "name": "Carnival Corporation Ltd.",
-    "target_price": 36.5,
+    "target_price": 36.51,
     "upside_pct": 20.1,
     "total_score": 81.0
   },
   "EPAM": {
-    "rank": 4,
+    "rank": 6,
     "name": "EPAM Systems, Inc.",
-    "target_price": 188.23,
-    "upside_pct": 20.8,
+    "target_price": 190.88,
+    "upside_pct": 21.4,
     "total_score": 80.6
   },
   "MSFT": {
-    "rank": 5,
+    "rank": 7,
     "name": "Microsoft Corporation",
     "target_price": 547.77,
     "upside_pct": 19.0,
     "total_score": 80.1
   },
   "APP": {
-    "rank": 6,
+    "rank": 8,
     "name": "AppLovin Corporation",
-    "target_price": 639.21,
-    "upside_pct": 28.7,
+    "target_price": 641.51,
+    "upside_pct": 28.9,
     "total_score": 80.0
   },
   "IDXX": {
-    "rank": 7,
+    "rank": 9,
     "name": "IDEXX Laboratories, Inc.",
-    "target_price": 864.88,
-    "upside_pct": 19.4,
+    "target_price": 873.33,
+    "upside_pct": 20.6,
     "total_score": 78.4
   },
   "WDC": {
-    "rank": 8,
+    "rank": 10,
     "name": "Western Digital Corporation",
     "target_price": 466.06,
     "upside_pct": 28.5,
     "total_score": 78.3
-  },
-  "MRNA": {
-    "rank": 9,
-    "name": "Moderna, Inc.",
-    "target_price": 300.58,
-    "upside_pct": 19.2,
-    "total_score": 78.2
-  },
-  "ZS": {
-    "rank": 10,
-    "name": "Zscaler, Inc.",
-    "target_price": 335.99,
-    "upside_pct": 17.0,
-    "total_score": 76.7
   }
 }
