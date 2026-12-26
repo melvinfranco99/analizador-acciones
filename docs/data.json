@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T12:43:48",
-  "duration_seconds": 23.7,
+  "generated_at": "2026-12-26T21:35:39",
+  "duration_seconds": 20.8,
   "universe_size": 436,
   "tickers_with_data": 421,
   "candidates_analyzed": 350,
@@ -45,7 +45,7 @@
         "Crecimiento de ingresos solido (17.7% interanual).",
         "Consenso de 9 analistas con precio objetivo medio de 187.22."
       ],
-      "pe": 22.021076,
+      "pe": 21.249716,
       "num_analysts": 9,
       "rank": 1
     },
@@ -233,10 +233,10 @@
       "rationale": [
         "Potencial estimado a 3 meses: +18.9% (~+5.9%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el momentum tecnico reciente).",
         "Tendencia alcista clara: precio por encima de sus medias de 50 y 200 sesiones.",
-        "Valoracion contenida (PER 14.4x).",
+        "Valoracion contenida (PER 12.6x).",
         "Consenso de 27 analistas con precio objetivo medio de 36.30."
       ],
-      "pe": 14.39151,
+      "pe": 12.607438,
       "num_analysts": 27,
       "rank": 6
     },
@@ -347,10 +347,10 @@
         "Potencial estimado a 3 meses: +27.8% (~+8.5%/mes), por encima del umbral minimo exigido del 5%/mes (impulsado por el consenso de precio objetivo de analistas).",
         "MACD en cruce alcista con impulso creciente.",
         "Crecimiento de ingresos solido (297.5% interanual).",
-        "Valoracion contenida (PER 5.8x).",
+        "Valoracion contenida (PER 6.0x).",
         "Consenso de 15 analistas con precio objetivo medio de 43.07."
       ],
-      "pe": 5.839663,
+      "pe": 6.030501,
       "num_analysts": 15,
       "rank": 9
     },
