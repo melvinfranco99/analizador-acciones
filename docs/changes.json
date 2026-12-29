@@ -1,5 +1,41 @@
 [
   {
+    "id": "f013044ac3b47d65",
+    "date": "2026-12-29",
+    "ticker": "DLTR",
+    "name": "Dollar Tree, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Dollar Tree, Inc. sale del Top 10 (antes en el puesto #9)."
+  },
+  {
+    "id": "bbdafff8181f0e24",
+    "date": "2026-12-29",
+    "ticker": "HAL",
+    "name": "Halliburton Company",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Halliburton Company sale del Top 10 (antes en el puesto #10)."
+  },
+  {
+    "id": "f9a03871d450c9c2",
+    "date": "2026-12-29",
+    "ticker": "SMCI",
+    "name": "Super Micro Computer, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Super Micro Computer, Inc. entra en el Top 10 (puesto #9) con precio objetivo de 35.37 $ (+27.8% a 3 meses)."
+  },
+  {
+    "id": "011be2fbb18cec28",
+    "date": "2026-12-29",
+    "ticker": "WDC",
+    "name": "Western Digital Corporation",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Western Digital Corporation entra en el Top 10 (puesto #10) con precio objetivo de 464.63 $ (+29.1% a 3 meses)."
+  },
+  {
     "id": "34614b17ba0c3c91",
     "date": "2026-12-28",
     "ticker": "SMCI",
@@ -13129,104 +13165,5 @@
     "category": "analista",
     "type": "objetivo_analista_bajado",
     "description": "BNP Paribas baja su precio objetivo de 33.00 $ a 31.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "009dda56fd136c9d",
-    "date": "2026-09-29",
-    "ticker": "CRM",
-    "name": "Salesforce, Inc.",
-    "category": "modelo",
-    "type": "sale_top10",
-    "description": "Salesforce, Inc. sale del Top 10 (antes en el puesto #6)."
-  },
-  {
-    "id": "dd35845449b6fabe",
-    "date": "2026-09-29",
-    "ticker": "SMCI",
-    "name": "Super Micro Computer, Inc.",
-    "category": "modelo",
-    "type": "objetivo_bajado",
-    "description": "Precio objetivo de nuestro modelo revisado de 51.89 $ a 49.19 $ (-5.2%)."
-  },
-  {
-    "id": "be26019dcafe1280",
-    "date": "2026-09-29",
-    "ticker": "HPE",
-    "name": "Hewlett Packard Enterprise Company",
-    "category": "modelo",
-    "type": "entra_top10",
-    "description": "Hewlett Packard Enterprise Company entra en el Top 10 (puesto #10) con precio objetivo de 72.76 $ (+18.3% a 3 meses)."
-  },
-  {
-    "id": "606383f8c2fc03f9",
-    "date": "2026-09-29",
-    "ticker": "DELL",
-    "name": "Dell Technologies Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "TD Cowen sube su precio objetivo de 500.00 $ a 550.00 $ (mantiene Hold)."
-  },
-  {
-    "id": "5d6b00035f3091e5",
-    "date": "2026-09-29",
-    "ticker": "IQV",
-    "name": "IQVIA Holdings Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "RBC Capital sube su precio objetivo de 247.00 $ a 319.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "47bac5b5f3e444a1",
-    "date": "2026-09-29",
-    "ticker": "ZS",
-    "name": "Zscaler, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Barclays sube su precio objetivo de 200.00 $ a 220.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "2f2d70f4523d93bc",
-    "date": "2026-09-29",
-    "ticker": "ILMN",
-    "name": "Illumina, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_subido",
-    "description": "Leerink Partners sube su precio objetivo de 220.00 $ a 300.00 $ (mantiene Outperform)."
-  },
-  {
-    "id": "76307ba399810f16",
-    "date": "2026-09-29",
-    "ticker": "TMUS",
-    "name": "T-Mobile US, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "Barclays baja su precio objetivo de 215.00 $ a 200.00 $ (mantiene Overweight)."
-  },
-  {
-    "id": "036af189cc2fa87e",
-    "date": "2026-09-29",
-    "ticker": "CCL",
-    "name": "Carnival Corporation Ltd.",
-    "category": "resultados",
-    "type": "resultados_positivos",
-    "description": "Resultados del 2026-09-29: BPA real 1.43 $ vs estimado 1.35 $ (sorpresa +5.9%)."
-  },
-  {
-    "id": "1d41f73894e94444",
-    "date": "2026-09-29",
-    "ticker": "NFLX",
-    "name": "Netflix, Inc.",
-    "category": "analista",
-    "type": "upgrade_analista",
-    "description": "Deutsche Bank sube la recomendacion de Hold a Buy. Precio objetivo: 95.00 $."
-  },
-  {
-    "id": "7a4e9f7aa5aeb19e",
-    "date": "2026-09-29",
-    "ticker": "DLTR",
-    "name": "Dollar Tree, Inc.",
-    "category": "analista",
-    "type": "objetivo_analista_bajado",
-    "description": "Evercore ISI Group baja su precio objetivo de 140.00 $ a 135.00 $ (mantiene In-Line)."
   }
 ]
