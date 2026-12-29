@@ -36,6 +36,60 @@
     "description": "Western Digital Corporation entra en el Top 10 (puesto #10) con precio objetivo de 464.63 $ (+29.1% a 3 meses)."
   },
   {
+    "id": "7d1f7131315aa150",
+    "date": "2026-12-29",
+    "ticker": "CCL",
+    "name": "Carnival Corporation Ltd.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Carnival Corporation Ltd. sale del Top 10 (antes en el puesto #6)."
+  },
+  {
+    "id": "fdc254b1fa31115d",
+    "date": "2026-12-29",
+    "ticker": "SMCI",
+    "name": "Super Micro Computer, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Super Micro Computer, Inc. sale del Top 10 (antes en el puesto #9)."
+  },
+  {
+    "id": "bc7be178be623af7",
+    "date": "2026-12-29",
+    "ticker": "WDC",
+    "name": "Western Digital Corporation",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Western Digital Corporation sale del Top 10 (antes en el puesto #10)."
+  },
+  {
+    "id": "c512ed0a1ef22297",
+    "date": "2026-12-29",
+    "ticker": "DLTR",
+    "name": "Dollar Tree, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Dollar Tree, Inc. entra en el Top 10 (puesto #3) con precio objetivo de 180.16 $ (+17.6% a 3 meses)."
+  },
+  {
+    "id": "387737de8bdd4704",
+    "date": "2026-12-29",
+    "ticker": "ETSY",
+    "name": "Etsy, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Etsy, Inc. entra en el Top 10 (puesto #9) con precio objetivo de 86.03 $ (+16.0% a 3 meses)."
+  },
+  {
+    "id": "150182648f4a3806",
+    "date": "2026-12-29",
+    "ticker": "IDXX",
+    "name": "IDEXX Laboratories, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "IDEXX Laboratories, Inc. entra en el Top 10 (puesto #10) con precio objetivo de 862.50 $ (+18.3% a 3 meses)."
+  },
+  {
     "id": "34614b17ba0c3c91",
     "date": "2026-12-28",
     "ticker": "SMCI",
@@ -6921,6 +6975,123 @@
     "description": "Morgan Stanley sube su precio objetivo de 32.00 $ a 34.00 $ (mantiene Equal-Weight)."
   },
   {
+    "id": "a28e8722ec5dacea",
+    "date": "2026-10-29",
+    "ticker": "ETSY",
+    "name": "Etsy, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Canaccord Genuity sube su precio objetivo de 92.00 $ a 105.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "86be32f739405456",
+    "date": "2026-10-29",
+    "ticker": "ETSY",
+    "name": "Etsy, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Citigroup sube su precio objetivo de 92.00 $ a 101.00 $ (mantiene Neutral)."
+  },
+  {
+    "id": "822581d5c2748e3a",
+    "date": "2026-10-29",
+    "ticker": "ETSY",
+    "name": "Etsy, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Morgan Stanley sube su precio objetivo de 73.00 $ a 79.00 $ (mantiene Equal-Weight)."
+  },
+  {
+    "id": "423156c944068ac8",
+    "date": "2026-10-29",
+    "ticker": "ETSY",
+    "name": "Etsy, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "B. Riley Securities sube su precio objetivo de 82.00 $ a 87.00 $ (mantiene Neutral)."
+  },
+  {
+    "id": "d0f7207500c789c2",
+    "date": "2026-10-29",
+    "ticker": "ETSY",
+    "name": "Etsy, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Goldman Sachs sube su precio objetivo de 89.00 $ a 108.00 $ (mantiene Neutral)."
+  },
+  {
+    "id": "a113164eec2963b6",
+    "date": "2026-10-29",
+    "ticker": "ETSY",
+    "name": "Etsy, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "UBS sube su precio objetivo de 86.00 $ a 100.00 $ (mantiene Neutral)."
+  },
+  {
+    "id": "22eeb5cae3da1ebe",
+    "date": "2026-10-29",
+    "ticker": "ETSY",
+    "name": "Etsy, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Barclays sube su precio objetivo de 94.00 $ a 110.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "ff36dc4935791c65",
+    "date": "2026-10-29",
+    "ticker": "ETSY",
+    "name": "Etsy, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Wedbush sube su precio objetivo de 88.00 $ a 99.00 $ (mantiene Neutral)."
+  },
+  {
+    "id": "d9809719055e6ee3",
+    "date": "2026-10-29",
+    "ticker": "ETSY",
+    "name": "Etsy, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Truist Securities sube su precio objetivo de 90.00 $ a 106.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "32ec17707a3540e3",
+    "date": "2026-10-29",
+    "ticker": "ETSY",
+    "name": "Etsy, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Wells Fargo sube su precio objetivo de 59.00 $ a 80.00 $ (mantiene Underweight)."
+  },
+  {
+    "id": "0052788a8d461327",
+    "date": "2026-10-29",
+    "ticker": "ETSY",
+    "name": "Etsy, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Guggenheim sube su precio objetivo de 95.00 $ a 105.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "572e6097476e055f",
+    "date": "2026-10-29",
+    "ticker": "ETSY",
+    "name": "Etsy, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Rosenblatt sube su precio objetivo de 95.00 $ a 105.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "9718844ffbe9d604",
+    "date": "2026-10-29",
+    "ticker": "ETSY",
+    "name": "Etsy, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Needham sube su precio objetivo de 100.00 $ a 110.00 $ (mantiene Buy)."
+  },
+  {
     "id": "d17c4723fecfac6f",
     "date": "2026-10-28",
     "ticker": "MSFT",
@@ -7297,6 +7468,33 @@
     "category": "resultados",
     "type": "resultados_positivos",
     "description": "Resultados del 2026-10-28: BPA real 4.89 $ vs estimado 4.72 $ (sorpresa +3.6%)."
+  },
+  {
+    "id": "762f80ff4ecf1278",
+    "date": "2026-10-28",
+    "ticker": "ETSY",
+    "name": "Etsy, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Jefferies sube su precio objetivo de 90.00 $ a 100.00 $ (mantiene Hold)."
+  },
+  {
+    "id": "9416de2a6b8f6906",
+    "date": "2026-10-28",
+    "ticker": "ETSY",
+    "name": "Etsy, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "BTIG sube su precio objetivo de 90.00 $ a 102.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "55059067edac58bb",
+    "date": "2026-10-28",
+    "ticker": "ETSY",
+    "name": "Etsy, Inc.",
+    "category": "resultados",
+    "type": "resultados_positivos",
+    "description": "Resultados del 2026-10-28: BPA real 7.31 $ vs estimado 1.02 $ (sorpresa +617.0%)."
   },
   {
     "id": "256f48203f313a2c",
