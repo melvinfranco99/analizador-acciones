@@ -90,6 +90,42 @@
     "description": "IDEXX Laboratories, Inc. entra en el Top 10 (puesto #10) con precio objetivo de 862.50 $ (+18.3% a 3 meses)."
   },
   {
+    "id": "3a4d8f54a547eec0",
+    "date": "2026-12-29",
+    "ticker": "MSFT",
+    "name": "Microsoft Corporation",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Microsoft Corporation sale del Top 10 (antes en el puesto #8)."
+  },
+  {
+    "id": "5486df010b85ab0d",
+    "date": "2026-12-29",
+    "ticker": "ETSY",
+    "name": "Etsy, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Etsy, Inc. sale del Top 10 (antes en el puesto #9)."
+  },
+  {
+    "id": "17e9ff179e772b38",
+    "date": "2026-12-29",
+    "ticker": "HAL",
+    "name": "Halliburton Company",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Halliburton Company entra en el Top 10 (puesto #9) con precio objetivo de 37.28 $ (+18.3% a 3 meses)."
+  },
+  {
+    "id": "7cb75bdb1bf69212",
+    "date": "2026-12-29",
+    "ticker": "WDC",
+    "name": "Western Digital Corporation",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Western Digital Corporation entra en el Top 10 (puesto #10) con precio objetivo de 460.19 $ (+31.2% a 3 meses)."
+  },
+  {
     "id": "34614b17ba0c3c91",
     "date": "2026-12-28",
     "ticker": "SMCI",
