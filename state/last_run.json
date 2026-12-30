@@ -2,71 +2,71 @@
   "GEN": {
     "rank": 1,
     "name": "Gen Digital Inc.",
-    "target_price": 43.42,
-    "upside_pct": 30.3,
-    "total_score": 92.4
-  },
-  "REGN": {
-    "rank": 2,
-    "name": "Regeneron Pharmaceuticals, Inc.",
-    "target_price": 1256.55,
-    "upside_pct": 19.9,
-    "total_score": 86.9
+    "target_price": 45.14,
+    "upside_pct": 29.5,
+    "total_score": 88.3
   },
   "CDW": {
-    "rank": 3,
+    "rank": 2,
     "name": "CDW Corporation",
-    "target_price": 231.79,
-    "upside_pct": 23.0,
+    "target_price": 235.65,
+    "upside_pct": 24.3,
     "total_score": 84.0
   },
   "CBOE": {
-    "rank": 4,
+    "rank": 3,
     "name": "Cboe Global Markets, Inc.",
-    "target_price": 466.26,
-    "upside_pct": 22.7,
+    "target_price": 457.37,
+    "upside_pct": 19.6,
     "total_score": 82.5
   },
   "APH": {
-    "rank": 5,
+    "rank": 4,
     "name": "Amphenol Corporation",
-    "target_price": 94.03,
-    "upside_pct": 20.0,
+    "target_price": 93.72,
+    "upside_pct": 20.5,
     "total_score": 82.2
   },
-  "EPAM": {
+  "REGN": {
+    "rank": 5,
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "target_price": 1230.65,
+    "upside_pct": 18.5,
+    "total_score": 82.0
+  },
+  "JBL": {
     "rank": 6,
+    "name": "Jabil Inc.",
+    "target_price": 347.56,
+    "upside_pct": 18.3,
+    "total_score": 81.4
+  },
+  "EPAM": {
+    "rank": 7,
     "name": "EPAM Systems, Inc.",
-    "target_price": 197.24,
-    "upside_pct": 24.1,
+    "target_price": 197.43,
+    "upside_pct": 23.7,
     "total_score": 80.6
   },
-  "DLTR": {
-    "rank": 7,
-    "name": "Dollar Tree, Inc.",
-    "target_price": 176.38,
-    "upside_pct": 16.7,
-    "total_score": 79.5
-  },
-  "IDXX": {
+  "TMUS": {
     "rank": 8,
-    "name": "IDEXX Laboratories, Inc.",
-    "target_price": 863.09,
-    "upside_pct": 18.4,
-    "total_score": 78.4
+    "name": "T-Mobile US, Inc.",
+    "target_price": 195.35,
+    "upside_pct": 16.2,
+    "total_score": 79.3
+  },
+  "DVN": {
+    "rank": 9,
+    "name": "Devon Energy Corporation",
+    "target_price": 51.01,
+    "upside_pct": 15.9,
+    "total_score": 79.0
   },
   "HAL": {
-    "rank": 9,
-    "name": "Halliburton Company",
-    "target_price": 37.28,
-    "upside_pct": 18.3,
-    "total_score": 78.4
-  },
-  "WDC": {
     "rank": 10,
-    "name": "Western Digital Corporation",
-    "target_price": 460.19,
-    "upside_pct": 31.2,
-    "total_score": 78.3
+    "name": "Halliburton Company",
+    "target_price": 37.17,
+    "upside_pct": 18.8,
+    "total_score": 78.4
   }
 }

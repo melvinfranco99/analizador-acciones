@@ -1,5 +1,59 @@
 [
   {
+    "id": "e4271c90e3562c70",
+    "date": "2026-12-30",
+    "ticker": "DLTR",
+    "name": "Dollar Tree, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Dollar Tree, Inc. sale del Top 10 (antes en el puesto #7)."
+  },
+  {
+    "id": "c147f2d058968cf2",
+    "date": "2026-12-30",
+    "ticker": "IDXX",
+    "name": "IDEXX Laboratories, Inc.",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "IDEXX Laboratories, Inc. sale del Top 10 (antes en el puesto #8)."
+  },
+  {
+    "id": "c4de4f65a2f56ded",
+    "date": "2026-12-30",
+    "ticker": "WDC",
+    "name": "Western Digital Corporation",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Western Digital Corporation sale del Top 10 (antes en el puesto #10)."
+  },
+  {
+    "id": "bd14ea31ad5c1e0d",
+    "date": "2026-12-30",
+    "ticker": "JBL",
+    "name": "Jabil Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Jabil Inc. entra en el Top 10 (puesto #6) con precio objetivo de 347.56 $ (+18.3% a 3 meses)."
+  },
+  {
+    "id": "4dddb5eba3e42b93",
+    "date": "2026-12-30",
+    "ticker": "TMUS",
+    "name": "T-Mobile US, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "T-Mobile US, Inc. entra en el Top 10 (puesto #8) con precio objetivo de 195.35 $ (+16.2% a 3 meses)."
+  },
+  {
+    "id": "337e211c1471a1f5",
+    "date": "2026-12-30",
+    "ticker": "DVN",
+    "name": "Devon Energy Corporation",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Devon Energy Corporation entra en el Top 10 (puesto #9) con precio objetivo de 51.01 $ (+15.9% a 3 meses)."
+  },
+  {
     "id": "f013044ac3b47d65",
     "date": "2026-12-29",
     "ticker": "DLTR",
@@ -3141,6 +3195,15 @@
     "description": "Resultados del 2026-11-18: BPA real 1.05 $ vs estimado 0.97 $ (sorpresa +8.2%)."
   },
   {
+    "id": "069ef3e3c3fa26bf",
+    "date": "2026-11-18",
+    "ticker": "DVN",
+    "name": "Devon Energy Corporation",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Morgan Stanley sube su precio objetivo de 64.00 $ a 65.00 $ (mantiene Overweight)."
+  },
+  {
     "id": "2bc2db42a1f9ea52",
     "date": "2026-11-17",
     "ticker": "APP",
@@ -3492,6 +3555,15 @@
     "description": "Barclays sube su precio objetivo de 148.00 $ a 164.00 $ (mantiene Equal-Weight)."
   },
   {
+    "id": "be90e62064734bd4",
+    "date": "2026-11-16",
+    "ticker": "DVN",
+    "name": "Devon Energy Corporation",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "Seaport Global baja su precio objetivo de 65.00 $ a 57.00 $ (mantiene Buy)."
+  },
+  {
     "id": "19bd8789d3eb7593",
     "date": "2026-11-13",
     "ticker": "HWM",
@@ -3508,6 +3580,24 @@
     "category": "modelo",
     "type": "entra_top10",
     "description": "Ulta Beauty, Inc. entra en el Top 10 (puesto #2) con precio objetivo de 772.70 $ (+17.0% a 3 meses)."
+  },
+  {
+    "id": "888f6644066cb7ef",
+    "date": "2026-11-13",
+    "ticker": "DVN",
+    "name": "Devon Energy Corporation",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "Citigroup baja su precio objetivo de 67.00 $ a 60.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "1838fef1c729fafa",
+    "date": "2026-11-13",
+    "ticker": "DVN",
+    "name": "Devon Energy Corporation",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Barclays sube su precio objetivo de 57.00 $ a 59.00 $ (mantiene Overweight)."
   },
   {
     "id": "11a4610de233b747",
