@@ -1,5 +1,68 @@
 [
   {
+    "id": "f4f46746c2b5d768",
+    "date": "2026-12-31",
+    "ticker": "APH",
+    "name": "Amphenol Corporation",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Amphenol Corporation sale del Top 10 (antes en el puesto #4)."
+  },
+  {
+    "id": "e52dc58b5953fe65",
+    "date": "2026-12-31",
+    "ticker": "DVN",
+    "name": "Devon Energy Corporation",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Devon Energy Corporation sale del Top 10 (antes en el puesto #9)."
+  },
+  {
+    "id": "3276dfc1132d1944",
+    "date": "2026-12-31",
+    "ticker": "HAL",
+    "name": "Halliburton Company",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Halliburton Company sale del Top 10 (antes en el puesto #10)."
+  },
+  {
+    "id": "5127093f6c749e98",
+    "date": "2026-12-31",
+    "ticker": "CDW",
+    "name": "CDW Corporation",
+    "category": "modelo",
+    "type": "objetivo_bajado",
+    "description": "Precio objetivo de nuestro modelo revisado de 235.65 $ a 222.68 $ (-5.5%)."
+  },
+  {
+    "id": "b4d8a5ecb6b2d229",
+    "date": "2026-12-31",
+    "ticker": "DIS",
+    "name": "The Walt Disney Company",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "The Walt Disney Company entra en el Top 10 (puesto #8) con precio objetivo de 154.68 $ (+16.2% a 3 meses)."
+  },
+  {
+    "id": "8b2b889d5472e267",
+    "date": "2026-12-31",
+    "ticker": "WDC",
+    "name": "Western Digital Corporation",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Western Digital Corporation entra en el Top 10 (puesto #9) con precio objetivo de 457.77 $ (+32.3% a 3 meses)."
+  },
+  {
+    "id": "f4fe243c72c8e32d",
+    "date": "2026-12-31",
+    "ticker": "MRNA",
+    "name": "Moderna, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Moderna, Inc. entra en el Top 10 (puesto #10) con precio objetivo de 299.60 $ (+17.5% a 3 meses)."
+  },
+  {
     "id": "e4271c90e3562c70",
     "date": "2026-12-30",
     "ticker": "DLTR",
@@ -1944,6 +2007,15 @@
     "description": "Wells Fargo baja la recomendacion de Equal-Weight a Underweight. Precio objetivo: 156.00 $."
   },
   {
+    "id": "8fddcf511f0a3caf",
+    "date": "2026-12-03",
+    "ticker": "MRNA",
+    "name": "Moderna, Inc.",
+    "category": "analista",
+    "type": "downgrade_analista",
+    "description": "Deutsche Bank baja la recomendacion de Hold a Sell. Precio objetivo: 175.00 $."
+  },
+  {
     "id": "a9d993aa1b7da624",
     "date": "2026-12-02",
     "ticker": "PARA",
@@ -3078,6 +3150,15 @@
     "description": "StoneX sube su precio objetivo de 440.00 $ a 469.00 $ (mantiene Buy)."
   },
   {
+    "id": "c89328d6e22f22ac",
+    "date": "2026-11-19",
+    "ticker": "DIS",
+    "name": "The Walt Disney Company",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Morgan Stanley sube su precio objetivo de 133.00 $ a 138.00 $ (mantiene Overweight)."
+  },
+  {
     "id": "5386a7641155817a",
     "date": "2026-11-18",
     "ticker": "CHRW",
@@ -3202,6 +3283,69 @@
     "category": "analista",
     "type": "objetivo_analista_subido",
     "description": "Morgan Stanley sube su precio objetivo de 64.00 $ a 65.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "e49b0f1389c75af5",
+    "date": "2026-11-18",
+    "ticker": "DIS",
+    "name": "The Walt Disney Company",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "B of A Securities sube su precio objetivo de 125.00 $ a 135.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "6ec7cc2fa366599e",
+    "date": "2026-11-18",
+    "ticker": "DIS",
+    "name": "The Walt Disney Company",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "JP Morgan sube su precio objetivo de 137.00 $ a 140.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "a6e9f5c71026afb5",
+    "date": "2026-11-18",
+    "ticker": "DIS",
+    "name": "The Walt Disney Company",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Wells Fargo sube su precio objetivo de 132.00 $ a 140.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "7811c37bb9f580de",
+    "date": "2026-11-18",
+    "ticker": "DIS",
+    "name": "The Walt Disney Company",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Barclays sube su precio objetivo de 115.00 $ a 135.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "8f50cf707e9f299d",
+    "date": "2026-11-18",
+    "ticker": "DIS",
+    "name": "The Walt Disney Company",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Guggenheim sube su precio objetivo de 120.00 $ a 135.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "b00274d6e59de4b4",
+    "date": "2026-11-18",
+    "ticker": "DIS",
+    "name": "The Walt Disney Company",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Rosenblatt sube su precio objetivo de 126.00 $ a 141.00 $ (mantiene Buy)."
+  },
+  {
+    "id": "ea68183e86a8204c",
+    "date": "2026-11-18",
+    "ticker": "DIS",
+    "name": "The Walt Disney Company",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Needham sube su precio objetivo de 125.00 $ a 135.00 $ (mantiene Buy)."
   },
   {
     "id": "2bc2db42a1f9ea52",
@@ -3427,6 +3571,33 @@
     "category": "analista",
     "type": "objetivo_analista_subido",
     "description": "Barclays sube su precio objetivo de 917.00 $ a 1075.00 $ (mantiene Overweight)."
+  },
+  {
+    "id": "7b2053d940bbe056",
+    "date": "2026-11-17",
+    "ticker": "MRNA",
+    "name": "Moderna, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "JP Morgan sube su precio objetivo de 77.00 $ a 102.00 $ (mantiene Underweight)."
+  },
+  {
+    "id": "0aa2998e809e90f1",
+    "date": "2026-11-17",
+    "ticker": "MRNA",
+    "name": "Moderna, Inc.",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Morgan Stanley sube su precio objetivo de 95.00 $ a 200.00 $ (mantiene Equal-Weight)."
+  },
+  {
+    "id": "8742e6852e4a4ad2",
+    "date": "2026-11-17",
+    "ticker": "DIS",
+    "name": "The Walt Disney Company",
+    "category": "resultados",
+    "type": "resultados_positivos",
+    "description": "Resultados del 2026-11-17: BPA real 1.77 $ vs estimado 1.68 $ (sorpresa +5.4%)."
   },
   {
     "id": "bb41dc0fbd79c932",
@@ -9846,6 +10017,15 @@
     "description": "Barclays baja su precio objetivo de 84.00 $ a 80.00 $ (mantiene Underweight)."
   },
   {
+    "id": "02af2758701020e3",
+    "date": "2026-10-16",
+    "ticker": "DIS",
+    "name": "The Walt Disney Company",
+    "category": "analista",
+    "type": "objetivo_analista_subido",
+    "description": "Citigroup sube su precio objetivo de 135.00 $ a 140.00 $ (mantiene Buy)."
+  },
+  {
     "id": "9940f122643503f3",
     "date": "2026-10-15",
     "ticker": "NTAP",
@@ -12679,6 +12859,15 @@
     "category": "analista",
     "type": "objetivo_analista_bajado",
     "description": "Wells Fargo baja su precio objetivo de 90.00 $ a 85.00 $ (mantiene Equal-Weight)."
+  },
+  {
+    "id": "04116b9c647f4f9e",
+    "date": "2026-10-05",
+    "ticker": "DIS",
+    "name": "The Walt Disney Company",
+    "category": "analista",
+    "type": "objetivo_analista_bajado",
+    "description": "Raymond James baja su precio objetivo de 120.00 $ a 119.00 $ (mantiene Outperform)."
   },
   {
     "id": "4bec64be7b5d9018",
