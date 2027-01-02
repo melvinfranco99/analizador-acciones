@@ -1,5 +1,23 @@
 [
   {
+    "id": "f78db24adbe58333",
+    "date": "2027-01-02",
+    "ticker": "WDC",
+    "name": "Western Digital Corporation",
+    "category": "modelo",
+    "type": "sale_top10",
+    "description": "Western Digital Corporation sale del Top 10 (antes en el puesto #9)."
+  },
+  {
+    "id": "d34cc343fe80107e",
+    "date": "2027-01-02",
+    "ticker": "ADSK",
+    "name": "Autodesk, Inc.",
+    "category": "modelo",
+    "type": "entra_top10",
+    "description": "Autodesk, Inc. entra en el Top 10 (puesto #10) con precio objetivo de 262.70 $ (+20.3% a 3 meses)."
+  },
+  {
     "id": "f4f46746c2b5d768",
     "date": "2026-12-31",
     "ticker": "APH",
@@ -2689,6 +2707,15 @@
     "category": "analista",
     "type": "downgrade_analista",
     "description": "Bernstein baja la recomendacion de Outperform a Market Perform. Precio objetivo: 229.00 $."
+  },
+  {
+    "id": "a62de9f70685d5c1",
+    "date": "2026-11-24",
+    "ticker": "ADSK",
+    "name": "Autodesk, Inc.",
+    "category": "resultados",
+    "type": "resultados_positivos",
+    "description": "Resultados del 2026-11-24: BPA real 3.20 $ vs estimado 3.07 $ (sorpresa +4.3%)."
   },
   {
     "id": "08e0a68f737d9955",
